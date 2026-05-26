@@ -1,0 +1,189 @@
+[
+  {
+    "grupo": "Psychobiological",
+    "necessidade": "Therapeutic and preventive care",
+    "sintomas": [
+      "Reduced immune defense",
+      "Error in technique execution",
+      "Exposure to contaminating agents",
+      "Invasive procedure",
+      "Reported inadequate understanding"
+    ]
+  },
+  {
+    "grupo": "Psychobiological",
+    "necessidade": "Physical integrity",
+    "sintomas": [
+      "Fractured teeth",
+      "Excessive drainage/moisture",
+      "Erythema or scaling",
+      "Purulent or serous exudate",
+      "Open wound",
+      "Abrasions",
+      "Dryness/fissures",
+      "Ulcerations or aphthous ulcers"
+    ]
+  },
+  {
+    "grupo": "Psychobiological",
+    "necessidade": "Neurological regulation",
+    "sintomas": [
+      "Disorientation in time and space",
+      "Difficulty remembering recent events",
+      "Decreased level of consciousness",
+      "Forgetting instructions",
+      "Avoidance/hypervigilance",
+      "Facial expression of apprehension",
+      "Facial expression of discomfort",
+      "Facial expression of distress",
+      "Fluctuating level of consciousness",
+      "Metabolic disorder",
+      "Incoherent thinking",
+      "Increased intracranial pressure",
+      "Unequal or nonreactive pupils",
+      "Reported memory lapses",
+      "Reported feeling of threat",
+      "Verbal report of severe pain",
+      "Tachycardia",
+      "Elevated blood pressure",
+      "Sweating",
+      "Use of sedatives"
+    ]
+  },
+  {
+    "grupo": "Psychobiological",
+    "necessidade": "Physical activity",
+    "sintomas": [
+      "Limited range of motion",
+      "Difficulty moving intentionally",
+      "Unstable balance",
+      "Muscle weakness",
+      "Gait instability"
+    ]
+  },
+  {
+    "grupo": "Psychobiological",
+    "necessidade": "Physical safety and environment",
+    "sintomas": [
+      "Coagulation changes/thrombocytopenia",
+      "Decreased cough and swallow reflex",
+      "Presence of incision or recent trauma",
+      "Use of anticoagulants"
+    ]
+  },
+  {
+    "grupo": "Psychobiological",
+    "necessidade": "Vascular regulation",
+    "sintomas": [
+      "Cardiac arrhythmias",
+      "Thromboembolism",
+      "Dyspnea on exertion",
+      "Coronary artery disease",
+      "Extreme pain in an extremity",
+      "Peripheral edema",
+      "Cold extremities",
+      "Cyanotic extremities",
+      "Gastrointestinal bleeding",
+      "Hemorrhage/trauma",
+      "Hyperlipidemia",
+      "Severe hypertension",
+      "Persistent hypotension",
+      "Hypovolemia",
+      "History of stroke",
+      "Immobilization with cast/device",
+      "Medication-related nephrotoxicity",
+      "Labile blood pressure",
+      "Decreased peripheral pulses",
+      "Diabetes",
+      "Capillary refill time >3 s",
+      "Prolonged use of vasopressors"
+    ]
+  },
+  {
+    "grupo": "Psychobiological",
+    "necessidade": "Hydration",
+    "sintomas": [
+      "Endocrine disorders",
+      "Orthostatic hypotension",
+      "Dry mucous membranes",
+      "IV fluid therapy or diuretics",
+      "Decreased turgor",
+      "Use of diuretics",
+      "Short-term weight changes",
+      "Vomiting",
+      "Diarrhea",
+      "Prolonged vomiting or diarrhea"
+    ]
+  },
+  {
+    "grupo": "Psychobiological",
+    "necessidade": "Oxygenation",
+    "sintomas": [
+      "Cyanosis",
+      "Dyspnea",
+      "Altered respiratory rate",
+      "Hypercapnia",
+      "Hypoxemia",
+      "Hypoventilation",
+      "Inability to maintain effective breathing",
+      "Adventitious sounds (rhonchi)",
+      "Adventitious sounds (crackles)",
+      "Adventitious sounds (wheezes)",
+      "O2 saturation < 90%",
+      "Thick or abundant respiratory secretions",
+      "Tachypnea",
+      "Use of accessory muscles"
+    ]
+  },
+  {
+    "grupo": "Psychosocial",
+    "necessidade": "Communication",
+    "sintomas": [
+      "Changes in language pattern",
+      "Difficulty articulating words",
+      "Frustration when trying to communicate"
+    ]
+  },
+  {
+    "grupo": "Psychobiological",
+    "necessidade": "Sensory perception",
+    "sintomas": [
+      "Altered depth perception",
+      "Impaired body movement balance",
+      "Blurred vision"
+    ]
+  },
+  {
+    "grupo": "Psychobiological",
+    "necessidade": "Thermoregulation",
+    "sintomas": [
+      "Shivering",
+      "Reduced ability to sweat or shiver",
+      "Extreme environmental exposure",
+      "Fluctuations in body temperature",
+      "Cold skin",
+      "Pale skin",
+      "Fever",
+      "Chills",
+      "Core temperature < 35 °C"
+    ]
+  },
+  {
+    "grupo": "Psychobiological",
+    "necessidade": "Nutrition",
+    "sintomas": [
+      "Difficulty chewing or swallowing",
+      "Reported lack of appetite",
+      "Progressive weight loss",
+      "Frequent nausea",
+      "Reported metallic taste or altered taste",
+      "Evidence of insufficient caloric intake",
+      "Food refusal",
+      "Recent weight loss",
+      "Muscle weakness",
+      "Digestive problems",
+      "Use of insulin or antidiabetic agents",
+      "Signs of hypo- or hyperglycemia"
+    ]
+  }
+]

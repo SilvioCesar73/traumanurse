@@ -1,0 +1,189 @@
+[
+  {
+    "grupo": "Psicobiológicas",
+    "necessidade": "terapêutica e de prevenção",
+    "sintomas": [
+      "Defesas imunológicas reduzidas",
+      "Erro na execução de técnica",
+      "Exposição a agentes contaminantes",
+      "Procedimento invasivo",
+      "Relato de compreensão inadequada"
+    ]
+  },
+  {
+    "grupo": "Psicobiológicas",
+    "necessidade": "integridade física",
+    "sintomas": [
+      "Dentes fraturados",
+      "Drenagem/umidade excessiva",
+      "Eritema ou descamação",
+      "Exsudato purulento ou seroso",
+      "Ferida aberta",
+      "Escoriações",
+      "Ressecamento/fissuras",
+      "Ulcerações ou aftas"
+    ]
+  },
+  {
+    "grupo": "Psicobiológicas",
+    "necessidade": "regulação neurológica",
+    "sintomas": [
+      "Desorientação no tempo e no espaço",
+      "Dificuldade para lembrar eventos recentes",
+      "Diminuição do nível de consciência",
+      "Esquecimento de instruções",
+      "Evasão/hipervigilância",
+      "Expressão facial de apreensão",
+      "Expressão facial de desconforto",
+      "Expressão facial de sofrimento",
+      "Flutuação do nível de consciência",
+      "Distúrbio metabólico",
+      "Pensamento incoerente",
+      "Pressão intracraniana elevada",
+      "Pupilas desiguais ou não reativas",
+      "Relato de lapsos de memória",
+      "Relato de sensação de ameaça",
+      "Relato verbal de dor intensa",
+      "Taquicardia",
+      "Elevação da pressão arterial",
+      "Sudorese",
+      "Uso de sedativos"
+    ]
+  },
+  {
+    "grupo": "Psicobiológicas",
+    "necessidade": "atividade física",
+    "sintomas": [
+      "Amplitude de movimento limitada",
+      "Dificuldade para movimentar-se intencionalmente",
+      "Equilíbrio instável",
+      "Fraqueza muscular",
+      "Instabilidade na marcha"
+    ]
+  },
+  {
+    "grupo": "Psicobiológicas",
+    "necessidade": "segurança física e meio ambiente",
+    "sintomas": [
+      "Alterações na coagulação/plaquetopenia",
+      "Diminuição do reflexo de tosse/deglutição",
+      "Presença de incisão ou trauma recente",
+      "Uso de anticoagulantes"
+    ]
+  },
+  {
+    "grupo": "Psicobiológicas",
+    "necessidade": "regulação vascular",
+    "sintomas": [
+      "Arritmias cardíacas",
+      "Tromboembolismo",
+      "Dispneia ao esforço",
+      "Doença arterial coronariana",
+      "Dor extrema em extremidade",
+      "Edema periférico",
+      "Extremidades frias",
+      "Extremidades cianóticas",
+      "Hemorragia digestiva",
+      "Hemorragia/trauma",
+      "Hiperlipidemia",
+      "Hipertensão severa",
+      "Hipotensão persistente",
+      "Hipovolemia",
+      "História de AVC",
+      "Imobilização por gesso/aparelho",
+      "Nefrotoxicidade medicamentosa",
+      "Pressão arterial lábil",
+      "Pulsos periféricos diminuídos",
+      "Diabetes",
+      "Tempo de enchimento capilar >3 s",
+      "Uso prolongado de vasopressores"
+    ]
+  },
+  {
+    "grupo": "Psicobiológicas",
+    "necessidade": "hidratação",
+    "sintomas": [
+      "Distúrbios endócrinos",
+      "Hipotensão ortostática",
+      "Mucosas secas",
+      "Terapias com líquidos IV ou diuréticos",
+      "Turgor diminuído",
+      "Uso de diuréticos",
+      "Variações de peso em curto prazo",
+      "Vômitos",
+      "Diarreia",
+      "Vômitos ou diarreia prolongada"
+    ]
+  },
+  {
+    "grupo": "Psicobiológicas",
+    "necessidade": "oxigenação",
+    "sintomas": [
+      "Cianose",
+      "Dispneia",
+      "Frequência respiratória alterada",
+      "Hipercapnia",
+      "Hipoxemia",
+      "Hipoventilação",
+      "Incapacidade de manter respiração efetiva",
+      "Ruídos adventícios (roncos)",
+      "Ruídos adventícios (estertores)",
+      "Ruídos adventícios (sibilos)",
+      "Saturação O2 < 90%",
+      "Secreção respiratória espessa ou abundante",
+      "Taquipneia",
+      "Uso de músculos acessórios"
+    ]
+  },
+  {
+    "grupo": "Psicossocial",
+    "necessidade": "comunicação",
+    "sintomas": [
+      "Alterações no padrão de linguagem",
+      "Dificuldade para articular palavras",
+      "Frustração ao tentar comunicar-se"
+    ]
+  },
+  {
+    "grupo": "Psicobiológicas",
+    "necessidade": "sensopercepção",
+    "sintomas": [
+      "Alteração da percepção de profundidade",
+      "Desequilíbrio na movimentação do corpo",
+      "Visão turva"
+    ]
+  },
+  {
+    "grupo": "Psicobiológicas",
+    "necessidade": "regulação térmica",
+    "sintomas": [
+      "Arrepios",
+      "Capacidade reduzida de suar ou tremer",
+      "Exposição ambiental extrema",
+      "Flutuações de temperatura corporal",
+      "Pele fria",
+      "Pele pálida",
+      "Febre",
+      "Calafrios",
+      "Temperatura central < 35 °C"
+    ]
+  },
+  {
+    "grupo": "Psicobiológicas",
+    "necessidade": "nutrição",
+    "sintomas": [
+      "Dificuldade para mastigar ou engolir",
+      "Relato de inapetência",
+      "Emagrecimento progressivo",
+      "Náuseas frequentes",
+      "Relato de gosto metálico ou alteração do paladar",
+      "Evidência de ingesta calórica insuficiente",
+      "Recusa alimentar",
+      "Perda de peso recente",
+      "Debilidade muscular",
+      "Problemas digestivos",
+      "Uso de insulina ou antidiabéticos",
+      "Sinais de hipo ou hiperglicemia"
+    ]
+  }
+]

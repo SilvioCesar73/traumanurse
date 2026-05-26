@@ -1,0 +1,4906 @@
+[
+  {
+    "diagnostico_de_enfermagem": "Active range of motion, impaired",
+    "codigo_cipe_local": "CIPE_PB_ATIV_01",
+    "necessidade_humana": "Need for physical activity",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Limited range of motion"
+    ],
+    "resultado": "Active range of motion, within normal limits",
+    "resultados_candidatos": [
+      "Active range of motion, within normal limits",
+      "Joint movement, effective"
+    ],
+    "indicadores": [
+      "Oxygen saturation with activity",
+      "Blood pressure returning to normal after activity",
+      "Diastolic blood pressure with activity",
+      "Systolic blood pressure with activity",
+      "Respiratory rate with activity",
+      "Respiratory rate returning to normal after activity"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess joint range of motion",
+          "Assess musculoskeletal condition",
+          "Monitor joint range of motion",
+          "Obtain data on active range of motion"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Motor activity, altered",
+    "codigo_cipe_local": "CIPE_PB_ATIV_04",
+    "necessidade_humana": "Need for physical activity",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Difficulty moving intentionally"
+    ],
+    "resultado": "Motor activity, improved",
+    "resultados_candidatos": [
+      "Motor activity, improved",
+      "Motor activity, normal"
+    ],
+    "indicadores": [
+      "Oxygen saturation with activity",
+      "Blood pressure returning to normal after activity",
+      "Diastolic blood pressure with activity",
+      "Systolic blood pressure with activity",
+      "Respiratory rate with activity",
+      "Respiratory rate returning to normal after activity"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess hand motor coordination for gross and fine movements",
+          "Assess the client’s psychomotor development"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Muscle weakness",
+    "codigo_cipe_local": "CIPE_PB_ATIV_11",
+    "necessidade_humana": "Need for physical activity",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Muscle weakness",
+      "Muscle weakness"
+    ],
+    "resultado": "Weakness, absent",
+    "resultados_candidatos": [
+      "Weakness, absent",
+      "Weakness, improved",
+      "Muscle strength, improved"
+    ],
+    "indicadores": [
+      "Oxygen saturation with activity",
+      "Blood pressure returning to normal after activity",
+      "Diastolic blood pressure with activity",
+      "Systolic blood pressure with activity",
+      "Respiratory rate with activity",
+      "Respiratory rate returning to normal after activity"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess musculoskeletal condition",
+          "Monitor energy level, fatigue, malaise, and weakness",
+          "Monitor activity tolerance"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Gait (walking), impaired",
+    "codigo_cipe_local": "CIPE_PB_ATIV_14",
+    "necessidade_humana": "Need for physical activity",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Gait instability"
+    ],
+    "resultado": "Gait (walking), adequate",
+    "resultados_candidatos": [
+      "Gait (walking), adequate",
+      "Gait (walking), improved"
+    ],
+    "indicadores": [
+      "Oxygen saturation with activity",
+      "Blood pressure returning to normal after activity",
+      "Diastolic blood pressure with activity",
+      "Systolic blood pressure with activity",
+      "Respiratory rate with activity",
+      "Respiratory rate returning to normal after activity"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess the client’s ability to ambulate",
+          "Assess the client’s progress in ambulation",
+          "Monitor the client’s gait, balance, and fatigue during ambulation"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Mobility, impaired",
+    "codigo_cipe_local": "CIPE_PB_ATIV_19",
+    "necessidade_humana": "Need for physical activity",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Limited range of motion",
+      "Difficulty moving intentionally",
+      "Muscle weakness"
+    ],
+    "resultado": "Ability to mobilize, adequate",
+    "resultados_candidatos": [
+      "Ability to mobilize, adequate",
+      "Mobility, adequate",
+      "Mobility, improved"
+    ],
+    "indicadores": [
+      "Oxygen saturation with activity",
+      "Blood pressure returning to normal after activity",
+      "Diastolic blood pressure with activity",
+      "Systolic blood pressure with activity",
+      "Respiratory rate with activity",
+      "Respiratory rate returning to normal after activity"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess musculoskeletal condition",
+          "Obtain data on mobility",
+          "Assist with mobility"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risk of disuse",
+    "codigo_cipe_local": "CIPE_PB_ATIV_21",
+    "necessidade_humana": "Need for physical activity",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Immobilization with cast/device"
+    ],
+    "resultado": "Risk of disuse, absent",
+    "resultados_candidatos": [
+      "Risk of disuse, absent",
+      "Response to disuse, effective"
+    ],
+    "indicadores": [
+      "Oxygen saturation with activity",
+      "Blood pressure returning to normal after activity",
+      "Diastolic blood pressure with activity",
+      "Systolic blood pressure with activity",
+      "Respiratory rate with activity",
+      "Respiratory rate returning to normal after activity"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor activity tolerance",
+          "Obtain data on activity tolerance"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Ineffective activity tolerance",
+    "codigo_cipe_local": "CIPE_PB_ATIV_25",
+    "necessidade_humana": "Need for physical activity",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Dyspnea on exertion"
+    ],
+    "resultado": "Activity tolerance",
+    "resultados_candidatos": [
+      "Activity tolerance",
+      "Effective activity tolerance"
+    ],
+    "indicadores": [
+      "Oxygen saturation with activity",
+      "Blood pressure returning to normal after activity",
+      "Diastolic blood pressure with activity",
+      "Systolic blood pressure with activity",
+      "Respiratory rate with activity",
+      "Respiratory rate returning to normal after activity"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor the client for evidence of physical and emotional fatigue",
+          "Monitor activity tolerance",
+          "Obtain data on activity tolerance"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Expressive aphasia",
+    "codigo_cipe_local": "CIPE_PS_COM_01",
+    "necessidade_humana": "Need for communication",
+    "dominio_nhb": "Psychosocial",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Changes in language pattern"
+    ],
+    "resultado": "Expressive aphasia, absent",
+    "resultados_candidatos": [
+      "Expressive aphasia, absent",
+      "Expressive aphasia, decreased"
+    ],
+    "indicadores": [
+      "Expression of needs",
+      "Expression of thoughts",
+      "Expression of feelings",
+      "Facial expression",
+      "Speech articulation",
+      "Ability to end conversation"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess whether the person can write the content to be communicated",
+          "Obtain data on ability to communicate in writing",
+          "Obtain data on ability to communicate by speech",
+          "Identify barriers to communication",
+          "Make sure the person/family understood the instructions",
+          "Encourage verbal communication",
+          "Write important messages in addition to speaking them"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Verbal communication, impaired",
+    "codigo_cipe_local": "CIPE_PS_COM_07",
+    "necessidade_humana": "Need for communication",
+    "dominio_nhb": "Psychosocial",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Changes in language pattern",
+      "Difficulty articulating words",
+      "Frustration when trying to communicate"
+    ],
+    "resultado": "Ability to communicate by speech, effective",
+    "resultados_candidatos": [
+      "Ability to communicate by speech, effective",
+      "Ability to communicate by speech, improved"
+    ],
+    "indicadores": [
+      "Expression of needs",
+      "Expression of thoughts",
+      "Expression of feelings",
+      "Facial expression",
+      "Speech articulation",
+      "Ability to end conversation"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Identify barriers to communication",
+          "Make sure the person/family understood the instructions"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Ineffective communication",
+    "codigo_cipe_local": "CIPE_PS_COM_08",
+    "necessidade_humana": "Need for communication",
+    "dominio_nhb": "Psychosocial",
+    "prioridade_na_urgencia_emergencia": "low",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Frustration when trying to communicate"
+    ],
+    "resultado": "Effective communication",
+    "resultados_candidatos": [
+      "Effective communication",
+      "Communication, improved"
+    ],
+    "indicadores": [
+      "Expression of needs",
+      "Expression of thoughts",
+      "Expression of feelings",
+      "Facial expression",
+      "Speech articulation",
+      "Ability to end conversation"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Identify barriers to communication",
+          "Offer supportive listening and give the person an opportunity to express what they are feeling",
+          "Make sure the person/family understood the instructions",
+          "Talk with the person",
+          "Pay attention to the person",
+          "Allow the person to express themselves",
+          "Encourage communication with the person",
+          "Listen to the person during the nursing consultation"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Dysphasia",
+    "codigo_cipe_local": "CIPE_PS_COM_10",
+    "necessidade_humana": "Need for communication",
+    "dominio_nhb": "Psychosocial",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Difficulty articulating words"
+    ],
+    "resultado": "Dysphasia, absent",
+    "resultados_candidatos": [
+      "Dysphasia, absent",
+      "Dysphasia, decreased"
+    ],
+    "indicadores": [
+      "Expression of needs",
+      "Expression of thoughts",
+      "Expression of feelings",
+      "Facial expression",
+      "Speech articulation",
+      "Ability to end conversation"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess whether the person can write the content to be communicated",
+          "Obtain data on ability to communicate in writing",
+          "Obtain data on ability to communicate by speech",
+          "Identify barriers to communication",
+          "Make sure the person/family understood the instructions",
+          "Communicate with the person using a picture album",
+          "Refer to speech therapy service",
+          "Listen to the person during the nursing consultation"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Electrolyte imbalance",
+    "codigo_cipe_local": "CIPE_PB_HIDR_02",
+    "necessidade_humana": "Need for hydration",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Metabolic disorder"
+    ],
+    "resultado": "Electrolyte balance, effective",
+    "resultados_candidatos": [
+      "Electrolyte balance, effective",
+      "Electrolyte balance, within normal limits"
+    ],
+    "indicadores": [
+      "Intravenous fluid intake",
+      "Oral fluid intake",
+      "Blood pressure",
+      "Mean arterial pressure",
+      "Central venous pressure",
+      "Capillary refill"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess response to fluid therapy (or hydration)",
+          "Monitor fluid balance",
+          "Assess electrolyte results",
+          "Assess signs of increased potassium (specify)",
+          "Assess signs of increased sodium (specify)",
+          "Assess signs of decreased potassium (specify)",
+          "Assess signs of decreased sodium (specify)",
+          "Implement electrolyte therapy"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Dehydration",
+    "codigo_cipe_local": "CIPE_PB_HIDR_03",
+    "necessidade_humana": "Need for hydration",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "high",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Orthostatic hypotension",
+      "Dry mucous membranes",
+      "Decreased turgor"
+    ],
+    "resultado": "Hydration, adequate",
+    "resultados_candidatos": [
+      "Hydration, adequate",
+      "Hydration, normal"
+    ],
+    "indicadores": [
+      "Intravenous fluid intake",
+      "Oral fluid intake",
+      "Blood pressure",
+      "Mean arterial pressure",
+      "Central venous pressure",
+      "Capillary refill"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor hydration indicators (pulse characteristics, respiratory characteristics, turgor, urine characteristics, level of consciousness, oral mucosa hydration, ocular mucosa hydration)",
+          "Monitor fluid balance",
+          "Monitor fluid intake",
+          "Assess pulse characteristics",
+          "Check blood pressure",
+          "Assess respiratory characteristics",
+          "Assess diuresis",
+          "Assess fluid intake"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Hypovolemia",
+    "codigo_cipe_local": "CIPE_PB_HIDR_05",
+    "necessidade_humana": "Need for hydration",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "high",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Gastrointestinal bleeding",
+      "Hemorrhage/trauma",
+      "Hypovolemia"
+    ],
+    "resultado": "Blood volume, normal",
+    "resultados_candidatos": [
+      "Blood volume, normal"
+    ],
+    "indicadores": [
+      "Intravenous fluid intake",
+      "Oral fluid intake",
+      "Blood pressure",
+      "Mean arterial pressure",
+      "Central venous pressure",
+      "Capillary refill"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor hydration indicators (pulse characteristics, respiratory characteristics, turgor, urine characteristics, level of consciousness, oral mucosa hydration, ocular mucosa hydration)",
+          "Monitor fluid balance",
+          "Assess pulse characteristics",
+          "Check blood pressure",
+          "Assess diuresis",
+          "Assess presence of edema",
+          "Assess hematocrit result",
+          "Check pulse"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risk of electrolyte imbalance",
+    "codigo_cipe_local": "CIPE_PB_HIDR_08",
+    "necessidade_humana": "Need for hydration",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Diarrhea",
+      "Endocrine disorders",
+      "IV fluid therapy or diuretics",
+      "Use of diuretics",
+      "Vomiting",
+      "Prolonged vomiting or diarrhea"
+    ],
+    "resultado": "Electrolyte balance, within normal limits",
+    "resultados_candidatos": [
+      "Electrolyte balance, within normal limits",
+      "Risk of electrolyte imbalance, absent"
+    ],
+    "indicadores": [
+      "Intravenous fluid intake",
+      "Oral fluid intake",
+      "Blood pressure",
+      "Mean arterial pressure",
+      "Central venous pressure",
+      "Capillary refill"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess response to fluid therapy (or hydration)",
+          "Monitor fluid balance",
+          "Monitor fluid intake",
+          "Assess electrolyte results",
+          "Assess signs of increased potassium (specify)",
+          "Assess signs of increased sodium (specify)",
+          "Assess signs of decreased potassium (specify)",
+          "Assess signs of decreased sodium (specify)"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risk of fluid volume imbalance",
+    "codigo_cipe_local": "CIPE_PB_HIDR_09",
+    "necessidade_humana": "Need for hydration",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "IV fluid therapy or diuretics",
+      "Short-term weight changes"
+    ],
+    "resultado": "Fluid volume balance",
+    "resultados_candidatos": [
+      "Fluid volume balance",
+      "Risk of fluid volume imbalance, absent"
+    ],
+    "indicadores": [
+      "Intravenous fluid intake",
+      "Oral fluid intake",
+      "Blood pressure",
+      "Mean arterial pressure",
+      "Central venous pressure",
+      "Capillary refill"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess response to fluid therapy (or hydration)",
+          "Monitor fluid output",
+          "Monitor fluid balance",
+          "Monitor fluid intake",
+          "Monitor fluid loss",
+          "Maintain a record of fluid intake and output",
+          "Instruct caregiver about fluid balance",
+          "Assess diuresis"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risk of dehydration",
+    "codigo_cipe_local": "CIPE_PB_HIDR_10",
+    "necessidade_humana": "Need for hydration",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Diarrhea",
+      "Vomiting",
+      "Prolonged vomiting or diarrhea"
+    ],
+    "resultado": "Risk of dehydration, absent",
+    "resultados_candidatos": [
+      "Risk of dehydration, absent"
+    ],
+    "indicadores": [
+      "Intravenous fluid intake",
+      "Oral fluid intake",
+      "Blood pressure",
+      "Mean arterial pressure",
+      "Central venous pressure",
+      "Capillary refill"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor hydration indicators (pulse characteristics, respiratory characteristics, turgor, urine characteristics, level of consciousness, oral mucosa hydration, ocular mucosa hydration)",
+          "Monitor fluid intake",
+          "Monitor for presence of signs of dehydration",
+          "Obtain data on risk of dehydration",
+          "Assess fluid intake",
+          "Instruct mother/caregiver to identify early signs of dehydration in a child with vomiting",
+          "Instruct caregiver about the child’s hydration needs",
+          "Instruct caregiver about the client’s hydration needs"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risk of fluid volume deficit",
+    "codigo_cipe_local": "CIPE_PB_HIDR_11",
+    "necessidade_humana": "Need for hydration",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Use of diuretics"
+    ],
+    "resultado": "Risk of fluid volume deficit, absent",
+    "resultados_candidatos": [
+      "Risk of fluid volume deficit, absent",
+      "Fluid volume, adequate",
+      "Fluid volume, equilibrado"
+    ],
+    "indicadores": [
+      "Intravenous fluid intake",
+      "Oral fluid intake",
+      "Blood pressure",
+      "Mean arterial pressure",
+      "Central venous pressure",
+      "Capillary refill"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor hydration indicators (pulse characteristics, respiratory characteristics, turgor, urine characteristics, level of consciousness, oral mucosa hydration, ocular mucosa hydration)",
+          "Assess response to fluid therapy (or hydration)",
+          "Monitor fluid output",
+          "Monitor fluid balance",
+          "Monitor fluid intake",
+          "Monitor fluid loss",
+          "Maintain a record of fluid intake and output",
+          "Check blood pressure"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Fluid volume, decreased",
+    "codigo_cipe_local": "CIPE_PB_HIDR_14",
+    "necessidade_humana": "Need for hydration",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "high",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Orthostatic hypotension",
+      "Dry mucous membranes",
+      "Decreased turgor",
+      "Prolonged vomiting or diarrhea"
+    ],
+    "resultado": "Fluid volume, adequate",
+    "resultados_candidatos": [
+      "Fluid volume, adequate",
+      "Fluid volume, equilibrado",
+      "Fluid volume, normal"
+    ],
+    "indicadores": [
+      "Intravenous fluid intake",
+      "Oral fluid intake",
+      "Blood pressure",
+      "Mean arterial pressure",
+      "Central venous pressure",
+      "Capillary refill"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor hydration indicators (pulse characteristics, respiratory characteristics, turgor, urine characteristics, level of consciousness, oral mucosa hydration, ocular mucosa hydration)",
+          "Assess response to fluid therapy (or hydration)",
+          "Monitor fluid output",
+          "Monitor fluid balance",
+          "Monitor fluid intake",
+          "Monitor fluid loss",
+          "Maintain a record of fluid intake and output",
+          "Check blood pressure"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Impaired wound healing",
+    "codigo_cipe_local": "CIPE_PB_INTEGRIDADE_F_S_01",
+    "necessidade_humana": "Physical integrity",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Purulent or serous exudate"
+    ],
+    "resultado": "Effective wound healing",
+    "resultados_candidatos": [
+      "Effective wound healing"
+    ],
+    "indicadores": [
+      "Wound healing",
+      "Tissue perfusion",
+      "Skin temperature",
+      "Hair growth",
+      "Scabs",
+      "Scaling"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess the wound at each dressing change",
+          "Assess wound healing",
+          "Monitor wound healing",
+          "Obtain data on wound",
+          "Obtain data on signs and symptoms of infection",
+          "Apply primary and secondary wound dressing",
+          "Clean the wound",
+          "Promote wound healing"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Skin color, altered",
+    "codigo_cipe_local": "CIPE_PB_INTEGRIDADE_F_S_02",
+    "necessidade_humana": "Physical integrity",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Pale skin"
+    ],
+    "resultado": "Skin color, improved",
+    "resultados_candidatos": [
+      "Skin color, improved",
+      "Skin color, normal",
+      "Skin color, effective"
+    ],
+    "indicadores": [
+      "Wound healing",
+      "Tissue perfusion",
+      "Skin temperature",
+      "Hair growth",
+      "Scabs",
+      "Scaling"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor the color, temperature, edema, moisture, and appearance of the surrounding skin",
+          "Monitor dry skin areas",
+          "Observe skin color and temperature",
+          "Obtain data on skin integrity",
+          "Keep skin clean and dry",
+          "Observe changes in skin color",
+          "Record appearance of the lesion"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Skin abrasion",
+    "codigo_cipe_local": "CIPE_PB_INTEGRIDADE_F_S_05",
+    "necessidade_humana": "Physical integrity",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Abrasions"
+    ],
+    "resultado": "Maintained tissue integrity",
+    "resultados_candidatos": [
+      "Maintained tissue integrity"
+    ],
+    "indicadores": [
+      "Wound healing",
+      "Tissue perfusion",
+      "Skin temperature",
+      "Hair growth",
+      "Scabs",
+      "Scaling"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor sources of pressure and friction",
+          "Assess skin integrity once daily",
+          "Keep skin clean and dry",
+          "Skin care",
+          "Hydrate the skin",
+          "Inspect body area",
+          "Protect bony prominences"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Traumatic wound",
+    "codigo_cipe_local": "CIPE_PB_INTEGRIDADE_F_S_09",
+    "necessidade_humana": "Physical integrity",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Fractured teeth",
+      "Open wound"
+    ],
+    "resultado": "Traumatic wound, decreased",
+    "resultados_candidatos": [
+      "Traumatic wound, decreased",
+      "Effective traumatic wound healing"
+    ],
+    "indicadores": [
+      "Wound healing",
+      "Tissue perfusion",
+      "Skin temperature",
+      "Hair growth",
+      "Scabs",
+      "Scaling"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor wound healing",
+          "Obtain data on wound",
+          "Obtain data on signs and symptoms of infection",
+          "Assess wound conditions for care",
+          "Apply primary and secondary wound dressing",
+          "Record appearance of the lesion",
+          "Clean the wound",
+          "Monitor the progress of wound healing"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Infection",
+    "codigo_cipe_local": "CIPE_PB_INTEGRIDADE_F_S_12",
+    "necessidade_humana": "Physical integrity",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Purulent or serous exudate"
+    ],
+    "resultado": "Infection, absent",
+    "resultados_candidatos": [
+      "Infection, absent"
+    ],
+    "indicadores": [
+      "Purulent drainage",
+      "Fever",
+      "Chills",
+      "Unstable temperature",
+      "Pain",
+      "Drainage culture colonization",
+      "White blood cell count elevation",
+      "White blood cell count drop"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess infected wound",
+          "Monitor signs and symptoms of ulcer infection",
+          "Obtain data on signs and symptoms of infection",
+          "Apply primary and secondary wound dressing"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Inflammation",
+    "codigo_cipe_local": "CIPE_PB_INTEGRIDADE_F_S_14",
+    "necessidade_humana": "Physical integrity",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Erythema or scaling"
+    ],
+    "resultado": "Inflammation, absent",
+    "resultados_candidatos": [
+      "Inflammation, absent",
+      "Inflammation, decreased"
+    ],
+    "indicadores": [
+      "Wound healing",
+      "Tissue perfusion",
+      "Skin temperature",
+      "Hair growth",
+      "Scabs",
+      "Scaling"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor the color, temperature, edema, moisture, and appearance of the surrounding skin",
+          "Obtain data on signs and symptoms of infection",
+          "Keep skin clean and dry",
+          "Record appearance of the lesion",
+          "Avoid exposure to temperature extremes",
+          "Apply local heat",
+          "Apply ice",
+          "Report the appearance of the lesion"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Skin integrity, altered",
+    "codigo_cipe_local": "CIPE_PB_INTEGRIDADE_F_S_17",
+    "necessidade_humana": "Physical integrity",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Excessive drainage/moisture",
+      "Erythema or scaling",
+      "Abrasions",
+      "Dryness/fissures"
+    ],
+    "resultado": "Skin integrity, improved",
+    "resultados_candidatos": [
+      "Skin integrity, improved",
+      "Skin integrity, restored"
+    ],
+    "indicadores": [
+      "Wound healing",
+      "Tissue perfusion",
+      "Skin temperature",
+      "Hair growth",
+      "Scabs",
+      "Scaling"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor sources of pressure and friction",
+          "Assess skin integrity once daily",
+          "Keep skin clean and dry",
+          "Inspect the skin for hyperemic or ischemic areas",
+          "Instruct on position changes",
+          "Promote skin integrity"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Tissue integrity, impaired",
+    "codigo_cipe_local": "CIPE_PB_INTEGRIDADE_F_S_20",
+    "necessidade_humana": "Physical integrity",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Open wound",
+      "Ulcerations or aphthous ulcers"
+    ],
+    "resultado": "Tissue integrity, improved",
+    "resultados_candidatos": [
+      "Tissue integrity, improved",
+      "Tissue integrity, restored"
+    ],
+    "indicadores": [
+      "Wound healing",
+      "Tissue perfusion",
+      "Skin temperature",
+      "Hair growth",
+      "Scabs",
+      "Scaling"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess the wound at each dressing change",
+          "Assess wound healing progress",
+          "Monitor wound healing",
+          "Obtain data on wound",
+          "Keep external dressing clean and dry",
+          "Apply primary and secondary wound dressing",
+          "Care for the wound",
+          "Prevent wound complications"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risk of impaired skin integrity",
+    "codigo_cipe_local": "CIPE_PB_INTEGRIDADE_F_S_34",
+    "necessidade_humana": "Physical integrity",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Dryness/fissures"
+    ],
+    "resultado": "Risk of skin integrity, impaired, absent",
+    "resultados_candidatos": [
+      "Risk of skin integrity, impaired, absent"
+    ],
+    "indicadores": [
+      "Wound healing",
+      "Tissue perfusion",
+      "Skin temperature",
+      "Hair growth",
+      "Scabs",
+      "Scaling"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor sources of pressure and friction",
+          "Assess skin integrity once daily",
+          "Keep skin clean and dry",
+          "Maintain air mattress",
+          "Inspect the skin for hyperemic or ischemic areas",
+          "Protect bony prominences with cushions",
+          "Protect skin to prevent breakdown",
+          "Protect bony prominences"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risk of deep vein thrombosis",
+    "codigo_cipe_local": "CIPE_PB_INTEGRIDADE_F_S_37",
+    "necessidade_humana": "Physical integrity",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Immobilization with cast/device"
+    ],
+    "resultado": "Risk of deep vein thrombosis, absent",
+    "resultados_candidatos": [
+      "Risk of deep vein thrombosis, absent"
+    ],
+    "indicadores": [
+      "Wound healing",
+      "Tissue perfusion",
+      "Skin temperature",
+      "Hair growth",
+      "Scabs",
+      "Scaling"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Elevate lower limbs",
+          "Perform position change",
+          "Provide support to edematous areas with cushions when necessary",
+          "Promote use of hip (pelvic) protectors",
+          "Perform position change"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Deep vein thrombosis",
+    "codigo_cipe_local": "CIPE_PB_INTEGRIDADE_F_S_43",
+    "necessidade_humana": "Physical integrity",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Thromboembolism"
+    ],
+    "resultado": "Deep vein thrombosis, absent",
+    "resultados_candidatos": [
+      "Deep vein thrombosis, absent"
+    ],
+    "indicadores": [
+      "Wound healing",
+      "Tissue perfusion",
+      "Skin temperature",
+      "Hair growth",
+      "Scabs",
+      "Scaling"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor sources of pressure and friction",
+          "Elevate lower limbs",
+          "Manage vasopneumatic device",
+          "Provide support to edematous areas with cushions when necessary",
+          "Promote use of hip (pelvic) protectors",
+          "Seat the person in a chair"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Ineffective spontaneous ventilation",
+    "codigo_cipe_local": "CIPE_PB_OXIG_26",
+    "necessidade_humana": "Need for oxygenation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "high",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Cyanotic extremities",
+      "Hypercapnia",
+      "Hypoventilation",
+      "Hypoxemia",
+      "Inability to maintain effective breathing"
+    ],
+    "resultado": "Spontaneous ventilation, adequate",
+    "resultados_candidatos": [
+      "Spontaneous ventilation, adequate",
+      "Effective spontaneous ventilation"
+    ],
+    "indicadores": [
+      "Partial pressure of oxygen (PaO2)",
+      "Oxygen saturation (SpO2)",
+      "Ventilation-perfusion balance",
+      "Airway patency",
+      "Partial pressure of carbon dioxide (PaCO2)",
+      "Auscultation of breath sounds"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor blood oxygen saturation using a pulse oximeter",
+          "Assess respiratory status",
+          "Monitor ventilatory pattern",
+          "Obtain data on respiratory condition",
+          "Maintain ventilation",
+          "Monitor breathing",
+          "Check respiratory rate",
+          "Auscultate breath sounds"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Feeding, inadequate",
+    "codigo_cipe_local": "CIPE_PB_NUTR_03",
+    "necessidade_humana": "Need for nutrition",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Food refusal"
+    ],
+    "resultado": "Feeding, adequate",
+    "resultados_candidatos": [
+      "Feeding, adequate",
+      "Feeding, improved"
+    ],
+    "indicadores": [
+      "Fluid intake",
+      "Blood glucose",
+      "Serum albumin",
+      "Appetite",
+      "Waist circumference",
+      "Mid-arm muscle circumference"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess nutritional status",
+          "Assess food intake",
+          "Monitor nutritional status",
+          "Monitor food intake",
+          "Obtain data on food intake",
+          "Assist with food or fluid intake",
+          "Observe diet acceptance"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Low body weight",
+    "codigo_cipe_local": "CIPE_PB_NUTR_09",
+    "necessidade_humana": "Need for nutrition",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Progressive weight loss",
+      "Recent weight loss"
+    ],
+    "resultado": "Adequate body weight",
+    "resultados_candidatos": [
+      "Adequate body weight",
+      "Improved body weight"
+    ],
+    "indicadores": [
+      "Fluid intake",
+      "Blood glucose",
+      "Serum albumin",
+      "Appetite",
+      "Waist circumference",
+      "Mid-arm muscle circumference"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess nutritional status",
+          "Monitor nutritional status",
+          "Monitor nutritional intake",
+          "Monitor body weight",
+          "Monitor trends in weight loss and gain",
+          "Ensure adequacy of nutritional intake",
+          "Encourage caloric intake according to the client’s nutritional needs",
+          "Provide nutrition guidance"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Nutritional condition, impaired",
+    "codigo_cipe_local": "CIPE_PB_NUTR_13",
+    "necessidade_humana": "Need for nutrition",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Progressive weight loss",
+      "Recent weight loss"
+    ],
+    "resultado": "Nutritional condition, positive",
+    "resultados_candidatos": [
+      "Nutritional condition, positive",
+      "Nutritional condition, effective",
+      "Nutritional condition, improved"
+    ],
+    "indicadores": [
+      "Fluid intake",
+      "Blood glucose",
+      "Serum albumin",
+      "Appetite",
+      "Waist circumference",
+      "Mid-arm muscle circumference"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess nutritional status",
+          "Assess food intake",
+          "Monitor nutritional status",
+          "Monitor nutritional intake",
+          "Monitor body weight",
+          "Monitor trends in weight loss and gain",
+          "Obtain data on nutritional condition",
+          "Ensure adequacy of nutritional intake"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Swallowing, altered",
+    "codigo_cipe_local": "CIPE_PB_NUTR_14",
+    "necessidade_humana": "Need for nutrition",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Difficulty chewing or swallowing"
+    ],
+    "resultado": "Ability to swallow, adequate",
+    "resultados_candidatos": [
+      "Ability to swallow, adequate",
+      "Swallowing, effective",
+      "Swallowing, improved"
+    ],
+    "indicadores": [
+      "Fluid intake",
+      "Blood glucose",
+      "Serum albumin",
+      "Appetite",
+      "Waist circumference",
+      "Mid-arm muscle circumference"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess swallowing conditions",
+          "Monitor food intake",
+          "Obtain data on swallowing",
+          "Offer a straw for liquid foods",
+          "Help the client position themselves appropriately for eating",
+          "Help the person sit before eating or being fed",
+          "Assist the client with feeding"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Dyspepsia (or indigestion)",
+    "codigo_cipe_local": "CIPE_PB_NUTR_16",
+    "necessidade_humana": "Need for nutrition",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Digestive problems"
+    ],
+    "resultado": "Dyspepsia (or indigestion), absent",
+    "resultados_candidatos": [
+      "Dyspepsia (or indigestion), absent",
+      "Dyspepsia (or indigestion), decreased"
+    ],
+    "indicadores": [
+      "Fluid intake",
+      "Blood glucose",
+      "Serum albumin",
+      "Appetite",
+      "Waist circumference",
+      "Mid-arm muscle circumference"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess food intake",
+          "Monitor food intake",
+          "Divide the amount of food at each meal",
+          "Offer food frequently and in small amounts",
+          "Offer small, frequent meals",
+          "Instruct the client to divide the amount of food at meals",
+          "Instruct the client to remain seated for 30 minutes after finishing the meal"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Loss of appetite",
+    "codigo_cipe_local": "CIPE_PB_NUTR_19",
+    "necessidade_humana": "Need for nutrition",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Food refusal",
+      "Reported lack of appetite"
+    ],
+    "resultado": "Appetite, improved",
+    "resultados_candidatos": [
+      "Appetite, improved",
+      "Appetite, normal"
+    ],
+    "indicadores": [
+      "Fluid intake",
+      "Blood glucose",
+      "Serum albumin",
+      "Appetite",
+      "Waist circumference",
+      "Mid-arm muscle circumference"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess nutritional status",
+          "Assess food intake",
+          "Monitor nutritional status",
+          "Monitor food intake",
+          "Monitor food preferences",
+          "Obtain data on appetite",
+          "Encourage food intake according to nutritional needs and food preferences",
+          "Investigate food preferences"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Gastrointestinal system function, impaired",
+    "codigo_cipe_local": "CIPE_PB_NUTR_20",
+    "necessidade_humana": "Need for nutrition",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Digestive problems"
+    ],
+    "resultado": "Gastrointestinal system function, effective",
+    "resultados_candidatos": [
+      "Gastrointestinal system function, effective",
+      "Effective gastrointestinal system process",
+      "Improved gastrointestinal system process"
+    ],
+    "indicadores": [
+      "Fluid intake",
+      "Blood glucose",
+      "Serum albumin",
+      "Appetite",
+      "Waist circumference",
+      "Mid-arm muscle circumference"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess food intake",
+          "Monitor food intake",
+          "Monitor for nausea and vomiting",
+          "Record frequency, volume, and appearance of vomiting",
+          "Check feeding in a child presenting with vomiting",
+          "Divide the amount of food at each meal",
+          "Offer small, frequent meals"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Insufficient or deficient food intake",
+    "codigo_cipe_local": "CIPE_PB_NUTR_22",
+    "necessidade_humana": "Need for nutrition",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Evidence of insufficient caloric intake",
+      "Food refusal",
+      "Reported lack of appetite"
+    ],
+    "resultado": "Food intake, adequate",
+    "resultados_candidatos": [
+      "Food intake, adequate",
+      "Food intake, improved",
+      "Food intake, sufficient"
+    ],
+    "indicadores": [
+      "Fluid intake",
+      "Blood glucose",
+      "Serum albumin",
+      "Appetite",
+      "Waist circumference",
+      "Mid-arm muscle circumference"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess food intake",
+          "Assess whether current intake meets the client’s nutritional needs",
+          "Monitor food intake",
+          "Obtain data on food intake",
+          "Assist with food or fluid intake",
+          "Ensure adequacy of nutritional intake",
+          "Assist the client with feeding",
+          "Encourage food intake according to nutritional needs and food preferences"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Intolerance to diet",
+    "codigo_cipe_local": "CIPE_PB_NUTR_26",
+    "necessidade_humana": "Need for nutrition",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Frequent nausea"
+    ],
+    "resultado": "Diet intolerance, decreased",
+    "resultados_candidatos": [
+      "Diet intolerance, decreased",
+      "Diet tolerance"
+    ],
+    "indicadores": [
+      "Fluid intake",
+      "Blood glucose",
+      "Serum albumin",
+      "Appetite",
+      "Waist circumference",
+      "Mid-arm muscle circumference"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess diet acceptance",
+          "Monitor for nausea and vomiting",
+          "Observe diet acceptance",
+          "Record diet acceptance",
+          "Record frequency, volume, and appearance of vomiting",
+          "Report diet acceptance",
+          "Advance the dietary regimen",
+          "Divide the amount of food at each meal"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risk of desnutrition",
+    "codigo_cipe_local": "CIPE_PB_NUTR_32",
+    "necessidade_humana": "Need for nutrition",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Progressive weight loss",
+      "Recent weight loss"
+    ],
+    "resultado": "Nutritional intake, adequate",
+    "resultados_candidatos": [
+      "Nutritional intake, adequate",
+      "Risk of desnutrition, absent"
+    ],
+    "indicadores": [
+      "Fluid intake",
+      "Blood glucose",
+      "Serum albumin",
+      "Appetite",
+      "Waist circumference",
+      "Mid-arm muscle circumference"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess nutritional status",
+          "Assess food intake",
+          "Assess whether current intake meets the client’s nutritional needs",
+          "Monitor nutritional status",
+          "Monitor nutritional intake",
+          "Monitor body weight",
+          "Monitor trends in weight loss and gain",
+          "Obtain data on food intake"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risk of nutritional deficit",
+    "codigo_cipe_local": "CIPE_PB_NUTR_33",
+    "necessidade_humana": "Need for nutrition",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Evidence of insufficient caloric intake"
+    ],
+    "resultado": "Nutritional intake, effective",
+    "resultados_candidatos": [
+      "Nutritional intake, effective",
+      "Risk of nutritional deficit, absent"
+    ],
+    "indicadores": [
+      "Fluid intake",
+      "Blood glucose",
+      "Serum albumin",
+      "Appetite",
+      "Waist circumference",
+      "Mid-arm muscle circumference"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess nutritional status",
+          "Assess food intake",
+          "Assess whether current intake meets the client’s nutritional needs",
+          "Monitor nutritional status",
+          "Monitor nutritional intake",
+          "Monitor body weight",
+          "Monitor trends in weight loss and gain",
+          "Obtain data on food intake"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Ineffective airway clearance",
+    "codigo_cipe_local": "CIPE_PB_OXIG_08",
+    "necessidade_humana": "Need for oxygenation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "high",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Adventitious sounds (crackles)",
+      "Adventitious sounds (rhonchi)",
+      "Adventitious sounds (wheezes)",
+      "Thick or abundant respiratory secretions"
+    ],
+    "resultado": "Effective airway clearance",
+    "resultados_candidatos": [
+      "Effective airway clearance",
+      "Clear airways"
+    ],
+    "indicadores": [
+      "Partial pressure of oxygen (PaO2)",
+      "Oxygen saturation (SpO2)",
+      "Ventilation-perfusion balance",
+      "Airway patency",
+      "Partial pressure of carbon dioxide (PaCO2)",
+      "Auscultation of breath sounds"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Maintain airway patency",
+          "Monitor characteristics of respiratory secretions",
+          "Monitor respiratory condition",
+          "Implement oropharyngeal suction care",
+          "Implement tracheostomy suction care",
+          "Implement endotracheal and oropharyngeal suction care",
+          "Implement nasopharyngeal suction care",
+          "Auscultate breath sounds"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Dyspnea",
+    "codigo_cipe_local": "CIPE_PB_OXIG_09",
+    "necessidade_humana": "Need for oxygenation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Dyspnea",
+      "Dyspnea on exertion",
+      "Tachypnea"
+    ],
+    "resultado": "Dyspnea, absent",
+    "resultados_candidatos": [
+      "Dyspnea, absent",
+      "Respiratory pattern, normal"
+    ],
+    "indicadores": [
+      "Partial pressure of oxygen (PaO2)",
+      "Oxygen saturation (SpO2)",
+      "Ventilation-perfusion balance",
+      "Airway patency",
+      "Partial pressure of carbon dioxide (PaCO2)",
+      "Auscultation of breath sounds"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor blood oxygen saturation using a pulse oximeter",
+          "Assess respiratory status",
+          "Assess the pattern of respiratory movements",
+          "Monitor respiratory condition",
+          "Monitor ventilatory pattern",
+          "Obtain data on respiratory condition",
+          "Monitor breathing",
+          "Check respiratory rate"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Ineffective airway clearance",
+    "codigo_cipe_local": "CIPE_PB_OXIG_13",
+    "necessidade_humana": "Need for oxygenation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "high",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Adventitious sounds (rhonchi)",
+      "Thick or abundant respiratory secretions"
+    ],
+    "resultado": "Clear airways",
+    "resultados_candidatos": [
+      "Clear airways",
+      "Effective airway clearance"
+    ],
+    "indicadores": [
+      "Partial pressure of oxygen (PaO2)",
+      "Oxygen saturation (SpO2)",
+      "Ventilation-perfusion balance",
+      "Airway patency",
+      "Partial pressure of carbon dioxide (PaCO2)",
+      "Auscultation of breath sounds"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Maintain airway patency",
+          "Monitor characteristics of respiratory secretions",
+          "Monitor respiratory condition",
+          "Record appearance of secretion",
+          "Implement oropharyngeal suction care",
+          "Implement tracheostomy suction care",
+          "Implement endotracheal and oropharyngeal suction care",
+          "Implement nasopharyngeal suction care"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Respiratory pattern, altered",
+    "codigo_cipe_local": "CIPE_PB_OXIG_14",
+    "necessidade_humana": "Need for oxygenation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Altered respiratory rate",
+      "Adventitious sounds (wheezes)",
+      "Tachypnea",
+      "Use of accessory muscles"
+    ],
+    "resultado": "Respiratory pattern, normal",
+    "resultados_candidatos": [
+      "Respiratory pattern, normal",
+      "Respiratory pattern, adequate",
+      "Respiratory pattern, effective"
+    ],
+    "indicadores": [
+      "Partial pressure of oxygen (PaO2)",
+      "Oxygen saturation (SpO2)",
+      "Ventilation-perfusion balance",
+      "Airway patency",
+      "Partial pressure of carbon dioxide (PaCO2)",
+      "Auscultation of breath sounds"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess respiratory status",
+          "Assess the pattern of respiratory movements",
+          "Monitor respiratory condition",
+          "Monitor ventilatory pattern",
+          "Obtain data on respiratory condition",
+          "Monitor breathing",
+          "Check respiratory rate",
+          "Auscultate breath sounds"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Breathing, impaired",
+    "codigo_cipe_local": "CIPE_PB_OXIG_15",
+    "necessidade_humana": "Need for oxygenation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "high",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Dyspnea",
+      "Altered respiratory rate",
+      "Hypoventilation",
+      "O2 saturation < 90%",
+      "Use of accessory muscles"
+    ],
+    "resultado": "Spontaneous breathing, adequate",
+    "resultados_candidatos": [
+      "Spontaneous breathing, adequate",
+      "Spontaneous breathing, improved",
+      "Spontaneous ventilation"
+    ],
+    "indicadores": [
+      "Partial pressure of oxygen (PaO2)",
+      "Oxygen saturation (SpO2)",
+      "Ventilation-perfusion balance",
+      "Airway patency",
+      "Partial pressure of carbon dioxide (PaCO2)",
+      "Auscultation of breath sounds"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor blood oxygen saturation using a pulse oximeter",
+          "Assess respiratory status",
+          "Assess the pattern of respiratory movements",
+          "Monitor ventilatory pattern",
+          "Obtain data on respiratory condition",
+          "Maintain ventilation",
+          "Monitor breathing",
+          "Check respiratory rate"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risk of apnea",
+    "codigo_cipe_local": "CIPE_PB_OXIG_18",
+    "necessidade_humana": "Need for oxygenation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "high",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Inability to maintain effective breathing"
+    ],
+    "resultado": "Risk of apnea absent",
+    "resultados_candidatos": [
+      "Risk of apnea absent"
+    ],
+    "indicadores": [
+      "Partial pressure of oxygen (PaO2)",
+      "Oxygen saturation (SpO2)",
+      "Ventilation-perfusion balance",
+      "Airway patency",
+      "Partial pressure of carbon dioxide (PaCO2)",
+      "Auscultation of breath sounds"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Obtain data on respiratory condition using a monitoring device",
+          "Assess respiratory status",
+          "Monitor ventilatory pattern",
+          "Monitor breathing",
+          "Obtain data on risk of apnea",
+          "Check respiratory rate",
+          "Instruct the family about monitoring respiratory condition",
+          "Report changes in respiratory pattern"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risk of aspiration",
+    "codigo_cipe_local": "CIPE_PB_OXIG_20",
+    "necessidade_humana": "Need for oxygenation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Difficulty chewing or swallowing",
+      "Decreased cough and swallow reflex",
+      "Use of sedatives"
+    ],
+    "resultado": "Aspiration, absent",
+    "resultados_candidatos": [
+      "Aspiration, absent",
+      "Risk of aspiration, absent",
+      "Risk of aspiration, decreased"
+    ],
+    "indicadores": [
+      "Partial pressure of oxygen (PaO2)",
+      "Oxygen saturation (SpO2)",
+      "Ventilation-perfusion balance",
+      "Airway patency",
+      "Partial pressure of carbon dioxide (PaCO2)",
+      "Auscultation of breath sounds"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess risk of aspiration",
+          "Maintain airway patency",
+          "Monitor respiratory condition",
+          "Monitor signs and symptoms of aspiration",
+          "Implement oropharyngeal suction care",
+          "Instruct the family about monitoring respiratory condition",
+          "Maintain head of bed elevation",
+          "Auscultate breath sounds"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Ineffective gas exchange",
+    "codigo_cipe_local": "CIPE_PB_OXIG_25",
+    "necessidade_humana": "Need for oxygenation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "high",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Cyanosis",
+      "Cyanotic extremities",
+      "Hypercapnia",
+      "Hypoxemia",
+      "Adventitious sounds (crackles)",
+      "O2 saturation < 90%"
+    ],
+    "resultado": "Troca de gases, adequate",
+    "resultados_candidatos": [
+      "Troca de gases, adequate",
+      "Effective gas exchange",
+      "Troca de gases, normal"
+    ],
+    "indicadores": [
+      "Partial pressure of oxygen (PaO2)",
+      "Oxygen saturation (SpO2)",
+      "Ventilation-perfusion balance",
+      "Airway patency",
+      "Partial pressure of carbon dioxide (PaCO2)",
+      "Auscultation of breath sounds"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor blood oxygen saturation using a pulse oximeter",
+          "Assess respiratory status",
+          "Assess peripheral perfusion",
+          "Monitor respiratory condition",
+          "Obtain data on respiratory condition",
+          "Check oximetry",
+          "Auscultate breath sounds",
+          "Interpret arterial blood gas"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Unstable blood glucose",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_HORMON_03",
+    "necessidade_humana": "Hormonal regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Signs of hypo- or hyperglycemia",
+      "Use of insulin or antidiabetic agents"
+    ],
+    "resultado": "Stable blood glucose",
+    "resultados_candidatos": [
+      "Stable blood glucose"
+    ],
+    "indicadores": [
+      "Blood glucose",
+      "Calcitonin",
+      "Cortisol",
+      "Serum calcium",
+      "Estrogen",
+      "Serum phosphorus"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Check capillary blood glucose",
+          "Maintain venous access when appropriate",
+          "Monitor blood glucose",
+          "Encourage oral fluid intake",
+          "Encourage self-monitoring of blood glucose levels",
+          "Provide guidance on the importance of glucose monitoring",
+          "Encourage adherence to diet and physical exercise regimen",
+          "Monitor blood glucose"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Hyperglycemia",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_HORMON_04",
+    "necessidade_humana": "Hormonal regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Diabetes",
+      "Signs of hypo- or hyperglycemia",
+      "Use of insulin or antidiabetic agents"
+    ],
+    "resultado": "Stable blood glucose",
+    "resultados_candidatos": [
+      "Stable blood glucose",
+      "Hyperglycemia absent"
+    ],
+    "indicadores": [
+      "Blood glucose",
+      "Calcitonin",
+      "Cortisol",
+      "Serum calcium",
+      "Estrogen",
+      "Serum phosphorus"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Check capillary blood glucose",
+          "Maintain venous access when appropriate",
+          "Monitor blood glucose",
+          "Encourage oral fluid intake",
+          "Encourage self-monitoring of blood glucose levels",
+          "Manage hyperglycemia",
+          "Provide guidance on the importance of glucose monitoring",
+          "Provide guidance on signs and symptoms of hypoglycemia and hyperglycemia"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Hypoglycemia",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_HORMON_05",
+    "necessidade_humana": "Hormonal regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Diabetes",
+      "Signs of hypo- or hyperglycemia",
+      "Use of insulin or antidiabetic agents"
+    ],
+    "resultado": "Stable blood glucose",
+    "resultados_candidatos": [
+      "Stable blood glucose",
+      "Hypoglycemia absent"
+    ],
+    "indicadores": [
+      "Blood glucose",
+      "Calcitonin",
+      "Cortisol",
+      "Serum calcium",
+      "Estrogen",
+      "Serum phosphorus"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Check capillary blood glucose",
+          "Maintain venous access when appropriate",
+          "Monitor blood glucose",
+          "Encourage oral fluid intake",
+          "Encourage self-monitoring of blood glucose levels",
+          "Manage hypoglycemia",
+          "Provide guidance on the importance of glucose monitoring",
+          "Provide guidance on signs and symptoms of hypoglycemia and hyperglycemia"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risk of unstable blood glucose",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_HORMON_09",
+    "necessidade_humana": "Hormonal regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Diabetes",
+      "Metabolic disorder",
+      "Endocrine disorders",
+      "Use of insulin or antidiabetic agents"
+    ],
+    "resultado": "Risk of unstable blood glucose, absent",
+    "resultados_candidatos": [
+      "Risk of unstable blood glucose, absent",
+      "Risk of unstable blood glucose, decreased"
+    ],
+    "indicadores": [
+      "Blood glucose",
+      "Calcitonin",
+      "Cortisol",
+      "Serum calcium",
+      "Estrogen",
+      "Serum phosphorus"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Check capillary blood glucose",
+          "Identify the cause of unstable blood glucose",
+          "Monitor blood glucose",
+          "Encourage oral fluid intake",
+          "Encourage self-monitoring of blood glucose levels",
+          "Provide guidance on the importance of glucose monitoring",
+          "Provide guidance on signs and symptoms of hypoglycemia and hyperglycemia",
+          "Encourage adherence to diet and physical exercise regimen"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Mental activity: comprehension, altered",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_NEUROL_04",
+    "necessidade_humana": "Neurological regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Reported inadequate understanding"
+    ],
+    "resultado": "Mental activity: comprehension, improved",
+    "resultados_candidatos": [
+      "Mental activity: comprehension, improved",
+      "Mental activity: comprehension, adequate"
+    ],
+    "indicadores": [
+      "Level of consciousness",
+      "Intracranial pressure",
+      "Seizures",
+      "Glasgow Coma Scale",
+      "Respiratory pattern",
+      "Pupillary reactivity"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess neurological status",
+          "Monitor neurological condition",
+          "Assess the person’s mental capacity",
+          "Obtain data on cognition",
+          "Observe the person's mental state",
+          "Avoid frustrating the person with questions they cannot answer",
+          "Explain tasks in simple terms"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Mental activity: thought content, altered",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_NEUROL_05",
+    "necessidade_humana": "Neurological regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Incoherent thinking"
+    ],
+    "resultado": "Mental activity: thought content, adequate",
+    "resultados_candidatos": [
+      "Mental activity: thought content, adequate",
+      "Mental activity: thought content, improved"
+    ],
+    "indicadores": [
+      "Level of consciousness",
+      "Intracranial pressure",
+      "Seizures",
+      "Glasgow Coma Scale",
+      "Respiratory pattern",
+      "Pupillary reactivity"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess neurological status",
+          "Monitor neurological condition",
+          "Obtain data on neurological condition",
+          "Assess the person’s mental capacity",
+          "Obtain data on cognition",
+          "Observe the person's mental state",
+          "Electroconvulsive therapy care",
+          "Stimulate memory by repeating the last thought expressed by the person"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Cognition, impaired",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_NEUROL_07",
+    "necessidade_humana": "Neurological regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Forgetting instructions"
+    ],
+    "resultado": "Cognition, within normal limits",
+    "resultados_candidatos": [
+      "Cognition, within normal limits",
+      "Cognition, improved"
+    ],
+    "indicadores": [
+      "Level of consciousness",
+      "Intracranial pressure",
+      "Seizures",
+      "Glasgow Coma Scale",
+      "Respiratory pattern",
+      "Pupillary reactivity"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess neurological status",
+          "Monitor neurological condition",
+          "Obtain data on neurological condition",
+          "Assess the person’s mental capacity",
+          "Obtain data on cognition",
+          "Maintain adequate sleep/wake pattern",
+          "Observe the person's mental state",
+          "Stimulate memory by repeating the last thought expressed by the person"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Acute confusion",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_NEUROL_09",
+    "necessidade_humana": "Neurological regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "high",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Disorientation in time and space",
+      "Fluctuating level of consciousness",
+      "Incoherent thinking"
+    ],
+    "resultado": "Acute confusion, absent",
+    "resultados_candidatos": [
+      "Acute confusion, absent",
+      "Acute confusion, decreased"
+    ],
+    "indicadores": [
+      "Level of consciousness",
+      "Intracranial pressure",
+      "Seizures",
+      "Glasgow Coma Scale",
+      "Respiratory pattern",
+      "Pupillary reactivity"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess changes in level of consciousness",
+          "Assess level of consciousness",
+          "Monitor changes in the person’s level of consciousness",
+          "Obtain data on consciousness (cognition)",
+          "Report change in level of consciousness",
+          "Maintain adequate sleep/wake pattern",
+          "Inform the person about number of people, time, and location in the unit",
+          "Investigate contributing factors to mental confusion"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Motor coordination, altered",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_NEUROL_12",
+    "necessidade_humana": "Neurological regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Impaired body movement balance"
+    ],
+    "resultado": "Motor coordination, adequate",
+    "resultados_candidatos": [
+      "Motor coordination, adequate",
+      "Motor coordination, improved"
+    ],
+    "indicadores": [
+      "Level of consciousness",
+      "Intracranial pressure",
+      "Seizures",
+      "Glasgow Coma Scale",
+      "Respiratory pattern",
+      "Pupillary reactivity"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess neurological status",
+          "Monitor neurological condition",
+          "Obtain data on neurological condition",
+          "Obtain data on fine motor function",
+          "Observe the person's mental state",
+          "Explain tasks in simple terms"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Memory deficit",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_NEUROL_15",
+    "necessidade_humana": "Neurological regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Difficulty remembering recent events",
+      "Reported memory lapses"
+    ],
+    "resultado": "Memory deficit, absent",
+    "resultados_candidatos": [
+      "Memory deficit, absent",
+      "Memory deficit, improved"
+    ],
+    "indicadores": [
+      "Level of consciousness",
+      "Intracranial pressure",
+      "Seizures",
+      "Glasgow Coma Scale",
+      "Respiratory pattern",
+      "Pupillary reactivity"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess the person’s mental capacity",
+          "Obtain data on cognition",
+          "Obtain data on memory",
+          "Observe the person's mental state",
+          "Stimulate memory by repeating the last thought expressed by the person",
+          "Inform the person about number of people, time, and location in the unit"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Impaired balance",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_NEUROL_16",
+    "necessidade_humana": "Neurological regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Impaired body movement balance",
+      "Unstable balance"
+    ],
+    "resultado": "Improved balance",
+    "resultados_candidatos": [
+      "Improved balance",
+      "Normal balance"
+    ],
+    "indicadores": [
+      "Level of consciousness",
+      "Intracranial pressure",
+      "Seizures",
+      "Glasgow Coma Scale",
+      "Respiratory pattern",
+      "Pupillary reactivity"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess changes in level of consciousness",
+          "Assess level of consciousness",
+          "Monitor changes in the person’s level of consciousness",
+          "Assess neurological status",
+          "Monitor neurological condition",
+          "Obtain data on neurological condition",
+          "Observe the person's mental state"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Nervous system function, impaired",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_NEUROL_17",
+    "necessidade_humana": "Neurological regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "high",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Decreased level of consciousness",
+      "Fluctuating level of consciousness",
+      "Increased intracranial pressure",
+      "Unequal or nonreactive pupils"
+    ],
+    "resultado": "Nervous system function, effective",
+    "resultados_candidatos": [
+      "Nervous system function, effective",
+      "Nervous system function, improved",
+      "Effective nervous system process"
+    ],
+    "indicadores": [
+      "Level of consciousness",
+      "Intracranial pressure",
+      "Seizures",
+      "Glasgow Coma Scale",
+      "Respiratory pattern",
+      "Pupillary reactivity"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess changes in level of consciousness",
+          "Assess level of consciousness",
+          "Monitor changes in the person’s level of consciousness",
+          "Assess neurological status",
+          "Monitor neurological condition",
+          "Obtain data on neurological condition"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Memory, impaired",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_NEUROL_19",
+    "necessidade_humana": "Neurological regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Difficulty remembering recent events",
+      "Forgetting instructions",
+      "Reported memory lapses"
+    ],
+    "resultado": "Memory, effective",
+    "resultados_candidatos": [
+      "Memory, effective",
+      "Memory, improved"
+    ],
+    "indicadores": [
+      "Level of consciousness",
+      "Intracranial pressure",
+      "Seizures",
+      "Glasgow Coma Scale",
+      "Respiratory pattern",
+      "Pupillary reactivity"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess the person’s mental capacity",
+          "Obtain data on cognition",
+          "Obtain data on memory",
+          "Observe the person's mental state",
+          "Stimulate memory by repeating the last thought expressed by the person",
+          "Inform the person about number of people, time, and location in the unit"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risk of acute confusion",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_NEUROL_22",
+    "necessidade_humana": "Neurological regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Metabolic disorder"
+    ],
+    "resultado": "Acute confusion, absent",
+    "resultados_candidatos": [
+      "Acute confusion, absent",
+      "Risk of acute confusion, absent",
+      "Risk of acute confusion, decreased"
+    ],
+    "indicadores": [
+      "Level of consciousness",
+      "Intracranial pressure",
+      "Seizures",
+      "Glasgow Coma Scale",
+      "Respiratory pattern",
+      "Pupillary reactivity"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess changes in level of consciousness",
+          "Assess level of consciousness",
+          "Monitor changes in the person’s level of consciousness",
+          "Obtain data on consciousness (cognition)",
+          "Report change in level of consciousness",
+          "Avoid frustrating the person with questions they cannot answer",
+          "Inform the person about number of people, time, and location in the unit"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risk of delirium",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_NEUROL_23",
+    "necessidade_humana": "Neurological regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "high",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Fluctuating level of consciousness"
+    ],
+    "resultado": "Delirium, absent",
+    "resultados_candidatos": [
+      "Delirium, absent",
+      "Risk of delirium absent",
+      "Decreased risk of delirium"
+    ],
+    "indicadores": [
+      "Level of consciousness",
+      "Intracranial pressure",
+      "Seizures",
+      "Glasgow Coma Scale",
+      "Respiratory pattern",
+      "Pupillary reactivity"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess changes in level of consciousness",
+          "Assess level of consciousness",
+          "Monitor changes in the person’s level of consciousness",
+          "Monitor confusion",
+          "Obtain data on delirium",
+          "Obtain data on orientation",
+          "Report change in level of consciousness",
+          "Maintain adequate sleep/wake pattern"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Sedation",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_NEUROL_27",
+    "necessidade_humana": "Neurological regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Use of sedatives"
+    ],
+    "resultado": "Sedation, absent",
+    "resultados_candidatos": [
+      "Sedation, absent",
+      "Sedation, decreased"
+    ],
+    "indicadores": [
+      "Level of consciousness",
+      "Intracranial pressure",
+      "Seizures",
+      "Glasgow Coma Scale",
+      "Respiratory pattern",
+      "Pupillary reactivity"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess changes in level of consciousness",
+          "Assess level of consciousness",
+          "Monitor changes in the person’s level of consciousness",
+          "Assess neurological status",
+          "Monitor neurological condition",
+          "Observe the person's mental state",
+          "Observe signs of impregnation"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Fever",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_T_RMIC_01",
+    "necessidade_humana": "Thermal regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Chills",
+      "Fever"
+    ],
+    "resultado": "Fever, decreased",
+    "resultados_candidatos": [
+      "Fever, decreased"
+    ],
+    "indicadores": [
+      "Blood pressure",
+      "Dehydration",
+      "Headache",
+      "Muscle pain",
+      "Radial pulse rate",
+      "Respiratory rate"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor body temperature",
+          "Manage fever",
+          "Administer medication to a child with temperature above 38°C according to protocol",
+          "Administer medication for fever",
+          "Measure/check body temperature",
+          "Provide a bath if axillary temperature is > 37.4°C"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Hyperthermia",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_T_RMIC_02",
+    "necessidade_humana": "Thermal regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Fever"
+    ],
+    "resultado": "Hyperthermia, absent",
+    "resultados_candidatos": [
+      "Hyperthermia, absent",
+      "Adequate body temperature"
+    ],
+    "indicadores": [
+      "Blood pressure",
+      "Dehydration",
+      "Headache",
+      "Muscle pain",
+      "Radial pulse rate",
+      "Respiratory rate"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor vital signs",
+          "Monitor body temperature",
+          "Assess thermoregulation response",
+          "Obtain data on risk of hyperthermia",
+          "Obtain data on thermoregulation",
+          "Record temperature",
+          "Check body temperature",
+          "Record the measured temperature"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Hypothermia",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_T_RMIC_03",
+    "necessidade_humana": "Thermal regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Shivering",
+      "Chills",
+      "Cold extremities",
+      "Cold skin",
+      "Core temperature < 35 °C"
+    ],
+    "resultado": "Adequate body temperature",
+    "resultados_candidatos": [
+      "Adequate body temperature",
+      "Hypothermia, absent"
+    ],
+    "indicadores": [
+      "Blood pressure",
+      "Dehydration",
+      "Headache",
+      "Muscle pain",
+      "Radial pulse rate",
+      "Respiratory rate"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor vital signs",
+          "Monitor body temperature",
+          "Assess thermoregulation response",
+          "Assess risk of hypothermia",
+          "Obtain data on thermoregulation",
+          "Record temperature",
+          "Check body temperature",
+          "Keep the person warm"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risk of imbalanced body temperature",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_T_RMIC_04",
+    "necessidade_humana": "Thermal regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Reduced ability to sweat or shiver",
+      "Extreme environmental exposure",
+      "Fluctuations in body temperature"
+    ],
+    "resultado": "Risk of imbalanced body temperature absent",
+    "resultados_candidatos": [
+      "Risk of imbalanced body temperature absent",
+      "Decreased risk of imbalanced body temperature"
+    ],
+    "indicadores": [
+      "Blood pressure",
+      "Dehydration",
+      "Headache",
+      "Muscle pain",
+      "Radial pulse rate",
+      "Respiratory rate"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor vital signs",
+          "Monitor body temperature",
+          "Assess thermoregulation response",
+          "Obtain data on thermoregulation",
+          "Record temperature",
+          "Check body temperature",
+          "Record the measured temperature",
+          "Measure/check body temperature"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risk of hyperthermia",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_T_RMIC_05",
+    "necessidade_humana": "Thermal regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Extreme environmental exposure"
+    ],
+    "resultado": "Hyperthermia, absent",
+    "resultados_candidatos": [
+      "Hyperthermia, absent",
+      "Risk of hyperthermia absent",
+      "Decreased risk of hyperthermia"
+    ],
+    "indicadores": [
+      "Blood pressure",
+      "Dehydration",
+      "Headache",
+      "Muscle pain",
+      "Radial pulse rate",
+      "Respiratory rate"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor vital signs",
+          "Monitor body temperature",
+          "Obtain data on risk of hyperthermia",
+          "Record temperature",
+          "Check body temperature",
+          "Instruct mother/caregiver to seek healthcare services if the child has fever",
+          "Instruct mother/caregiver of a child with high fever to seek emergency services",
+          "Record the measured temperature"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risk of hypothermia",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_T_RMIC_06",
+    "necessidade_humana": "Thermal regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Extreme environmental exposure"
+    ],
+    "resultado": "Hypothermia, absent",
+    "resultados_candidatos": [
+      "Hypothermia, absent",
+      "Risk of hypothermia, absent",
+      "Risk of hypothermia, decreased"
+    ],
+    "indicadores": [
+      "Blood pressure",
+      "Dehydration",
+      "Headache",
+      "Muscle pain",
+      "Radial pulse rate",
+      "Respiratory rate"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor vital signs",
+          "Monitor body temperature",
+          "Assess risk of hypothermia",
+          "Record temperature",
+          "Check body temperature",
+          "Check temperature of heated crib",
+          "Maintain in heated crib",
+          "Keep the person warm"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Decreased body temperature",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_T_RMIC_08",
+    "necessidade_humana": "Thermal regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Core temperature < 35 °C"
+    ],
+    "resultado": "Body temperature within normal limits",
+    "resultados_candidatos": [
+      "Body temperature within normal limits",
+      "Improved body temperature"
+    ],
+    "indicadores": [
+      "Blood pressure",
+      "Dehydration",
+      "Headache",
+      "Muscle pain",
+      "Radial pulse rate",
+      "Respiratory rate"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor vital signs",
+          "Monitor body temperature",
+          "Assess thermoregulation response",
+          "Obtain data on thermoregulation",
+          "Record temperature",
+          "Check body temperature",
+          "Implement measures for hyperthermia according to protocol",
+          "Keep the person warm"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Ineffective thermoregulation",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_T_RMIC_09",
+    "necessidade_humana": "Thermal regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Shivering",
+      "Chills",
+      "Reduced ability to sweat or shiver"
+    ],
+    "resultado": "Thermoregulation, effective",
+    "resultados_candidatos": [
+      "Thermoregulation, effective"
+    ],
+    "indicadores": [
+      "Blood pressure",
+      "Dehydration",
+      "Headache",
+      "Muscle pain",
+      "Radial pulse rate",
+      "Respiratory rate"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor vital signs",
+          "Monitor body temperature",
+          "Assess thermoregulation response",
+          "Obtain data on thermoregulation",
+          "Record temperature",
+          "Check body temperature",
+          "Record the measured temperature",
+          "Measure/check body temperature"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Thermoregulation, impaired",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_T_RMIC_10",
+    "necessidade_humana": "Thermal regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Fluctuations in body temperature"
+    ],
+    "resultado": "Thermoregulation, effective",
+    "resultados_candidatos": [
+      "Thermoregulation, effective",
+      "Thermoregulation, improved"
+    ],
+    "indicadores": [
+      "Blood pressure",
+      "Dehydration",
+      "Headache",
+      "Muscle pain",
+      "Radial pulse rate",
+      "Respiratory rate"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor vital signs",
+          "Monitor body temperature",
+          "Assess thermoregulation response",
+          "Obtain data on thermoregulation",
+          "Record temperature",
+          "Check body temperature",
+          "Implement measures for hyperthermia according to protocol",
+          "Keep the person warm"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Hypovolemic shock",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_05",
+    "necessidade_humana": "Vascular regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "high",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Hemorrhage/trauma",
+      "Persistent hypotension",
+      "Hypovolemia",
+      "Tachycardia",
+      "Capillary refill time >3 s"
+    ],
+    "resultado": "Effective circulatory system process",
+    "resultados_candidatos": [
+      "Effective circulatory system process",
+      "Hypovolemic shock, interrupted"
+    ],
+    "indicadores": [
+      "Pulse pressure",
+      "Diastolic blood pressure",
+      "Mean arterial pressure",
+      "Systolic blood pressure",
+      "Central venous pressure",
+      "Chest pain"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor blood pressure",
+          "Monitor mean arterial pressure (MAP)",
+          "Monitor tissue perfusion",
+          "Monitor vital signs",
+          "Observe for signs of hypovolemic shock",
+          "Obtain data on tissue perfusion",
+          "Assess circulatory conditions",
+          "Maintain intravenous access"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Decreased cardiac output",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_09",
+    "necessidade_humana": "Vascular regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Cardiac arrhythmias"
+    ],
+    "resultado": "Adequate cardiac output",
+    "resultados_candidatos": [
+      "Adequate cardiac output",
+      "Improved cardiac output"
+    ],
+    "indicadores": [
+      "Pulse pressure",
+      "Diastolic blood pressure",
+      "Mean arterial pressure",
+      "Systolic blood pressure",
+      "Central venous pressure",
+      "Chest pain"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor blood pressure",
+          "Assess cardiac monitoring",
+          "Obtain data on cardiac condition using a monitoring device",
+          "Monitor cardiac condition",
+          "Obtain data on cardiac condition",
+          "Record vital signs",
+          "Check for arrhythmias",
+          "Report heart rate changes"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Peripheral edema",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_12",
+    "necessidade_humana": "Vascular regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Peripheral edema"
+    ],
+    "resultado": "Peripheral edema, absent",
+    "resultados_candidatos": [
+      "Peripheral edema, absent",
+      "Peripheral edema, decreased"
+    ],
+    "indicadores": [
+      "Pulse pressure",
+      "Diastolic blood pressure",
+      "Mean arterial pressure",
+      "Systolic blood pressure",
+      "Central venous pressure",
+      "Chest pain"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor blood pressure",
+          "Assess peripheral tissue perfusion",
+          "Assess presence of pulses",
+          "Monitor pulse pedioso",
+          "Monitor vital signs",
+          "Assess presence of edema",
+          "Obtain data on edema"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Cardiac function, impaired",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_16",
+    "necessidade_humana": "Vascular regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Cardiac arrhythmias",
+      "Coronary artery disease",
+      "Tachycardia"
+    ],
+    "resultado": "Cardiac function, effective",
+    "resultados_candidatos": [
+      "Cardiac function, effective",
+      "Cardiac function, improved"
+    ],
+    "indicadores": [
+      "Pulse pressure",
+      "Diastolic blood pressure",
+      "Mean arterial pressure",
+      "Systolic blood pressure",
+      "Central venous pressure",
+      "Chest pain"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess cardiac monitoring",
+          "Obtain data on cardiac condition using a monitoring device",
+          "Monitor cardiac condition",
+          "Obtain data on cardiac condition",
+          "Record vital signs",
+          "Check for arrhythmias",
+          "Report changes in cardiac rhythm",
+          "Obtain an electrocardiogram (ECG)"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Peripheral neurovascular function, impaired",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_17",
+    "necessidade_humana": "Vascular regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "high",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Extreme pain in an extremity",
+      "Decreased peripheral pulses"
+    ],
+    "resultado": "Peripheral neurovascular function, effective",
+    "resultados_candidatos": [
+      "Peripheral neurovascular function, effective",
+      "Effective neurovascular process"
+    ],
+    "indicadores": [
+      "Pulse pressure",
+      "Diastolic blood pressure",
+      "Mean arterial pressure",
+      "Systolic blood pressure",
+      "Central venous pressure",
+      "Chest pain"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess neurological status",
+          "Assess peripheral tissue perfusion",
+          "Assess presence of pulses",
+          "Monitor neurological condition",
+          "Monitor the person’s vital signs and physical condition",
+          "Monitor tissue perfusion",
+          "Monitor pulse pedioso",
+          "Obtain data on neurological condition"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Hypotension",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_20",
+    "necessidade_humana": "Vascular regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "high",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Orthostatic hypotension",
+      "Persistent hypotension"
+    ],
+    "resultado": "Hypotension, controlada",
+    "resultados_candidatos": [
+      "Hypotension, controlada",
+      "Blood pressure, normal"
+    ],
+    "indicadores": [
+      "Pulse pressure",
+      "Diastolic blood pressure",
+      "Mean arterial pressure",
+      "Systolic blood pressure",
+      "Central venous pressure",
+      "Chest pain"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor blood pressure",
+          "Monitor mean arterial pressure (MAP)",
+          "Monitor vital signs",
+          "Record blood pressure",
+          "Check blood pressure durante visita domiciliar",
+          "Maintain intravenous therapy",
+          "Record vital signs",
+          "Check change em vital signs"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Severe blood loss (specify route/source)",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_23",
+    "necessidade_humana": "Vascular regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "high",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Gastrointestinal bleeding",
+      "Hemorrhage/trauma"
+    ],
+    "resultado": "Blood loss, absent",
+    "resultados_candidatos": [
+      "Blood loss, absent",
+      "Mild blood loss",
+      "Moderate blood loss"
+    ],
+    "indicadores": [
+      "Pulse pressure",
+      "Diastolic blood pressure",
+      "Mean arterial pressure",
+      "Systolic blood pressure",
+      "Central venous pressure",
+      "Chest pain"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor bleeding",
+          "Monitor vital signs",
+          "Identify the source of bleeding",
+          "Identify risk of hemorrhage",
+          "Observe for signs of hemorrhage",
+          "Record vital signs",
+          "Detect changes in vital signs",
+          "Collect blood for tests"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Peripheral tissue perfusion, impaired",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_24",
+    "necessidade_humana": "Vascular regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "high",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Cyanosis",
+      "Extreme pain in an extremity",
+      "Cyanotic extremities",
+      "Cold extremities",
+      "Cold skin",
+      "Pale skin",
+      "Decreased peripheral pulses",
+      "Capillary refill time >3 s",
+      "Prolonged use of vasopressors"
+    ],
+    "resultado": "Peripheral tissue perfusion, improved",
+    "resultados_candidatos": [
+      "Peripheral tissue perfusion, improved",
+      "Peripheral tissue perfusion, effective",
+      "Peripheral tissue perfusion, normal"
+    ],
+    "indicadores": [
+      "Pulse pressure",
+      "Diastolic blood pressure",
+      "Mean arterial pressure",
+      "Systolic blood pressure",
+      "Central venous pressure",
+      "Chest pain"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor blood pressure",
+          "Assess peripheral tissue perfusion",
+          "Assess presence of pulses",
+          "Monitor tissue perfusion",
+          "Monitor pulse pedioso",
+          "Monitor vital signs",
+          "Obtain data on peripheral tissue perfusion",
+          "Obtain data on arterial blood flow using ultrasound"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Tissue perfusion: gastrointestinal, altered",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_28",
+    "necessidade_humana": "Vascular regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "high",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Gastrointestinal bleeding"
+    ],
+    "resultado": "Tissue perfusion: gastrointestinal, effective",
+    "resultados_candidatos": [
+      "Tissue perfusion: gastrointestinal, effective",
+      "Tissue perfusion: gastrointestinal, improved"
+    ],
+    "indicadores": [
+      "Pulse pressure",
+      "Diastolic blood pressure",
+      "Mean arterial pressure",
+      "Systolic blood pressure",
+      "Central venous pressure",
+      "Chest pain"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor blood pressure",
+          "Monitor mean arterial pressure (MAP)",
+          "Monitor tissue perfusion",
+          "Monitor vital signs",
+          "Obtain data on tissue perfusion",
+          "Assess circulatory conditions",
+          "Maintain intravenous therapy",
+          "Detect changes in vital signs"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "High blood pressure",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_32",
+    "necessidade_humana": "Vascular regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Elevated blood pressure",
+      "Severe hypertension"
+    ],
+    "resultado": "Blood pressure, high, controlada",
+    "resultados_candidatos": [
+      "Blood pressure, high, controlada"
+    ],
+    "indicadores": [
+      "Pulse pressure",
+      "Diastolic blood pressure",
+      "Mean arterial pressure",
+      "Systolic blood pressure",
+      "Central venous pressure",
+      "Chest pain"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor blood pressure",
+          "Record blood pressure",
+          "Monitor the person’s data trend: blood pressure",
+          "Report blood pressure changes",
+          "Assess usual blood pressure",
+          "Measure/check blood pressure",
+          "Instruct the hypertensive person on blood pressure control",
+          "Administer antihypertensive medication as medically prescribed"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Blood pressure, altered",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_35",
+    "necessidade_humana": "Vascular regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Elevated blood pressure",
+      "Severe hypertension",
+      "Labile blood pressure"
+    ],
+    "resultado": "Blood pressure, controlada",
+    "resultados_candidatos": [
+      "Blood pressure, controlada",
+      "Blood pressure, within normal limits"
+    ],
+    "indicadores": [
+      "Pulse pressure",
+      "Diastolic blood pressure",
+      "Mean arterial pressure",
+      "Systolic blood pressure",
+      "Central venous pressure",
+      "Chest pain"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor blood pressure",
+          "Record blood pressure",
+          "Check blood pressure",
+          "Record vital signs in the blood pressure monitoring logbook",
+          "Record vital signs",
+          "Check change em vital signs",
+          "Monitor the person’s data trend: blood pressure",
+          "Report blood pressure changes"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Fluid retention",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_37",
+    "necessidade_humana": "Vascular regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Peripheral edema"
+    ],
+    "resultado": "Fluid retention, absent",
+    "resultados_candidatos": [
+      "Fluid retention, absent",
+      "Fluid retention, decreased"
+    ],
+    "indicadores": [
+      "Pulse pressure",
+      "Diastolic blood pressure",
+      "Mean arterial pressure",
+      "Systolic blood pressure",
+      "Central venous pressure",
+      "Chest pain"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor blood pressure",
+          "Monitor tissue perfusion",
+          "Monitor vital signs",
+          "Assess circulatory conditions",
+          "Assess presence of edema",
+          "Obtain data on edema",
+          "Detect changes in vital signs",
+          "Monitor for edema"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risk of peripheral neurovascular dysfunction",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_39",
+    "necessidade_humana": "Vascular regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Immobilization with cast/device"
+    ],
+    "resultado": "Risk of peripheral neurovascular dysfunction, absent",
+    "resultados_candidatos": [
+      "Risk of peripheral neurovascular dysfunction, absent",
+      "Risk of peripheral neurovascular dysfunction, decreased"
+    ],
+    "indicadores": [
+      "Pulse pressure",
+      "Diastolic blood pressure",
+      "Mean arterial pressure",
+      "Systolic blood pressure",
+      "Central venous pressure",
+      "Chest pain"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess risk of ineffective capillary perfusion",
+          "Assess peripheral tissue perfusion",
+          "Assess presence of pulses",
+          "Monitor tissue perfusion",
+          "Monitor pulse pedioso",
+          "Monitor vital signs",
+          "Obtain data on peripheral tissue perfusion",
+          "Detect changes in vital signs"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risk of cardiac function, impaired",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_40",
+    "necessidade_humana": "Vascular regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Hyperlipidemia"
+    ],
+    "resultado": "Adequate cardiac process",
+    "resultados_candidatos": [
+      "Adequate cardiac process",
+      "Risk of cardiac function, absent"
+    ],
+    "indicadores": [
+      "Pulse pressure",
+      "Diastolic blood pressure",
+      "Mean arterial pressure",
+      "Systolic blood pressure",
+      "Central venous pressure",
+      "Chest pain"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess cardiac monitoring",
+          "Monitor cardiac condition",
+          "Obtain data on cardiac condition",
+          "Record vital signs",
+          "Identify cardiac status",
+          "Check for arrhythmias",
+          "Report heart rate changes",
+          "Report changes in cardiac rhythm"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risk of hemorrhage",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_41",
+    "necessidade_humana": "Vascular regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "high",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Coagulation changes/thrombocytopenia",
+      "Gastrointestinal bleeding",
+      "Hemorrhage/trauma",
+      "Use of anticoagulants"
+    ],
+    "resultado": "Adequate cardiac process",
+    "resultados_candidatos": [
+      "Adequate cardiac process",
+      "Risk of hemorrhage, absent"
+    ],
+    "indicadores": [
+      "Pulse pressure",
+      "Diastolic blood pressure",
+      "Mean arterial pressure",
+      "Systolic blood pressure",
+      "Central venous pressure",
+      "Chest pain"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess cardiac monitoring",
+          "Monitor bleeding",
+          "Monitor vital signs",
+          "Identify risk of hemorrhage",
+          "Monitor cardiac condition",
+          "Observe for signs of hemorrhage",
+          "Obtain data on cardiac condition",
+          "Record vital signs"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risk of ineffective tissue perfusion",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_42",
+    "necessidade_humana": "Vascular regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Labile blood pressure",
+      "Prolonged use of vasopressors"
+    ],
+    "resultado": "Ineffective tissue perfusion, absent",
+    "resultados_candidatos": [
+      "Ineffective tissue perfusion, absent",
+      "Risk of ineffective tissue perfusion, absent"
+    ],
+    "indicadores": [
+      "Pulse pressure",
+      "Diastolic blood pressure",
+      "Mean arterial pressure",
+      "Systolic blood pressure",
+      "Central venous pressure",
+      "Chest pain"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess risk of ineffective capillary perfusion",
+          "Monitor blood pressure",
+          "Assess presence of pulses",
+          "Monitor tissue perfusion",
+          "Monitor vital signs",
+          "Obtain data on tissue perfusion",
+          "Assess circulatory conditions",
+          "Detect changes in vital signs"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risk of tissue perfusion: cardiopulmonary, altered",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_43",
+    "necessidade_humana": "Vascular regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Coronary artery disease",
+      "Hyperlipidemia",
+      "Thromboembolism"
+    ],
+    "resultado": "Risk of tissue perfusion: cardiopulmonary altered, absent",
+    "resultados_candidatos": [
+      "Risk of tissue perfusion: cardiopulmonary altered, absent",
+      "Risk of tissue perfusion: cardiopulmonary altered, decreased"
+    ],
+    "indicadores": [
+      "Pulse pressure",
+      "Diastolic blood pressure",
+      "Mean arterial pressure",
+      "Systolic blood pressure",
+      "Central venous pressure",
+      "Chest pain"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor mean arterial pressure (MAP)",
+          "Assess cardiac monitoring",
+          "Monitor tissue perfusion",
+          "Monitor vital signs",
+          "Monitor cardiac condition",
+          "Monitor cardiac condition",
+          "Check effectiveness of intra-aortic balloon and/or pacemaker",
+          "Check hemodynamic parameters using a Swan-Ganz catheter"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risk of tissue perfusion: cerebral, altered",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_44",
+    "necessidade_humana": "Vascular regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "high",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "History of stroke",
+      "Increased intracranial pressure",
+      "Unequal or nonreactive pupils"
+    ],
+    "resultado": "Risk of tissue perfusion: cerebral, absent",
+    "resultados_candidatos": [
+      "Risk of tissue perfusion: cerebral, absent",
+      "Risk of tissue perfusion: cerebral, decreased"
+    ],
+    "indicadores": [
+      "Pulse pressure",
+      "Diastolic blood pressure",
+      "Mean arterial pressure",
+      "Systolic blood pressure",
+      "Central venous pressure",
+      "Chest pain"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor blood pressure",
+          "Monitor mean arterial pressure (MAP)",
+          "Monitor tissue perfusion",
+          "Monitor vital signs",
+          "Obtain data on tissue perfusion",
+          "Assess circulatory conditions",
+          "Maintain intravenous therapy",
+          "Check change em vital signs"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risk of tissue perfusion: renal, altered",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_47",
+    "necessidade_humana": "Vascular regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Medication-related nephrotoxicity"
+    ],
+    "resultado": "Risk of tissue perfusion: renal altered, absent",
+    "resultados_candidatos": [
+      "Risk of tissue perfusion: renal altered, absent",
+      "Risk of tissue perfusion: renal altered, decreased"
+    ],
+    "indicadores": [
+      "Pulse pressure",
+      "Diastolic blood pressure",
+      "Mean arterial pressure",
+      "Systolic blood pressure",
+      "Central venous pressure",
+      "Chest pain"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess risk of ineffective capillary perfusion",
+          "Monitor blood pressure",
+          "Monitor mean arterial pressure (MAP)",
+          "Monitor tissue perfusion",
+          "Monitor vital signs",
+          "Maintain intravenous therapy",
+          "Detect changes in vital signs",
+          "Collect blood for tests"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Exposure to contamination",
+    "codigo_cipe_local": "CIPE_PB_SEGURAN_A_F_SIC_22",
+    "necessidade_humana": "Physical and environmental safety",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Exposure to contaminating agents"
+    ],
+    "resultado": "Exposure to contamination, absent",
+    "resultados_candidatos": [
+      "Exposure to contamination, absent"
+    ],
+    "indicadores": [
+      "Knowledge of safety practices",
+      "Knowledge of safety resources",
+      "Use of safety devices",
+      "Fall prevention",
+      "Environmental adaptation to reduce risks",
+      "Risk avoidance"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Implement safety regimen",
+          "Control infection in the environment",
+          "Maintain respiratory precaution",
+          "Obtain data on exposure to contagion",
+          "Prevent cross-infection",
+          "Maintain blood and fluid precautions",
+          "Maintain enteric precaution",
+          "Provide guidance on prevention of cross-infection"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Injury",
+    "codigo_cipe_local": "CIPE_PB_SEGURAN_A_F_SIC_30",
+    "necessidade_humana": "Physical and environmental safety",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Fractured teeth",
+      "Presence of incision or recent trauma"
+    ],
+    "resultado": "Injury, absent",
+    "resultados_candidatos": [
+      "Injury, absent"
+    ],
+    "indicadores": [
+      "Knowledge of safety practices",
+      "Knowledge of safety resources",
+      "Use of safety devices",
+      "Fall prevention",
+      "Environmental adaptation to reduce risks",
+      "Risk avoidance"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Manage environmental safety",
+          "Provide guidance on safety measures",
+          "Provide safety devices",
+          "Provide safety equipment",
+          "Prevent mechanical injury",
+          "Prevent mechanical trauma",
+          "Minimize the person’s exposure to environmental risk factors"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Ineffective protection",
+    "codigo_cipe_local": "CIPE_PB_SEGURAN_A_F_SIC_43",
+    "necessidade_humana": "Physical and environmental safety",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Decreased cough and swallow reflex"
+    ],
+    "resultado": "Protection, effective",
+    "resultados_candidatos": [
+      "Protection, effective",
+      "Protection, improved"
+    ],
+    "indicadores": [
+      "Knowledge of safety practices",
+      "Knowledge of safety resources",
+      "Use of safety devices",
+      "Fall prevention",
+      "Environmental adaptation to reduce risks",
+      "Risk avoidance"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Obtain data on barriers to adherence to safety precautions",
+          "Implement safety regimen",
+          "Manage environmental safety",
+          "Provide guidance on home safety",
+          "Provide safety devices"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risk of infection",
+    "codigo_cipe_local": "CIPE_PB_SEGURAN_A_F_SIC_55",
+    "necessidade_humana": "Physical and environmental safety",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Reduced immune defense",
+      "Fractured teeth",
+      "Error in technique execution",
+      "Exposure to contaminating agents",
+      "Fever",
+      "Open wound",
+      "Presence of incision or recent trauma",
+      "Invasive procedure"
+    ],
+    "resultado": "Risk of infection, absent",
+    "resultados_candidatos": [
+      "Risk of infection, absent",
+      "Risk of infection, decreased"
+    ],
+    "indicadores": [
+      "Knowledge of safety practices",
+      "Knowledge of safety resources",
+      "Use of safety devices",
+      "Fall prevention",
+      "Environmental adaptation to reduce risks",
+      "Risk avoidance"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Control infection in the environment",
+          "Maintain respiratory precaution",
+          "Obtain data on exposure to contagion",
+          "Prevent cross-infection",
+          "Maintain blood and fluid precautions",
+          "Maintain skin precaution",
+          "Maintain enteric precaution",
+          "Provide guidance on prevention of cross-infection"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risk of falls",
+    "codigo_cipe_local": "CIPE_PB_SEGURAN_A_F_SIC_66",
+    "necessidade_humana": "Physical and environmental safety",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Unstable balance",
+      "Gait instability"
+    ],
+    "resultado": "Risk of falls absent",
+    "resultados_candidatos": [
+      "Risk of falls absent",
+      "Decreased risk of falls"
+    ],
+    "indicadores": [
+      "Knowledge of safety practices",
+      "Knowledge of safety resources",
+      "Use of safety devices",
+      "Fall prevention",
+      "Environmental adaptation to reduce risks",
+      "Risk avoidance"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Maintain fall safety alarm",
+          "Monitor fall risk",
+          "Obtain data on fall risk",
+          "Obtain data on risk of falls at admission",
+          "Prevent falls",
+          "Keep the call bell within the person's reach",
+          "Raise side rails"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Anxiety",
+    "codigo_cipe_local": "CIPE_PS_EMOC_02",
+    "necessidade_humana": "Emotional need",
+    "dominio_nhb": "Psychosocial",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Avoidance/hypervigilance",
+      "Facial expression of apprehension",
+      "Reported feeling of threat",
+      "Sweating"
+    ],
+    "resultado": "Anxiety, absent",
+    "resultados_candidatos": [
+      "Anxiety, absent",
+      "Anxiety, decreased"
+    ],
+    "indicadores": [
+      "Appropriate expression of emotions",
+      "Expression of affection",
+      "Expression of joy",
+      "Expression of anxiety",
+      "Expression of fear",
+      "Expression of anger"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess behavior indicating anxiety",
+          "Monitor the person's emotional state",
+          "Obtain data on anxiety",
+          "Identify changes in anxiety level",
+          "Counsel about fears",
+          "Help the person identify anxiety-provoking situations",
+          "Relieve the person’s tension",
+          "Provide emotional support according to the person’s needs to reduce anxiety"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Fear (specify source)",
+    "codigo_cipe_local": "CIPE_PS_EMOC_22",
+    "necessidade_humana": "Emotional need",
+    "dominio_nhb": "Psychosocial",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Avoidance/hypervigilance",
+      "Facial expression of apprehension",
+      "Reported feeling of threat"
+    ],
+    "resultado": "Fear (specify source), absent",
+    "resultados_candidatos": [
+      "Fear (specify source), absent",
+      "Fear (specify source), decreased"
+    ],
+    "indicadores": [
+      "Appropriate expression of emotions",
+      "Expression of affection",
+      "Expression of joy",
+      "Expression of anxiety",
+      "Expression of fear",
+      "Expression of anger"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess fear",
+          "Monitor the person's emotional state",
+          "Obtain data on fear",
+          "Counsel about fears",
+          "Relieve the person’s tension",
+          "Encourage verbalization of feelings, perceptions, and fears",
+          "Establish a trusting relationship with the clientele",
+          "Manage negative emotion"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Distress",
+    "codigo_cipe_local": "CIPE_PS_EMOC_43",
+    "necessidade_humana": "Emotional need",
+    "dominio_nhb": "Psychosocial",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Facial expression of distress"
+    ],
+    "resultado": "Distress, decreased",
+    "resultados_candidatos": [
+      "Distress, decreased"
+    ],
+    "indicadores": [
+      "Appropriate expression of emotions",
+      "Expression of affection",
+      "Expression of joy",
+      "Expression of anxiety",
+      "Expression of fear",
+      "Expression of anger"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor the person's emotional state",
+          "Counsel the person",
+          "Counsel about hope",
+          "Listen to the person’s concerns",
+          "Establish an empathetic relationship with the person",
+          "Promote hope",
+          "Provide psychological support",
+          "Provide emotional support"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Visual acuity, decreased",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_SENSO_02",
+    "necessidade_humana": "Sensory-perceptual regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Blurred vision"
+    ],
+    "resultado": "Visual acuity, adequate",
+    "resultados_candidatos": [
+      "Visual acuity, adequate",
+      "Visual acuity, improved"
+    ],
+    "indicadores": [
+      "Pain sensitivity",
+      "Hearing acuity",
+      "Visual acuity",
+      "Dark adaptation",
+      "Visual field",
+      "Color discrimination"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess visual acuity",
+          "Obtain data on the eyes",
+          "Obtain data on vision",
+          "Eye care",
+          "Perform vision screening"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Sensory-perceptual ability: visual, altered",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_SENSO_11",
+    "necessidade_humana": "Sensory-perceptual regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Altered depth perception",
+      "Blurred vision"
+    ],
+    "resultado": "Sensory-perceptual ability: visual, adequate",
+    "resultados_candidatos": [
+      "Sensory-perceptual ability: visual, adequate",
+      "Sensory-perceptual ability: visual, improved"
+    ],
+    "indicadores": [
+      "Pain sensitivity",
+      "Hearing acuity",
+      "Visual acuity",
+      "Dark adaptation",
+      "Visual field",
+      "Color discrimination"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess visual acuity",
+          "Obtain data on the eyes",
+          "Obtain data on vision"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Discomfort (specify)",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_SENSO_20",
+    "necessidade_humana": "Sensory-perceptual regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Facial expression of discomfort"
+    ],
+    "resultado": "Comfort, preserved",
+    "resultados_candidatos": [
+      "Comfort, preserved",
+      "Discomfort, absent",
+      "Discomfort, decreased"
+    ],
+    "indicadores": [
+      "Pain sensitivity",
+      "Hearing acuity",
+      "Visual acuity",
+      "Dark adaptation",
+      "Visual field",
+      "Color discrimination"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor the person’s satisfaction with pain control at specific intervals",
+          "Observe nonverbal indicators of discomfort",
+          "Obtain data on discomfort",
+          "Obtain data on signs of discomfort",
+          "Assess the person’s level of discomfort",
+          "Avoid placing the person in a position that increases pain"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Pain (specify location and intensity)",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_SENSO_25",
+    "necessidade_humana": "Sensory-perceptual regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Verbal report of severe pain"
+    ],
+    "resultado": "Pain, absent",
+    "resultados_candidatos": [
+      "Pain, absent",
+      "Pain, decreased"
+    ],
+    "indicadores": [
+      "Pain sensitivity",
+      "Hearing acuity",
+      "Visual acuity",
+      "Dark adaptation",
+      "Visual field",
+      "Color discrimination"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor pain after medication administration",
+          "Assess pain in terms of location, frequency, and duration",
+          "Assess pain control",
+          "Assess pain intensity",
+          "Assess response to pain management/control",
+          "Monitor pain",
+          "Obtain data on pain",
+          "Assess analgesia effectiveness",
+          "Administer pain medication according to medical prescription"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Acute pain",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_SENSO_26",
+    "necessidade_humana": "Sensory-perceptual regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Facial expression of discomfort",
+      "Facial expression of distress",
+      "Verbal report of severe pain",
+      "Sweating"
+    ],
+    "resultado": "Acute pain, absent",
+    "resultados_candidatos": [
+      "Acute pain, absent",
+      "Acute pain, decreased"
+    ],
+    "indicadores": [
+      "Pain sensitivity",
+      "Hearing acuity",
+      "Visual acuity",
+      "Dark adaptation",
+      "Visual field",
+      "Color discrimination"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor pain after medication administration",
+          "Assess pain in terms of location, frequency, and duration",
+          "Assess pain control",
+          "Assess pain intensity",
+          "Assess response to pain management/control",
+          "Monitor pain",
+          "Obtain data on pain",
+          "Assess analgesia effectiveness",
+          "Administer pain medication according to medical prescription"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Vascular pain",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_SENSO_41",
+    "necessidade_humana": "Sensory-perceptual regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "high",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Extreme pain in an extremity"
+    ],
+    "resultado": "Vascular pain, absent",
+    "resultados_candidatos": [
+      "Vascular pain, absent",
+      "Vascular pain, decreased"
+    ],
+    "indicadores": [
+      "Pain sensitivity",
+      "Hearing acuity",
+      "Visual acuity",
+      "Dark adaptation",
+      "Visual field",
+      "Color discrimination"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Monitor pain after medication administration",
+          "Assess pain in terms of location, frequency, and duration",
+          "Assess pain intensity",
+          "Assess response to pain management/control",
+          "Monitor pain",
+          "Obtain data on pain",
+          "Assess analgesia effectiveness",
+          "Monitor response to analgesics"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Nausea",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_SENSO_54",
+    "necessidade_humana": "Sensory-perceptual regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Frequent nausea",
+      "Vomiting"
+    ],
+    "resultado": "Nausea, absent",
+    "resultados_candidatos": [
+      "Nausea, absent",
+      "Nausea, decreased"
+    ],
+    "indicadores": [
+      "Pain sensitivity",
+      "Hearing acuity",
+      "Visual acuity",
+      "Dark adaptation",
+      "Visual field",
+      "Color discrimination"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Obtain data on discomfort",
+          "Obtain data on signs of discomfort",
+          "Assess the person’s level of discomfort"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Level of consciousness, decreased",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_SENSO_55",
+    "necessidade_humana": "Sensory-perceptual regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "high",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Decreased level of consciousness",
+      "Increased intracranial pressure"
+    ],
+    "resultado": "Level of consciousness, adequate",
+    "resultados_candidatos": [
+      "Level of consciousness, adequate",
+      "Level of consciousness, improved"
+    ],
+    "indicadores": [
+      "Pain sensitivity",
+      "Hearing acuity",
+      "Visual acuity",
+      "Dark adaptation",
+      "Visual field",
+      "Color discrimination"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Check level of consciousness de person",
+          "Assess response to anesthesia after surgery",
+          "Monitor confusion",
+          "Obtain data on orientation",
+          "Observe change in perception",
+          "Manage delirium",
+          "Monitor sedation"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Orientation to time and place, altered",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_SENSO_58",
+    "necessidade_humana": "Sensory-perceptual regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Disorientation in time and space"
+    ],
+    "resultado": "Orientation to time and place, adequate",
+    "resultados_candidatos": [
+      "Orientation to time and place, adequate",
+      "Orientation to time and place, improved"
+    ],
+    "indicadores": [
+      "Pain sensitivity",
+      "Hearing acuity",
+      "Visual acuity",
+      "Dark adaptation",
+      "Visual field",
+      "Color discrimination"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Check level of consciousness de person",
+          "Monitor confusion",
+          "Obtain data on orientation",
+          "Promote self-awareness (or self-cognition)",
+          "Identify altered perceptions",
+          "Observe change in perception",
+          "Manage delirium"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Impaired taste",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_SENSO_60",
+    "necessidade_humana": "Sensory-perceptual regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "low",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Reported metallic taste or altered taste"
+    ],
+    "resultado": "Ability to perceive tastes, preserved",
+    "resultados_candidatos": [
+      "Ability to perceive tastes, preserved",
+      "Paladar, effective",
+      "Paladar, improved"
+    ],
+    "indicadores": [
+      "Pain sensitivity",
+      "Hearing acuity",
+      "Visual acuity",
+      "Dark adaptation",
+      "Visual field",
+      "Color discrimination"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Identify altered perceptions",
+          "Observe change in perception",
+          "Observe altered perception"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Perception, altered",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_SENSO_62",
+    "necessidade_humana": "Sensory-perceptual regulation",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Altered depth perception"
+    ],
+    "resultado": "Perception, effective",
+    "resultados_candidatos": [
+      "Perception, effective",
+      "Perception, improved"
+    ],
+    "indicadores": [
+      "Pain sensitivity",
+      "Hearing acuity",
+      "Visual acuity",
+      "Dark adaptation",
+      "Visual field",
+      "Color discrimination"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Check level of consciousness de person",
+          "Monitor confusion",
+          "Obtain data on orientation",
+          "Promote self-awareness (or self-cognition)",
+          "Identify altered perceptions",
+          "Observe change in perception",
+          "Observe altered perception"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Knowledge, inadequate",
+    "codigo_cipe_local": "CIPE_PB_TERAPEUTICA_PREV_39",
+    "necessidade_humana": "Therapeutic and preventive care",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Reported inadequate understanding"
+    ],
+    "resultado": "Knowledge, adequate",
+    "resultados_candidatos": [
+      "Knowledge, adequate",
+      "Knowledge, improved"
+    ],
+    "indicadores": [
+      "Monitoring of vital signs as indicated",
+      "Correct medication administration",
+      "Knowledge of drug interactions",
+      "Monitoring of adverse medication effects",
+      "Monitoring of therapeutic medication effects",
+      "Treatment adherence"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess adherence to the therapeutic regimen",
+          "Assess therapeutic regimen",
+          "Consult a healthcare provider about medication side effects",
+          "Explain actions and possible adverse effects of medications"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risk of healthcare-associated complication",
+    "codigo_cipe_local": "CIPE_PB_TERAPEUTICA_PREV_71",
+    "necessidade_humana": "Therapeutic and preventive care",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Error in technique execution",
+      "Invasive procedure"
+    ],
+    "resultado": "Healthcare-associated complication, absent",
+    "resultados_candidatos": [
+      "Healthcare-associated complication, absent",
+      "Risk of healthcare-associated complication, absent",
+      "Risk of healthcare-associated complication, decreased"
+    ],
+    "indicadores": [
+      "Monitoring of vital signs as indicated",
+      "Correct medication administration",
+      "Knowledge of drug interactions",
+      "Monitoring of adverse medication effects",
+      "Monitoring of therapeutic medication effects",
+      "Treatment adherence"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Assess the care plan",
+          "Implement care related to medication administration",
+          "Monitor for medication side effects",
+          "Monitor response to treatment",
+          "Obtain data on needs",
+          "Control negative response to treatment",
+          "Promote medication reconciliation",
+          "Collaborate with the interprofessional team"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risk of medication adversa",
+    "codigo_cipe_local": "CIPE_PB_TERAPEUTICA_PREV_75",
+    "necessidade_humana": "Therapeutic and preventive care",
+    "dominio_nhb": "Psychobiological",
+    "prioridade_na_urgencia_emergencia": "medium",
+    "contexto_recomendado": [
+      "Urgent care",
+      "Emergency care"
+    ],
+    "sinais_e_sintomas": [
+      "Medication-related nephrotoxicity",
+      "Use of anticoagulants"
+    ],
+    "resultado": "Risk of medication adversa, absent",
+    "resultados_candidatos": [
+      "Risk of medication adversa, absent",
+      "Risk of medication adversa, decreased"
+    ],
+    "indicadores": [
+      "Monitoring of vital signs as indicated",
+      "Correct medication administration",
+      "Knowledge of drug interactions",
+      "Monitoring of adverse medication effects",
+      "Monitoring of therapeutic medication effects",
+      "Treatment adherence"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Nursing care in urgent/emergency care",
+        "acoes": [
+          "Obtain data on risk of adverse drug interaction",
+          "Implement care related to medication administration",
+          "Monitor for medication side effects",
+          "Monitor the person's response to medication",
+          "Manage medication side effects"
+        ]
+      }
+    ]
+  }
+]

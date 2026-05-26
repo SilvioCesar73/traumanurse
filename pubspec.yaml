@@ -1,0 +1,63 @@
+name: glasgow_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ▼ Pacotes já existentes
+  intl: ^0.20.2
+  pdf: ^3.10.4
+  printing: ^5.12.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.0.11
+  cupertino_icons: ^1.0.8
+  flutter_svg: ^2.0.9
+  csv: ^5.1.1
+  diacritic: ^0.1.3
+  url_launcher: ^6.1.10
+  crypto: ^3.0.3
+  shared_preferences: ^2.2.3
+
+  # ▼ Novos pacotes para banco de dados
+  drift: ^2.16.0                 # ORM
+  sqlite3_flutter_libs: ^0.5.18  # engine nativa p/ Android, iOS, desktop
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: ^2.4.6
+  hive_generator: ^2.0.1
+  drift_dev: ^2.16.0             # Gerador de código do Drift
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    # Assets clínicos multilíngues declarados explicitamente para o Flutter Web.
+    # A declaração apenas de assets/data/ pode não empacotar subpastas em alguns builds.
+    - assets/data/pt/Diagnosticos_Completos.json
+    - assets/data/pt/sinais_sintomas_tce.json
+    - assets/data/en/Diagnosticos_Completos.json
+    - assets/data/en/sinais_sintomas_tce.json
+    - assets/data/es/Diagnosticos_Completos.json
+    - assets/data/es/sinais_sintomas_tce.json
+
+    # Mantidos como fallback/compatibilidade com fluxos antigos do projeto.
+    - assets/data/Diagnosticos_Completos.json
+    - assets/data/sinais_sintomas_tce.json
+
+    # Interface multilíngue e imagens.
+    - assets/i18n/interface_pt.json
+    - assets/i18n/interface_en.json
+    - assets/i18n/interface_es.json
+    - assets/images/
+    # - assets/db/app_db.sqlite

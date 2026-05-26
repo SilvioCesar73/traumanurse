@@ -1,0 +1,189 @@
+[
+  {
+    "grupo": "Psicobiológicas",
+    "necessidade": "Terapéutica y prevención",
+    "sintomas": [
+      "Defensas inmunológicas reducidas",
+      "Error en la ejecución de la técnica",
+      "Exposición a agentes contaminantes",
+      "Procedimiento invasivo",
+      "Relato de comprensión inadecuada"
+    ]
+  },
+  {
+    "grupo": "Psicobiológicas",
+    "necessidade": "Integridad física",
+    "sintomas": [
+      "Dientes fracturados",
+      "Drenaje/humedad excesiva",
+      "Eritema o descamación",
+      "Exudado purulento o seroso",
+      "Herida abierta",
+      "Excoriaciones",
+      "Sequedad/fisuras",
+      "Ulceraciones o aftas"
+    ]
+  },
+  {
+    "grupo": "Psicobiológicas",
+    "necessidade": "Regulación neurológica",
+    "sintomas": [
+      "Desorientación temporal y espacial",
+      "Dificultad para recordar eventos recientes",
+      "Disminución del nivel de conciencia",
+      "Olvido de instrucciones",
+      "Evitación/hipervigilancia",
+      "Expresión facial de aprensión",
+      "Expresión facial de malestar",
+      "Expresión facial de sufrimiento",
+      "Fluctuación del nivel de conciencia",
+      "Trastorno metabólico",
+      "Pensamiento incoherente",
+      "Presión intracraneal elevada",
+      "Pupilas desiguales o no reactivas",
+      "Relato de lapsos de memoria",
+      "Relato de sensación de amenaza",
+      "Relato verbal de dolor intenso",
+      "Taquicardia",
+      "Elevación de la presión arterial",
+      "Sudoración",
+      "Uso de sedantes"
+    ]
+  },
+  {
+    "grupo": "Psicobiológicas",
+    "necessidade": "Actividad física",
+    "sintomas": [
+      "Amplitud de movimiento limitada",
+      "Dificultad para moverse intencionalmente",
+      "Equilibrio inestable",
+      "Debilidad muscular",
+      "Inestabilidad de la marcha"
+    ]
+  },
+  {
+    "grupo": "Psicobiológicas",
+    "necessidade": "Seguridad física y medio ambiente",
+    "sintomas": [
+      "Alteraciones de la coagulación/trombocitopenia",
+      "Disminución del reflejo de tos y deglución",
+      "Presencia de incisión o traumatismo reciente",
+      "Uso de anticoagulantes"
+    ]
+  },
+  {
+    "grupo": "Psicobiológicas",
+    "necessidade": "Regulación vascular",
+    "sintomas": [
+      "Arritmias cardíacas",
+      "Tromboembolismo",
+      "Disnea de esfuerzo",
+      "Enfermedad arterial coronaria",
+      "Dolor extremo en una extremidad",
+      "Edema periférico",
+      "Extremidades frías",
+      "Extremidades cianóticas",
+      "Hemorragia digestiva",
+      "Hemorragia/traumatismo",
+      "Hiperlipidemia",
+      "Hipertensión severa",
+      "Hipotensión persistente",
+      "Hipovolemia",
+      "Antecedente de accidente cerebrovascular",
+      "Inmovilización con yeso/dispositivo",
+      "Nefrotoxicidad medicamentosa",
+      "Presión arterial lábil",
+      "Pulsos periféricos disminuidos",
+      "Diabetes",
+      "Tiempo de llenado capilar >3 s",
+      "Uso prolongado de vasopresores"
+    ]
+  },
+  {
+    "grupo": "Psicobiológicas",
+    "necessidade": "Hidratación",
+    "sintomas": [
+      "Trastornos endocrinos",
+      "Hipotensión ortostática",
+      "Mucosas secas",
+      "Terapias con líquidos IV o diuréticos",
+      "Turgor disminuido",
+      "Uso de diuréticos",
+      "Variaciones de peso a corto plazo",
+      "Vómitos",
+      "Diarrea",
+      "Vómitos o diarrea prolongados"
+    ]
+  },
+  {
+    "grupo": "Psicobiológicas",
+    "necessidade": "Oxigenación",
+    "sintomas": [
+      "Cianosis",
+      "Disnea",
+      "Frecuencia respiratoria alterada",
+      "Hipercapnia",
+      "Hipoxemia",
+      "Hipoventilación",
+      "Incapacidad para mantener una respiración efectiva",
+      "Ruidos adventicios (roncus)",
+      "Ruidos adventicios (estertores)",
+      "Ruidos adventicios (sibilancias)",
+      "Saturación de O2 < 90%",
+      "Secreción respiratoria espesa o abundante",
+      "Taquipnea",
+      "Uso de músculos accesorios"
+    ]
+  },
+  {
+    "grupo": "Psicosocial",
+    "necessidade": "Comunicación",
+    "sintomas": [
+      "Alteraciones en el patrón del lenguaje",
+      "Dificultad para articular palabras",
+      "Frustración al intentar comunicarse"
+    ]
+  },
+  {
+    "grupo": "Psicobiológicas",
+    "necessidade": "Sensopercepción",
+    "sintomas": [
+      "Alteración de la percepción de profundidad",
+      "Desequilibrio en el movimiento corporal",
+      "Visión borrosa"
+    ]
+  },
+  {
+    "grupo": "Psicobiológicas",
+    "necessidade": "Regulación térmica",
+    "sintomas": [
+      "Escalofríos",
+      "Capacidad reducida para sudar o temblar",
+      "Exposición ambiental extrema",
+      "Fluctuaciones de la temperatura corporal",
+      "Piel fría",
+      "Piel pálida",
+      "Fiebre",
+      "Escalofríos",
+      "Temperatura central < 35 °C"
+    ]
+  },
+  {
+    "grupo": "Psicobiológicas",
+    "necessidade": "Nutrición",
+    "sintomas": [
+      "Dificultad para masticar o deglutir",
+      "Relato de inapetencia",
+      "Adelgazamiento progresivo",
+      "Náuseas frecuentes",
+      "Relato de sabor metálico o alteración del gusto",
+      "Evidencia de ingesta calórica insuficiente",
+      "Rechazo alimentario",
+      "Pérdida de peso reciente",
+      "Debilidad muscular",
+      "Problemas digestivos",
+      "Uso de insulina o antidiabéticos",
+      "Signos de hipo- o hiperglucemia"
+    ]
+  }
+]

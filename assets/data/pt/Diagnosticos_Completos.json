@@ -1,0 +1,4897 @@
+[
+  {
+    "diagnostico_de_enfermagem": "Amplitude ativa de movimento, prejudicada",
+    "codigo_cipe_local": "CIPE_PB_ATIV_01",
+    "necessidade_humana": "Necessidade de atividade física",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Amplitude de movimento limitada"
+    ],
+    "resultado": "Amplitude ativa de movimento, nos limites normais",
+    "resultados_candidatos": [
+      "Amplitude ativa de movimento, nos limites normais",
+      "Movimento articular, eficaz"
+    ],
+    "indicadores": [
+      "Saturação de oxigênio com atividade",
+      "Pressão arterial de retorno ao normal após atividade",
+      "Pressão arterial diastólica com atividade",
+      "Pressão arterial sistólica com atividade",
+      "Frequência respiratória com atividade",
+      "Frequência respiratória de retorno ao normal após atividade"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar a amplitude de movimento articular",
+          "Avaliar condição musculoesquelética",
+          "Monitorar a amplitude de movimento articular",
+          "Obter dados sobre amplitude de movimento ativa"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Atividade motora, alterada",
+    "codigo_cipe_local": "CIPE_PB_ATIV_04",
+    "necessidade_humana": "Necessidade de atividade física",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Dificuldade para movimentar-se intencionalmente"
+    ],
+    "resultado": "Atividade motora, melhorada",
+    "resultados_candidatos": [
+      "Atividade motora, melhorada",
+      "Atividade motora, normal"
+    ],
+    "indicadores": [
+      "Saturação de oxigênio com atividade",
+      "Pressão arterial de retorno ao normal após atividade",
+      "Pressão arterial diastólica com atividade",
+      "Pressão arterial sistólica com atividade",
+      "Frequência respiratória com atividade",
+      "Frequência respiratória de retorno ao normal após atividade"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar a coordenação motora das mãos para movimentos grossos e finos",
+          "Avaliar desenvolvimento psicomotor do cliente"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Fraqueza muscular",
+    "codigo_cipe_local": "CIPE_PB_ATIV_11",
+    "necessidade_humana": "Necessidade de atividade física",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Debilidade muscular",
+      "Fraqueza muscular"
+    ],
+    "resultado": "Fraqueza, ausente",
+    "resultados_candidatos": [
+      "Fraqueza, ausente",
+      "Fraqueza, melhorada",
+      "Força muscular, melhorada"
+    ],
+    "indicadores": [
+      "Saturação de oxigênio com atividade",
+      "Pressão arterial de retorno ao normal após atividade",
+      "Pressão arterial diastólica com atividade",
+      "Pressão arterial sistólica com atividade",
+      "Frequência respiratória com atividade",
+      "Frequência respiratória de retorno ao normal após atividade"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar condição musculoesquelética",
+          "Monitorar nível de energia, fadiga, mal-estar e fraqueza",
+          "Monitorar tolerância à atividade"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Marcha (caminhada), prejudicada",
+    "codigo_cipe_local": "CIPE_PB_ATIV_14",
+    "necessidade_humana": "Necessidade de atividade física",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Instabilidade na marcha"
+    ],
+    "resultado": "Marcha (caminhada), adequada",
+    "resultados_candidatos": [
+      "Marcha (caminhada), adequada",
+      "Marcha (caminhada), melhorada"
+    ],
+    "indicadores": [
+      "Saturação de oxigênio com atividade",
+      "Pressão arterial de retorno ao normal após atividade",
+      "Pressão arterial diastólica com atividade",
+      "Pressão arterial sistólica com atividade",
+      "Frequência respiratória com atividade",
+      "Frequência respiratória de retorno ao normal após atividade"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar capacidade do cliente para deambulação",
+          "Avaliar o progresso do cliente na sua deambulação",
+          "Monitorar marcha, equilíbrio e fadiga do cliente durante a deambulação"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Mobilidade, prejudicada",
+    "codigo_cipe_local": "CIPE_PB_ATIV_19",
+    "necessidade_humana": "Necessidade de atividade física",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Amplitude de movimento limitada",
+      "Dificuldade para movimentar-se intencionalmente",
+      "Fraqueza muscular"
+    ],
+    "resultado": "Capacidade para mobilizar-se, adequada",
+    "resultados_candidatos": [
+      "Capacidade para mobilizar-se, adequada",
+      "Mobilidade, adequada",
+      "Mobilidade, melhorada"
+    ],
+    "indicadores": [
+      "Saturação de oxigênio com atividade",
+      "Pressão arterial de retorno ao normal após atividade",
+      "Pressão arterial diastólica com atividade",
+      "Pressão arterial sistólica com atividade",
+      "Frequência respiratória com atividade",
+      "Frequência respiratória de retorno ao normal após atividade"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar condição musculoesquelética",
+          "Obter dados sobre mobilidade",
+          "Auxiliar na mobilidade"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risco de desuso",
+    "codigo_cipe_local": "CIPE_PB_ATIV_21",
+    "necessidade_humana": "Necessidade de atividade física",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Imobilização por gesso/aparelho"
+    ],
+    "resultado": "Risco de desuso, ausente",
+    "resultados_candidatos": [
+      "Risco de desuso, ausente",
+      "Resposta ao desuso, eficaz"
+    ],
+    "indicadores": [
+      "Saturação de oxigênio com atividade",
+      "Pressão arterial de retorno ao normal após atividade",
+      "Pressão arterial diastólica com atividade",
+      "Pressão arterial sistólica com atividade",
+      "Frequência respiratória com atividade",
+      "Frequência respiratória de retorno ao normal após atividade"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar tolerância à atividade",
+          "Obter dados sobre tolerância à atividade"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Tolerância à atividade, ineficaz",
+    "codigo_cipe_local": "CIPE_PB_ATIV_25",
+    "necessidade_humana": "Necessidade de atividade física",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Dispneia ao esforço"
+    ],
+    "resultado": "Tolerância à atividade",
+    "resultados_candidatos": [
+      "Tolerância à atividade",
+      "Tolerância à atividade, eficaz"
+    ],
+    "indicadores": [
+      "Saturação de oxigênio com atividade",
+      "Pressão arterial de retorno ao normal após atividade",
+      "Pressão arterial diastólica com atividade",
+      "Pressão arterial sistólica com atividade",
+      "Frequência respiratória com atividade",
+      "Frequência respiratória de retorno ao normal após atividade"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar cliente na busca de evidências de fadiga física e emocional",
+          "Monitorar tolerância à atividade",
+          "Obter dados sobre tolerância à atividade"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Afasia expressiva",
+    "codigo_cipe_local": "CIPE_PS_COM_01",
+    "necessidade_humana": "Necessidade de comunicação",
+    "dominio_nhb": "Psicossociais",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Alterações no padrão de linguagem"
+    ],
+    "resultado": "Afasia expressiva, ausente",
+    "resultados_candidatos": [
+      "Afasia expressiva, ausente",
+      "Afasia expressiva, diminuída"
+    ],
+    "indicadores": [
+      "Expressão de necessidades",
+      "Expressão de pensamentos",
+      "Expressão de sentimentos",
+      "Expressão facial",
+      "Articulação da fala",
+      "Capacidade de finalizar conversação"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar possibilidade de a pessoa escrever conteúdo a ser comunicado",
+          "Obter dados sobre capacidade para comunicação pela escrita",
+          "Obter dados sobre capacidade para comunicação pela fala",
+          "Identificar barreiras à comunicação",
+          "Certificar que pessoa/família compreendeu as orientações",
+          "Encorajar comunicação verbal",
+          "Escrever, além de falar, as mensagens importantes"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Comunicação verbal, prejudicada",
+    "codigo_cipe_local": "CIPE_PS_COM_07",
+    "necessidade_humana": "Necessidade de comunicação",
+    "dominio_nhb": "Psicossociais",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Alterações no padrão de linguagem",
+      "Dificuldade para articular palavras",
+      "Frustração ao tentar comunicar-se"
+    ],
+    "resultado": "Capacidade para comunicar-se pela fala, eficaz",
+    "resultados_candidatos": [
+      "Capacidade para comunicar-se pela fala, eficaz",
+      "Capacidade para comunicar-se pela fala, melhorada"
+    ],
+    "indicadores": [
+      "Expressão de necessidades",
+      "Expressão de pensamentos",
+      "Expressão de sentimentos",
+      "Expressão facial",
+      "Articulação da fala",
+      "Capacidade de finalizar conversação"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Identificar barreiras à comunicação",
+          "Certificar que pessoa/família compreendeu as orientações"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Comunicação, ineficaz",
+    "codigo_cipe_local": "CIPE_PS_COM_08",
+    "necessidade_humana": "Necessidade de comunicação",
+    "dominio_nhb": "Psicossociais",
+    "prioridade_na_urgencia_emergencia": "baixa",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Frustração ao tentar comunicar-se"
+    ],
+    "resultado": "Comunicação, eficaz",
+    "resultados_candidatos": [
+      "Comunicação, eficaz",
+      "Comunicação, melhorada"
+    ],
+    "indicadores": [
+      "Expressão de necessidades",
+      "Expressão de pensamentos",
+      "Expressão de sentimentos",
+      "Expressão facial",
+      "Articulação da fala",
+      "Capacidade de finalizar conversação"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Identificar barreiras à comunicação",
+          "Acolher: ouvir e dar oportunidade para que a pessoa fale o que está sentindo",
+          "Certificar que pessoa/família compreendeu as orientações",
+          "Conversar com a pessoa",
+          "Dar atenção à pessoa",
+          "Deixar a pessoa desabafar",
+          "Encorajar comunicação com a pessoa",
+          "Escutar a pessoa durante consulta de enfermagem"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Disfasia",
+    "codigo_cipe_local": "CIPE_PS_COM_10",
+    "necessidade_humana": "Necessidade de comunicação",
+    "dominio_nhb": "Psicossociais",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Dificuldade para articular palavras"
+    ],
+    "resultado": "Disfasia, ausente",
+    "resultados_candidatos": [
+      "Disfasia, ausente",
+      "Disfasia, diminuída"
+    ],
+    "indicadores": [
+      "Expressão de necessidades",
+      "Expressão de pensamentos",
+      "Expressão de sentimentos",
+      "Expressão facial",
+      "Articulação da fala",
+      "Capacidade de finalizar conversação"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar possibilidade de a pessoa escrever conteúdo a ser comunicado",
+          "Obter dados sobre capacidade para comunicação pela escrita",
+          "Obter dados sobre capacidade para comunicação pela fala",
+          "Identificar barreiras à comunicação",
+          "Certificar que pessoa/família compreendeu as orientações",
+          "Comunicar-se com a pessoa utilizando um álbum de figura",
+          "Encaminhar para serviço de terapia da fala",
+          "Escutar a pessoa durante consulta de enfermagem"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Desequilíbrio de eletrólitos",
+    "codigo_cipe_local": "CIPE_PB_HIDR_02",
+    "necessidade_humana": "Necessidade de hidratação",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Distúrbio metabólico"
+    ],
+    "resultado": "Equilíbrio de eletrólitos, eficaz",
+    "resultados_candidatos": [
+      "Equilíbrio de eletrólitos, eficaz",
+      "Equilíbrio de eletrólitos, nos limites normais"
+    ],
+    "indicadores": [
+      "Ingestão intravenosa de líquidos",
+      "Ingestão oral de líquidos",
+      "Pressão arterial",
+      "Pressão arterial média",
+      "Pressão venosa central",
+      "Enchimento capilar"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar resposta à terapia com líquidos (ou hidratação)",
+          "Monitorar equilíbrio de líquidos (ou balanço hídrico)",
+          "Avaliar resultado de eletrólitos",
+          "Avaliar sinais de aumento de potássio (especificar)",
+          "Avaliar sinais de aumento de sódio (especificar)",
+          "Avaliar sinais de diminuição de potássio (especificar)",
+          "Avaliar sinais de diminuição de sódio (especificar)",
+          "Implementar Terapia eletrolítica"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Desidratação",
+    "codigo_cipe_local": "CIPE_PB_HIDR_03",
+    "necessidade_humana": "Necessidade de hidratação",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "alta",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Hipotensão ortostática",
+      "Mucosas secas",
+      "Turgor diminuído"
+    ],
+    "resultado": "Hidratação, adequada",
+    "resultados_candidatos": [
+      "Hidratação, adequada",
+      "Hidratação, normal"
+    ],
+    "indicadores": [
+      "Ingestão intravenosa de líquidos",
+      "Ingestão oral de líquidos",
+      "Pressão arterial",
+      "Pressão arterial média",
+      "Pressão venosa central",
+      "Enchimento capilar"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar indicadores de hidratação (características de pulso, características de respiração, turgor, características da urina, estado de consciência, hidratação da mucosa oral, hidratação da mucosa ocular)",
+          "Monitorar equilíbrio de líquidos (ou balanço hídrico)",
+          "Monitorar ingestão de líquidos",
+          "Avaliar características de pulso",
+          "Verificar pressão arterial",
+          "Avaliar características da respiração",
+          "Avaliar diurese",
+          "Avaliar ingestão hídrica"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Hipovolemia",
+    "codigo_cipe_local": "CIPE_PB_HIDR_05",
+    "necessidade_humana": "Necessidade de hidratação",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "alta",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Hemorragia digestiva",
+      "Hemorragia/trauma",
+      "Hipovolemia"
+    ],
+    "resultado": "Volemia, normal",
+    "resultados_candidatos": [
+      "Volemia, normal"
+    ],
+    "indicadores": [
+      "Ingestão intravenosa de líquidos",
+      "Ingestão oral de líquidos",
+      "Pressão arterial",
+      "Pressão arterial média",
+      "Pressão venosa central",
+      "Enchimento capilar"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar indicadores de hidratação (características de pulso, características de respiração, turgor, características da urina, estado de consciência, hidratação da mucosa oral, hidratação da mucosa ocular)",
+          "Monitorar equilíbrio de líquidos (ou balanço hídrico)",
+          "Avaliar características de pulso",
+          "Verificar pressão arterial",
+          "Avaliar diurese",
+          "Avaliar presença de edema",
+          "Avaliar resultado de hematócrito",
+          "Verificar pulso"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risco de desequilíbrio de eletrólitos",
+    "codigo_cipe_local": "CIPE_PB_HIDR_08",
+    "necessidade_humana": "Necessidade de hidratação",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Diarreia",
+      "Distúrbios endócrinos",
+      "Terapias com líquidos IV ou diuréticos",
+      "Uso de diuréticos",
+      "Vômitos",
+      "Vômitos ou diarreia prolongada"
+    ],
+    "resultado": "Equilíbrio de eletrólitos, nos limites normais",
+    "resultados_candidatos": [
+      "Equilíbrio de eletrólitos, nos limites normais",
+      "Risco de desequilíbrio de eletrólitos, ausente"
+    ],
+    "indicadores": [
+      "Ingestão intravenosa de líquidos",
+      "Ingestão oral de líquidos",
+      "Pressão arterial",
+      "Pressão arterial média",
+      "Pressão venosa central",
+      "Enchimento capilar"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar resposta à terapia com líquidos (ou hidratação)",
+          "Monitorar equilíbrio de líquidos (ou balanço hídrico)",
+          "Monitorar ingestão de líquidos",
+          "Avaliar resultado de eletrólitos",
+          "Avaliar sinais de aumento de potássio (especificar)",
+          "Avaliar sinais de aumento de sódio (especificar)",
+          "Avaliar sinais de diminuição de potássio (especificar)",
+          "Avaliar sinais de diminuição de sódio (especificar)"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risco de desequilíbrio do volume de líquidos",
+    "codigo_cipe_local": "CIPE_PB_HIDR_09",
+    "necessidade_humana": "Necessidade de hidratação",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Terapias com líquidos IV ou diuréticos",
+      "Variações de peso em curto prazo"
+    ],
+    "resultado": "Equilíbrio do volume de líquidos",
+    "resultados_candidatos": [
+      "Equilíbrio do volume de líquidos",
+      "Risco de desequilíbrio do volume de líquidos, ausente"
+    ],
+    "indicadores": [
+      "Ingestão intravenosa de líquidos",
+      "Ingestão oral de líquidos",
+      "Pressão arterial",
+      "Pressão arterial média",
+      "Pressão venosa central",
+      "Enchimento capilar"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar resposta à terapia com líquidos (ou hidratação)",
+          "Monitorar débito de líquidos",
+          "Monitorar equilíbrio de líquidos (ou balanço hídrico)",
+          "Monitorar ingestão de líquidos",
+          "Monitorar perda de líquidos",
+          "Manter registro da ingestão e da eliminação de líquidos",
+          "Orientar cuidador(a) sobre equilíbrio de líquidos (ou balanço hídrico)",
+          "Avaliar diurese"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risco de desidratação",
+    "codigo_cipe_local": "CIPE_PB_HIDR_10",
+    "necessidade_humana": "Necessidade de hidratação",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Diarreia",
+      "Vômitos",
+      "Vômitos ou diarreia prolongada"
+    ],
+    "resultado": "Risco de desidratação, ausente",
+    "resultados_candidatos": [
+      "Risco de desidratação, ausente"
+    ],
+    "indicadores": [
+      "Ingestão intravenosa de líquidos",
+      "Ingestão oral de líquidos",
+      "Pressão arterial",
+      "Pressão arterial média",
+      "Pressão venosa central",
+      "Enchimento capilar"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar indicadores de hidratação (características de pulso, características de respiração, turgor, características da urina, estado de consciência, hidratação da mucosa oral, hidratação da mucosa ocular)",
+          "Monitorar ingestão de líquidos",
+          "Monitorar presença de sinais de desidratação",
+          "Obter dados sobre risco de desidratação",
+          "Avaliar ingestão hídrica",
+          "Orientar mãe/cuidador(a) a identificar sinais precoces de desidratação em criança com vômitos",
+          "Orientar cuidador(a) sobre as necessidades de hidratação da criança",
+          "Orientar cuidador(a) sobre necessidades de hidratação do cliente"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risco de déficit do volume de líquidos",
+    "codigo_cipe_local": "CIPE_PB_HIDR_11",
+    "necessidade_humana": "Necessidade de hidratação",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Uso de diuréticos"
+    ],
+    "resultado": "Risco de déficit do volume de líquidos, ausente",
+    "resultados_candidatos": [
+      "Risco de déficit do volume de líquidos, ausente",
+      "Volume de líquidos, adequado",
+      "Volume de líquidos, equilibrado"
+    ],
+    "indicadores": [
+      "Ingestão intravenosa de líquidos",
+      "Ingestão oral de líquidos",
+      "Pressão arterial",
+      "Pressão arterial média",
+      "Pressão venosa central",
+      "Enchimento capilar"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar indicadores de hidratação (características de pulso, características de respiração, turgor, características da urina, estado de consciência, hidratação da mucosa oral, hidratação da mucosa ocular)",
+          "Avaliar resposta à terapia com líquidos (ou hidratação)",
+          "Monitorar débito de líquidos",
+          "Monitorar equilíbrio de líquidos (ou balanço hídrico)",
+          "Monitorar ingestão de líquidos",
+          "Monitorar perda de líquidos",
+          "Manter registro da ingestão e da eliminação de líquidos",
+          "Verificar pressão arterial"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Volume de líquidos, diminuído",
+    "codigo_cipe_local": "CIPE_PB_HIDR_14",
+    "necessidade_humana": "Necessidade de hidratação",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "alta",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Hipotensão ortostática",
+      "Mucosas secas",
+      "Turgor diminuído",
+      "Vômitos ou diarreia prolongada"
+    ],
+    "resultado": "Volume de líquidos, adequado",
+    "resultados_candidatos": [
+      "Volume de líquidos, adequado",
+      "Volume de líquidos, equilibrado",
+      "Volume de líquidos, normal"
+    ],
+    "indicadores": [
+      "Ingestão intravenosa de líquidos",
+      "Ingestão oral de líquidos",
+      "Pressão arterial",
+      "Pressão arterial média",
+      "Pressão venosa central",
+      "Enchimento capilar"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar indicadores de hidratação (características de pulso, características de respiração, turgor, características da urina, estado de consciência, hidratação da mucosa oral, hidratação da mucosa ocular)",
+          "Avaliar resposta à terapia com líquidos (ou hidratação)",
+          "Monitorar débito de líquidos",
+          "Monitorar equilíbrio de líquidos (ou balanço hídrico)",
+          "Monitorar ingestão de líquidos",
+          "Monitorar perda de líquidos",
+          "Manter registro da ingestão e da eliminação de líquidos",
+          "Verificar pressão arterial"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Cicatrização de ferida, ineficaz",
+    "codigo_cipe_local": "CIPE_PB_INTEGRIDADE_F_S_01",
+    "necessidade_humana": "Integridade física",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Exsudato purulento ou seroso"
+    ],
+    "resultado": "Cicatrização de ferida, eficaz",
+    "resultados_candidatos": [
+      "Cicatrização de ferida, eficaz"
+    ],
+    "indicadores": [
+      "Cicatrização de feridas",
+      "Perfusão tissular",
+      "Temperatura da pele",
+      "Crescimento de pelos",
+      "Crostas",
+      "Descamação"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar a ferida a cada troca de curativo",
+          "Avaliar cicatrização da ferida",
+          "Monitorar cicatrização de ferida",
+          "Obter dados sobre ferida",
+          "Obter dados sobre sinais e sintomas de infecção",
+          "Aplicar curativo de ferida primário e secundário",
+          "Limpar a ferida",
+          "Promover cura de ferida"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Coloração da pele, alterado(a)",
+    "codigo_cipe_local": "CIPE_PB_INTEGRIDADE_F_S_02",
+    "necessidade_humana": "Integridade física",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Pele pálida"
+    ],
+    "resultado": "Coloração da pele, melhorada",
+    "resultados_candidatos": [
+      "Coloração da pele, melhorada",
+      "Coloração da pele, normal",
+      "Coloração da pele, eficaz"
+    ],
+    "indicadores": [
+      "Cicatrização de feridas",
+      "Perfusão tissular",
+      "Temperatura da pele",
+      "Crescimento de pelos",
+      "Crostas",
+      "Descamação"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar a cor, a temperatura, o edema, a umidade e a aparência da Pele circunvizinha",
+          "Monitorar áreas ressecadas da pele",
+          "Observar coloração e temperatura da pele",
+          "Obter dados sobre integridade da pele",
+          "Manter Pele limpa e seca",
+          "Observar alterações na coloração da pele",
+          "Registrar aspecto da lesão"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Escoriação da Pele",
+    "codigo_cipe_local": "CIPE_PB_INTEGRIDADE_F_S_05",
+    "necessidade_humana": "Integridade física",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Escoriações"
+    ],
+    "resultado": "Integridade tecidual mantida",
+    "resultados_candidatos": [
+      "Integridade tecidual mantida"
+    ],
+    "indicadores": [
+      "Cicatrização de feridas",
+      "Perfusão tissular",
+      "Temperatura da pele",
+      "Crescimento de pelos",
+      "Crostas",
+      "Descamação"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar fontes de pressão e fricção",
+          "Avaliar integridade da pele uma vez ao dia",
+          "Manter Pele limpa e seca",
+          "Cuidados com a pele",
+          "Hidratar a Pele",
+          "Inspecionar área corporal",
+          "Proteger proeminências ósseas"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Ferida traumática",
+    "codigo_cipe_local": "CIPE_PB_INTEGRIDADE_F_S_09",
+    "necessidade_humana": "Integridade física",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Dentes fraturados",
+      "Ferida aberta"
+    ],
+    "resultado": "Ferida traumática, diminuída",
+    "resultados_candidatos": [
+      "Ferida traumática, diminuída",
+      "Cicatrização de ferida traumática, eficaz"
+    ],
+    "indicadores": [
+      "Cicatrização de feridas",
+      "Perfusão tissular",
+      "Temperatura da pele",
+      "Crescimento de pelos",
+      "Crostas",
+      "Descamação"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar cicatrização de ferida",
+          "Obter dados sobre ferida",
+          "Obter dados sobre sinais e sintomas de infecção",
+          "Avaliar condições de ferimentos para cuidados",
+          "Aplicar curativo de ferida primário e secundário",
+          "Registrar aspecto da lesão",
+          "Limpar a ferida",
+          "Acompanhar a evolução da cicatrização do ferimento"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Infecção",
+    "codigo_cipe_local": "CIPE_PB_INTEGRIDADE_F_S_12",
+    "necessidade_humana": "Integridade física",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Exsudato purulento ou seroso"
+    ],
+    "resultado": "Infecção, ausente",
+    "resultados_candidatos": [
+      "Infecção, ausente"
+    ],
+    "indicadores": [],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar ferida infectada",
+          "Monitorar sinais e sintomas de infecção da úlcera",
+          "Obter dados sobre sinais e sintomas de infecção",
+          "Aplicar curativo de ferida primário e secundário"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Inflamação",
+    "codigo_cipe_local": "CIPE_PB_INTEGRIDADE_F_S_14",
+    "necessidade_humana": "Integridade física",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Eritema ou descamação"
+    ],
+    "resultado": "Inflamação, ausente",
+    "resultados_candidatos": [
+      "Inflamação, ausente",
+      "Inflamação, diminuída"
+    ],
+    "indicadores": [
+      "Cicatrização de feridas",
+      "Perfusão tissular",
+      "Temperatura da pele",
+      "Crescimento de pelos",
+      "Crostas",
+      "Descamação"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar a cor, a temperatura, o edema, a umidade e a aparência da Pele circunvizinha",
+          "Obter dados sobre sinais e sintomas de infecção",
+          "Manter Pele limpa e seca",
+          "Registrar aspecto da lesão",
+          "Evitar exposição aos extremos de temperatura",
+          "Aplicar calor local",
+          "Aplicar gelo",
+          "Comunicar aspecto da lesão"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Integridade da pele, alterada",
+    "codigo_cipe_local": "CIPE_PB_INTEGRIDADE_F_S_17",
+    "necessidade_humana": "Integridade física",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Drenagem/umidade excessiva",
+      "Eritema ou descamação",
+      "Escoriações",
+      "Ressecamento/fissuras"
+    ],
+    "resultado": "Integridade pele, melhorada",
+    "resultados_candidatos": [
+      "Integridade pele, melhorada",
+      "Integridade pele, restabelecida"
+    ],
+    "indicadores": [
+      "Cicatrização de feridas",
+      "Perfusão tissular",
+      "Temperatura da pele",
+      "Crescimento de pelos",
+      "Crostas",
+      "Descamação"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar fontes de pressão e fricção",
+          "Avaliar integridade da pele uma vez ao dia",
+          "Manter Pele limpa e seca",
+          "Inspecionar a pele em busca de pontos hiperemiados ou isquêmicos",
+          "Orientar mudança de decúbito",
+          "Promover integridade da pele"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Integridade tecidual, prejudicada",
+    "codigo_cipe_local": "CIPE_PB_INTEGRIDADE_F_S_20",
+    "necessidade_humana": "Integridade física",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Ferida aberta",
+      "Ulcerações ou aftas"
+    ],
+    "resultado": "Integridade tecidual, melhorada",
+    "resultados_candidatos": [
+      "Integridade tecidual, melhorada",
+      "Integridade tecidual, restabelecida"
+    ],
+    "indicadores": [
+      "Cicatrização de feridas",
+      "Perfusão tissular",
+      "Temperatura da pele",
+      "Crescimento de pelos",
+      "Crostas",
+      "Descamação"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar a ferida a cada troca de curativo",
+          "Avaliar a evolução de cicatrização de feridas",
+          "Monitorar cicatrização de ferida",
+          "Obter dados sobre ferida",
+          "Manter curativo externo limpo e seco",
+          "Aplicar curativo de ferida primário e secundário",
+          "Cuidar da ferida",
+          "Evitar complicações da ferida"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risco de integridade da pele, prejudicada",
+    "codigo_cipe_local": "CIPE_PB_INTEGRIDADE_F_S_34",
+    "necessidade_humana": "Integridade física",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Ressecamento/fissuras"
+    ],
+    "resultado": "Risco de integridade da pele, prejudicada, ausente",
+    "resultados_candidatos": [
+      "Risco de integridade da pele, prejudicada, ausente"
+    ],
+    "indicadores": [
+      "Cicatrização de feridas",
+      "Perfusão tissular",
+      "Temperatura da pele",
+      "Crescimento de pelos",
+      "Crostas",
+      "Descamação"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar fontes de pressão e fricção",
+          "Avaliar integridade da pele uma vez ao dia",
+          "Manter Pele limpa e seca",
+          "Manter colchão de ar",
+          "Inspecionar a pele em busca de pontos hiperemiados ou isquêmicos",
+          "Proteger com coxins as proeminências ósseas",
+          "Proteger pele para evitar rompimento",
+          "Proteger proeminências ósseas"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risco de trombose venosa profunda",
+    "codigo_cipe_local": "CIPE_PB_INTEGRIDADE_F_S_37",
+    "necessidade_humana": "Integridade física",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Imobilização por gesso/aparelho"
+    ],
+    "resultado": "Risco de trombose venosa profunda, ausente",
+    "resultados_candidatos": [
+      "Risco de trombose venosa profunda, ausente"
+    ],
+    "indicadores": [
+      "Cicatrização de feridas",
+      "Perfusão tissular",
+      "Temperatura da pele",
+      "Crescimento de pelos",
+      "Crostas",
+      "Descamação"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Elevar membros inferiores",
+          "Fazer mudança de decúbito",
+          "Oferecer apoio a áreas edemaciadas com coxins, quando necessário",
+          "Promover uso de protetores de quadril (pelve)",
+          "Realizar mudança de decúbito"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Trombose venosa profunda",
+    "codigo_cipe_local": "CIPE_PB_INTEGRIDADE_F_S_43",
+    "necessidade_humana": "Integridade física",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Tromboembolismo"
+    ],
+    "resultado": "Trombose venosa profunda, ausente",
+    "resultados_candidatos": [
+      "Trombose venosa profunda, ausente"
+    ],
+    "indicadores": [
+      "Cicatrização de feridas",
+      "Perfusão tissular",
+      "Temperatura da pele",
+      "Crescimento de pelos",
+      "Crostas",
+      "Descamação"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar fontes de pressão e fricção",
+          "Elevar membros inferiores",
+          "Gerenciar dispositivo vasopneumático",
+          "Oferecer apoio a áreas edemaciadas com coxins, quando necessário",
+          "Promover uso de protetores de quadril (pelve)",
+          "Sentar Pessoa na cadeira"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Ventilação espontânea, ineficaz",
+    "codigo_cipe_local": "CIPE_PB_OXIG_26",
+    "necessidade_humana": "Necessidade de oxigenação",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "alta",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Extremidades cianóticas",
+      "Hipercapnia",
+      "Hipoventilação",
+      "Hipoxemia",
+      "Incapacidade de manter respiração efetiva"
+    ],
+    "resultado": "Ventilação espontânea, adequada",
+    "resultados_candidatos": [
+      "Ventilação espontânea, adequada",
+      "Ventilação espontânea, eficaz"
+    ],
+    "indicadores": [
+      "Pressão parcial de oxigênio (PaO2)",
+      "Saturação de oxigênio (SpO2)",
+      "Equilíbrio ventilação-perfusão",
+      "Permeabilidade das vias aéreas",
+      "Pressão parcial de dióxido de carbono (PaCO2)",
+      "Ausculta de sons respiratórios"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar saturação de oxigênio sanguíneo usando oxímetro de pulso",
+          "Avaliar estado respiratório",
+          "Monitorar padrão ventilatório",
+          "Obter dados sobre condição respiratória",
+          "Manter ventilação",
+          "Monitorar respiração",
+          "Verificar frequência respiratória",
+          "Auscultar sons respiratórios"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Alimentação, inadequada",
+    "codigo_cipe_local": "CIPE_PB_NUTR_03",
+    "necessidade_humana": "Necessidade de nutrição",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Recusa alimentar"
+    ],
+    "resultado": "Alimentação, adequada",
+    "resultados_candidatos": [
+      "Alimentação, adequada",
+      "Alimentação, melhorada"
+    ],
+    "indicadores": [
+      "Ingestão de líquidos",
+      "Glicemia",
+      "Albumina sérica",
+      "Apetite",
+      "Circunferência da cintura",
+      "Circunferência muscular do braço"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar estado nutricional",
+          "Avaliar ingestão de alimentos",
+          "Monitorar estado nutricional",
+          "Monitorar ingestão de alimentos",
+          "Obter dados sobre ingestão de alimentos",
+          "Auxiliar na ingestão de alimentos ou líquidos",
+          "Observar aceitação da dieta"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Baixo peso corporal",
+    "codigo_cipe_local": "CIPE_PB_NUTR_09",
+    "necessidade_humana": "Necessidade de nutrição",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Emagrecimento progressivo",
+      "Perda de peso recente"
+    ],
+    "resultado": "Peso corporal, adequado",
+    "resultados_candidatos": [
+      "Peso corporal, adequado",
+      "Peso corporal, melhorado"
+    ],
+    "indicadores": [
+      "Ingestão de líquidos",
+      "Glicemia",
+      "Albumina sérica",
+      "Apetite",
+      "Circunferência da cintura",
+      "Circunferência muscular do braço"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar estado nutricional",
+          "Monitorar estado nutricional",
+          "Monitorar ingestão nutricional",
+          "Monitorar peso corporal",
+          "Monitorar tendências de perda e aumento de peso",
+          "Assegurar adequação da ingestão nutricional",
+          "Encorajar ingestão calórica conforme necessidades nutricionais do(a) cliente",
+          "Orientar sobre nutrição"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Condição nutricional, prejudicada",
+    "codigo_cipe_local": "CIPE_PB_NUTR_13",
+    "necessidade_humana": "Necessidade de nutrição",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Emagrecimento progressivo",
+      "Perda de peso recente"
+    ],
+    "resultado": "Condição nutricional, positiva",
+    "resultados_candidatos": [
+      "Condição nutricional, positiva",
+      "Condição nutricional, eficaz",
+      "Condição nutricional, melhorada"
+    ],
+    "indicadores": [
+      "Ingestão de líquidos",
+      "Glicemia",
+      "Albumina sérica",
+      "Apetite",
+      "Circunferência da cintura",
+      "Circunferência muscular do braço"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar estado nutricional",
+          "Avaliar ingestão de alimentos",
+          "Monitorar estado nutricional",
+          "Monitorar ingestão nutricional",
+          "Monitorar peso corporal",
+          "Monitorar tendências de perda e aumento de peso",
+          "Obter dados sobre condição nutricional",
+          "Assegurar adequação da ingestão nutricional"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Deglutição, alterada",
+    "codigo_cipe_local": "CIPE_PB_NUTR_14",
+    "necessidade_humana": "Necessidade de nutrição",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Dificuldade para mastigar ou engolir"
+    ],
+    "resultado": "Capacidade para deglutir, adequada",
+    "resultados_candidatos": [
+      "Capacidade para deglutir, adequada",
+      "Deglutição, eficaz",
+      "Deglutição, melhorada"
+    ],
+    "indicadores": [
+      "Ingestão de líquidos",
+      "Glicemia",
+      "Albumina sérica",
+      "Apetite",
+      "Circunferência da cintura",
+      "Circunferência muscular do braço"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar condições de deglutição",
+          "Monitorar ingestão de alimentos",
+          "Obter dados sobre deglutição",
+          "Oferecer canudo para alimentos líquidos",
+          "Ajudar o cliente a posicionar-se de forma apropriada para alimentar-se",
+          "Auxiliar a pessoa a sentar-se antes de comer ou ser alimentado",
+          "Auxiliar cliente na alimentação"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Dispepsia (ou indigestão)",
+    "codigo_cipe_local": "CIPE_PB_NUTR_16",
+    "necessidade_humana": "Necessidade de nutrição",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Problemas digestivos"
+    ],
+    "resultado": "Dispepsia (ou indigestão), ausente",
+    "resultados_candidatos": [
+      "Dispepsia (ou indigestão), ausente",
+      "Dispepsia (ou indigestão), diminuída"
+    ],
+    "indicadores": [
+      "Ingestão de líquidos",
+      "Glicemia",
+      "Albumina sérica",
+      "Apetite",
+      "Circunferência da cintura",
+      "Circunferência muscular do braço"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar ingestão de alimentos",
+          "Monitorar ingestão de alimentos",
+          "Fracionar quantidade de alimentos em cada refeição",
+          "Oferecer alimentos com frequência e em pequenas quantidades",
+          "Oferecer refeições pequenas e frequentes",
+          "Orientar cliente a fracionar quantidade de alimentos na refeição",
+          "Orientar cliente a manter posição sentada por 30 minutos término da refeição"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Falta de apetite",
+    "codigo_cipe_local": "CIPE_PB_NUTR_19",
+    "necessidade_humana": "Necessidade de nutrição",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Recusa alimentar",
+      "Relato de inapetência"
+    ],
+    "resultado": "Apetite, melhorado",
+    "resultados_candidatos": [
+      "Apetite, melhorado",
+      "Apetite, normal"
+    ],
+    "indicadores": [
+      "Ingestão de líquidos",
+      "Glicemia",
+      "Albumina sérica",
+      "Apetite",
+      "Circunferência da cintura",
+      "Circunferência muscular do braço"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar estado nutricional",
+          "Avaliar ingestão de alimentos",
+          "Monitorar estado nutricional",
+          "Monitorar ingestão de alimentos",
+          "Monitorar preferências alimentares",
+          "Obter dados sobre apetite",
+          "Encorajar ingestão de alimentos conforme necessidades nutricionais e preferências alimentares",
+          "Investigar preferências alimentares"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Função do sistema gastrintestinal, prejudicada",
+    "codigo_cipe_local": "CIPE_PB_NUTR_20",
+    "necessidade_humana": "Necessidade de nutrição",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Problemas digestivos"
+    ],
+    "resultado": "Função do sistema gastrintestinal, eficaz",
+    "resultados_candidatos": [
+      "Função do sistema gastrintestinal, eficaz",
+      "Processo do sistema gastrintestinal, eficaz",
+      "Processo do sistema gastrintestinal, melhorado"
+    ],
+    "indicadores": [
+      "Ingestão de líquidos",
+      "Glicemia",
+      "Albumina sérica",
+      "Apetite",
+      "Circunferência da cintura",
+      "Circunferência muscular do braço"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar ingestão de alimentos",
+          "Monitorar ingestão de alimentos",
+          "Monitorar presença de náusea e vômito",
+          "Registrar frequência, volume e aspecto dos vômitos",
+          "Verificar alimentação de criança que apresenta vômitos",
+          "Fracionar quantidade de alimentos em cada refeição",
+          "Oferecer refeições pequenas e frequentes"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Ingestão de alimentos, insuficiente (ou deficitária)",
+    "codigo_cipe_local": "CIPE_PB_NUTR_22",
+    "necessidade_humana": "Necessidade de nutrição",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Evidência de ingesta calórica insuficiente",
+      "Recusa alimentar",
+      "Relato de inapetência"
+    ],
+    "resultado": "Ingestão de alimentos, adequada",
+    "resultados_candidatos": [
+      "Ingestão de alimentos, adequada",
+      "Ingestão de alimentos, melhorada",
+      "Ingestão de alimentos, suficiente"
+    ],
+    "indicadores": [
+      "Ingestão de líquidos",
+      "Glicemia",
+      "Albumina sérica",
+      "Apetite",
+      "Circunferência da cintura",
+      "Circunferência muscular do braço"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar ingestão de alimentos",
+          "Avaliar se a ingestão atual atende às necessidades nutricionais do cliente",
+          "Monitorar ingestão de alimentos",
+          "Obter dados sobre ingestão de alimentos",
+          "Auxiliar na ingestão de alimentos ou líquidos",
+          "Assegurar adequação da ingestão nutricional",
+          "Auxiliar cliente na alimentação",
+          "Encorajar ingestão de alimentos conforme necessidades nutricionais e preferências alimentares"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Intolerância à dieta",
+    "codigo_cipe_local": "CIPE_PB_NUTR_26",
+    "necessidade_humana": "Necessidade de nutrição",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Náuseas frequentes"
+    ],
+    "resultado": "Intolerância à dieta, diminuída",
+    "resultados_candidatos": [
+      "Intolerância à dieta, diminuída",
+      "Tolerância à dieta"
+    ],
+    "indicadores": [
+      "Ingestão de líquidos",
+      "Glicemia",
+      "Albumina sérica",
+      "Apetite",
+      "Circunferência da cintura",
+      "Circunferência muscular do braço"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar a aceitação da dieta",
+          "Monitorar presença de náusea e vômito",
+          "Observar aceitação da dieta",
+          "Registrar aceitação da dieta",
+          "Registrar frequência, volume e aspecto dos vômitos",
+          "Comunicar aceitação da dieta",
+          "Fazer progredir (ou promover) o regime dietético",
+          "Fracionar quantidade de alimentos em cada refeição"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risco de desnutrição",
+    "codigo_cipe_local": "CIPE_PB_NUTR_32",
+    "necessidade_humana": "Necessidade de nutrição",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Emagrecimento progressivo",
+      "Perda de peso recente"
+    ],
+    "resultado": "Ingestão nutricional, adequada",
+    "resultados_candidatos": [
+      "Ingestão nutricional, adequada",
+      "Risco de desnutrição, ausente"
+    ],
+    "indicadores": [
+      "Ingestão de líquidos",
+      "Glicemia",
+      "Albumina sérica",
+      "Apetite",
+      "Circunferência da cintura",
+      "Circunferência muscular do braço"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar estado nutricional",
+          "Avaliar ingestão de alimentos",
+          "Avaliar se a ingestão atual atende às necessidades nutricionais do cliente",
+          "Monitorar estado nutricional",
+          "Monitorar ingestão nutricional",
+          "Monitorar peso corporal",
+          "Monitorar tendências de perda e aumento de peso",
+          "Obter dados sobre ingestão de alimentos"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risco de déficit nutricional",
+    "codigo_cipe_local": "CIPE_PB_NUTR_33",
+    "necessidade_humana": "Necessidade de nutrição",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Evidência de ingesta calórica insuficiente"
+    ],
+    "resultado": "Ingestão nutricional, eficaz",
+    "resultados_candidatos": [
+      "Ingestão nutricional, eficaz",
+      "Risco de déficit nutricional, ausente"
+    ],
+    "indicadores": [
+      "Ingestão de líquidos",
+      "Glicemia",
+      "Albumina sérica",
+      "Apetite",
+      "Circunferência da cintura",
+      "Circunferência muscular do braço"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar estado nutricional",
+          "Avaliar ingestão de alimentos",
+          "Avaliar se a ingestão atual atende às necessidades nutricionais do cliente",
+          "Monitorar estado nutricional",
+          "Monitorar ingestão nutricional",
+          "Monitorar peso corporal",
+          "Monitorar tendências de perda e aumento de peso",
+          "Obter dados sobre ingestão de alimentos"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Desobstrução de vias aéreas, ineficaz",
+    "codigo_cipe_local": "CIPE_PB_OXIG_08",
+    "necessidade_humana": "Necessidade de oxigenação",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "alta",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Ruídos adventícios (estertores)",
+      "Ruídos adventícios (roncos)",
+      "Ruídos adventícios (sibilos)",
+      "Secreção respiratória espessa ou abundante"
+    ],
+    "resultado": "Desobstrução de vias aéreas, eficaz",
+    "resultados_candidatos": [
+      "Desobstrução de vias aéreas, eficaz",
+      "Vias aéreas desobstruídas"
+    ],
+    "indicadores": [
+      "Pressão parcial de oxigênio (PaO2)",
+      "Saturação de oxigênio (SpO2)",
+      "Equilíbrio ventilação-perfusão",
+      "Permeabilidade das vias aéreas",
+      "Pressão parcial de dióxido de carbono (PaCO2)",
+      "Ausculta de sons respiratórios"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Manter vias aéreas permeáveis",
+          "Monitorar características das secreções respiratórias",
+          "Monitorar condição respiratória",
+          "Implementar cuidados com aspiração da orofaringe",
+          "Implementar cuidados com aspiração da traqueostomia",
+          "Implementar cuidados com aspiração endotraqueal e da orofaringe",
+          "Implementar cuidados na aspiração da nasofaringe",
+          "Auscultar sons respiratórios"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Dispneia",
+    "codigo_cipe_local": "CIPE_PB_OXIG_09",
+    "necessidade_humana": "Necessidade de oxigenação",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Dispneia",
+      "Dispneia ao esforço",
+      "Taquipneia"
+    ],
+    "resultado": "Dispneia, ausente",
+    "resultados_candidatos": [
+      "Dispneia, ausente",
+      "Padrão respiratório, normal"
+    ],
+    "indicadores": [
+      "Pressão parcial de oxigênio (PaO2)",
+      "Saturação de oxigênio (SpO2)",
+      "Equilíbrio ventilação-perfusão",
+      "Permeabilidade das vias aéreas",
+      "Pressão parcial de dióxido de carbono (PaCO2)",
+      "Ausculta de sons respiratórios"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar saturação de oxigênio sanguíneo usando oxímetro de pulso",
+          "Avaliar estado respiratório",
+          "Avaliar padrão dos movimentos respiratórios",
+          "Monitorar condição respiratória",
+          "Monitorar padrão ventilatório",
+          "Obter dados sobre condição respiratória",
+          "Monitorar respiração",
+          "Verificar frequência respiratória"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Limpeza das vias aéreas, ineficaz",
+    "codigo_cipe_local": "CIPE_PB_OXIG_13",
+    "necessidade_humana": "Necessidade de oxigenação",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "alta",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Ruídos adventícios (roncos)",
+      "Secreção respiratória espessa ou abundante"
+    ],
+    "resultado": "Vias aéreas desobstruídas",
+    "resultados_candidatos": [
+      "Vias aéreas desobstruídas",
+      "Limpeza das vias aéreas, eficaz"
+    ],
+    "indicadores": [
+      "Pressão parcial de oxigênio (PaO2)",
+      "Saturação de oxigênio (SpO2)",
+      "Equilíbrio ventilação-perfusão",
+      "Permeabilidade das vias aéreas",
+      "Pressão parcial de dióxido de carbono (PaCO2)",
+      "Ausculta de sons respiratórios"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Manter vias aéreas permeáveis",
+          "Monitorar características das secreções respiratórias",
+          "Monitorar condição respiratória",
+          "Registrar aspecto da secreção",
+          "Implementar cuidados com aspiração da orofaringe",
+          "Implementar cuidados com aspiração da traqueostomia",
+          "Implementar cuidados com aspiração endotraqueal e da orofaringe",
+          "Implementar cuidados na aspiração da nasofaringe"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Padrão respiratório, alterado",
+    "codigo_cipe_local": "CIPE_PB_OXIG_14",
+    "necessidade_humana": "Necessidade de oxigenação",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Frequência respiratória alterada",
+      "Ruídos adventícios (sibilos)",
+      "Taquipneia",
+      "Uso de músculos acessórios"
+    ],
+    "resultado": "Padrão respiratório, normal",
+    "resultados_candidatos": [
+      "Padrão respiratório, normal",
+      "Padrão respiratório, adequado",
+      "Padrão respiratório, eficaz"
+    ],
+    "indicadores": [
+      "Pressão parcial de oxigênio (PaO2)",
+      "Saturação de oxigênio (SpO2)",
+      "Equilíbrio ventilação-perfusão",
+      "Permeabilidade das vias aéreas",
+      "Pressão parcial de dióxido de carbono (PaCO2)",
+      "Ausculta de sons respiratórios"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar estado respiratório",
+          "Avaliar padrão dos movimentos respiratórios",
+          "Monitorar condição respiratória",
+          "Monitorar padrão ventilatório",
+          "Obter dados sobre condição respiratória",
+          "Monitorar respiração",
+          "Verificar frequência respiratória",
+          "Auscultar sons respiratórios"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Respiração, prejudicada",
+    "codigo_cipe_local": "CIPE_PB_OXIG_15",
+    "necessidade_humana": "Necessidade de oxigenação",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "alta",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Dispneia",
+      "Frequência respiratória alterada",
+      "Hipoventilação",
+      "Saturação O2 < 90%",
+      "Uso de músculos acessórios"
+    ],
+    "resultado": "Respiração espontânea, adequada",
+    "resultados_candidatos": [
+      "Respiração espontânea, adequada",
+      "Respiração espontânea, melhorada",
+      "Ventilação espontânea"
+    ],
+    "indicadores": [
+      "Pressão parcial de oxigênio (PaO2)",
+      "Saturação de oxigênio (SpO2)",
+      "Equilíbrio ventilação-perfusão",
+      "Permeabilidade das vias aéreas",
+      "Pressão parcial de dióxido de carbono (PaCO2)",
+      "Ausculta de sons respiratórios"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar saturação de oxigênio sanguíneo usando oxímetro de pulso",
+          "Avaliar estado respiratório",
+          "Avaliar padrão dos movimentos respiratórios",
+          "Monitorar padrão ventilatório",
+          "Obter dados sobre condição respiratória",
+          "Manter ventilação",
+          "Monitorar respiração",
+          "Verificar frequência respiratória"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risco de apneia",
+    "codigo_cipe_local": "CIPE_PB_OXIG_18",
+    "necessidade_humana": "Necessidade de oxigenação",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "alta",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Incapacidade de manter respiração efetiva"
+    ],
+    "resultado": "Risco de apneia, ausente",
+    "resultados_candidatos": [
+      "Risco de apneia, ausente"
+    ],
+    "indicadores": [
+      "Pressão parcial de oxigênio (PaO2)",
+      "Saturação de oxigênio (SpO2)",
+      "Equilíbrio ventilação-perfusão",
+      "Permeabilidade das vias aéreas",
+      "Pressão parcial de dióxido de carbono (PaCO2)",
+      "Ausculta de sons respiratórios"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Obter dados sobre condição respiratória, usando dispositivo de monitoração",
+          "Avaliar estado respiratório",
+          "Monitorar padrão ventilatório",
+          "Monitorar respiração",
+          "Obter dados sobre risco de apneia",
+          "Verificar frequência respiratória",
+          "Orientar família sobre monitoramento de condição respiratória",
+          "Comunicar alterações no padrão respiratório"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risco de aspiração",
+    "codigo_cipe_local": "CIPE_PB_OXIG_20",
+    "necessidade_humana": "Necessidade de oxigenação",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Dificuldade para mastigar ou engolir",
+      "Diminuição do reflexo de tosse/deglutição",
+      "Uso de sedativos"
+    ],
+    "resultado": "Aspiração, ausente",
+    "resultados_candidatos": [
+      "Aspiração, ausente",
+      "Risco de aspiração, ausente",
+      "Risco de aspiração, diminuído"
+    ],
+    "indicadores": [
+      "Pressão parcial de oxigênio (PaO2)",
+      "Saturação de oxigênio (SpO2)",
+      "Equilíbrio ventilação-perfusão",
+      "Permeabilidade das vias aéreas",
+      "Pressão parcial de dióxido de carbono (PaCO2)",
+      "Ausculta de sons respiratórios"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar risco de aspiração",
+          "Manter vias aéreas permeáveis",
+          "Monitorar condição respiratória",
+          "Monitorar sinais e sintomas de aspiração",
+          "Implementar cuidados com aspiração da orofaringe",
+          "Orientar família sobre monitoramento de condição respiratória",
+          "Manter cabeceira elevada",
+          "Auscultar sons respiratórios"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Troca de gases, ineficaz",
+    "codigo_cipe_local": "CIPE_PB_OXIG_25",
+    "necessidade_humana": "Necessidade de oxigenação",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "alta",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Cianose",
+      "Extremidades cianóticas",
+      "Hipercapnia",
+      "Hipoxemia",
+      "Ruídos adventícios (estertores)",
+      "Saturação O2 < 90%"
+    ],
+    "resultado": "Troca de gases, adequada",
+    "resultados_candidatos": [
+      "Troca de gases, adequada",
+      "Troca de gases, eficaz",
+      "Troca de gases, normal"
+    ],
+    "indicadores": [
+      "Pressão parcial de oxigênio (PaO2)",
+      "Saturação de oxigênio (SpO2)",
+      "Equilíbrio ventilação-perfusão",
+      "Permeabilidade das vias aéreas",
+      "Pressão parcial de dióxido de carbono (PaCO2)",
+      "Ausculta de sons respiratórios"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar saturação de oxigênio sanguíneo usando oxímetro de pulso",
+          "Avaliar estado respiratório",
+          "Avaliar perfusão periférica",
+          "Monitorar condição respiratória",
+          "Obter dados sobre condição respiratória",
+          "Verificar oximetria",
+          "Auscultar sons respiratórios",
+          "Interpretar resultado de gasometria arterial"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Glicemia, instável",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_HORMON_03",
+    "necessidade_humana": "Regulação hormonal",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Sinais de hipo ou hiperglicemia",
+      "Uso de insulina ou antidiabéticos"
+    ],
+    "resultado": "Glicemia, estável",
+    "resultados_candidatos": [
+      "Glicemia, estável"
+    ],
+    "indicadores": [
+      "Glicemia",
+      "Calcitonina",
+      "Cortisol",
+      "Cálcio sérico",
+      "Estrogênio",
+      "Fósforo sérico"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Verificar glicemia capilar",
+          "Manter acesso venoso, quando adequado",
+          "Monitorar glicose sanguínea",
+          "Encorajar a ingestão oral de líquidos",
+          "Encorajar o automonitoramento dos níveis de glicose no sangue",
+          "Orientar sobre a importância do monitoramento de glicose",
+          "Encorajar a adesão ao regime dietético e de exercícios físicos",
+          "Gerenciar glicose sanguínea"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Hiperglicemia",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_HORMON_04",
+    "necessidade_humana": "Regulação hormonal",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Diabetes",
+      "Sinais de hipo ou hiperglicemia",
+      "Uso de insulina ou antidiabéticos"
+    ],
+    "resultado": "Glicemia, estável",
+    "resultados_candidatos": [
+      "Glicemia, estável",
+      "Hiperglicemia, ausente"
+    ],
+    "indicadores": [
+      "Glicemia",
+      "Calcitonina",
+      "Cortisol",
+      "Cálcio sérico",
+      "Estrogênio",
+      "Fósforo sérico"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Verificar glicemia capilar",
+          "Manter acesso venoso, quando adequado",
+          "Monitorar glicose sanguínea",
+          "Encorajar a ingestão oral de líquidos",
+          "Encorajar o automonitoramento dos níveis de glicose no sangue",
+          "Gerenciar hiperglicemia",
+          "Orientar sobre a importância do monitoramento de glicose",
+          "Orientar sobre sinais e sintomas de hipoglicemia e hiperglicemia"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Hipoglicemia",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_HORMON_05",
+    "necessidade_humana": "Regulação hormonal",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Diabetes",
+      "Sinais de hipo ou hiperglicemia",
+      "Uso de insulina ou antidiabéticos"
+    ],
+    "resultado": "Glicemia, estável",
+    "resultados_candidatos": [
+      "Glicemia, estável",
+      "Hipoglicemia, ausente"
+    ],
+    "indicadores": [
+      "Glicemia",
+      "Calcitonina",
+      "Cortisol",
+      "Cálcio sérico",
+      "Estrogênio",
+      "Fósforo sérico"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Verificar glicemia capilar",
+          "Manter acesso venoso, quando adequado",
+          "Monitorar glicose sanguínea",
+          "Encorajar a ingestão oral de líquidos",
+          "Encorajar o automonitoramento dos níveis de glicose no sangue",
+          "Gerenciar hipoglicemia",
+          "Orientar sobre a importância do monitoramento de glicose",
+          "Orientar sobre sinais e sintomas de hipoglicemia e hiperglicemia"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risco de glicemia instável",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_HORMON_09",
+    "necessidade_humana": "Regulação hormonal",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Diabetes",
+      "Distúrbio metabólico",
+      "Distúrbios endócrinos",
+      "Uso de insulina ou antidiabéticos"
+    ],
+    "resultado": "Risco de glicemia instável, ausente",
+    "resultados_candidatos": [
+      "Risco de glicemia instável, ausente",
+      "Risco de glicemia instável, diminuído"
+    ],
+    "indicadores": [
+      "Glicemia",
+      "Calcitonina",
+      "Cortisol",
+      "Cálcio sérico",
+      "Estrogênio",
+      "Fósforo sérico"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Verificar glicemia capilar",
+          "Identificar a possível causa da glicemia instável",
+          "Monitorar glicose sanguínea",
+          "Encorajar a ingestão oral de líquidos",
+          "Encorajar o automonitoramento dos níveis de glicose no sangue",
+          "Orientar sobre a importância do monitoramento de glicose",
+          "Orientar sobre sinais e sintomas de hipoglicemia e hiperglicemia",
+          "Encorajar a adesão ao regime dietético e de exercícios físicos"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Atividade mental: compreensão, alterada",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_NEUROL_04",
+    "necessidade_humana": "Regulação neurológica",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Relato de compreensão inadequada"
+    ],
+    "resultado": "Atividade mental: compreensao, melhorada",
+    "resultados_candidatos": [
+      "Atividade mental: compreensao, melhorada",
+      "Atividade mental: compreensao, adequada"
+    ],
+    "indicadores": [
+      "Nível de consciência",
+      "Pressão intracraniana",
+      "Convulsões",
+      "Escala de coma de Glasgow",
+      "Padrão respiratório",
+      "Reatividade pupilar"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar estado neurológico",
+          "Monitorar condição neurológica",
+          "Avaliar capacidade mental da pessoa",
+          "Obter dados sobre cognição",
+          "Observar estado mental da pessoa",
+          "Evitar frustrar a pessoa com perguntas que ela não possa responder",
+          "Explicar as tarefas de forma simples"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Atividade mental: conteúdo do pensamento, alterada",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_NEUROL_05",
+    "necessidade_humana": "Regulação neurológica",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Pensamento incoerente"
+    ],
+    "resultado": "Atividade mental: conteúdo do pensamento, adequada",
+    "resultados_candidatos": [
+      "Atividade mental: conteúdo do pensamento, adequada",
+      "Atividade mental: conteúdo do pensamento, melhorada"
+    ],
+    "indicadores": [
+      "Nível de consciência",
+      "Pressão intracraniana",
+      "Convulsões",
+      "Escala de coma de Glasgow",
+      "Padrão respiratório",
+      "Reatividade pupilar"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar estado neurológico",
+          "Monitorar condição neurológica",
+          "Obter dados sobre condição neurológica",
+          "Avaliar capacidade mental da pessoa",
+          "Obter dados sobre cognição",
+          "Observar estado mental da pessoa",
+          "Cuidados com eletroconvulsoterapia",
+          "Estimular a memória, repetindo o último pensamento que a pessoa expressou"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Cognição, prejudicada",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_NEUROL_07",
+    "necessidade_humana": "Regulação neurológica",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Esquecimento de instruções"
+    ],
+    "resultado": "Cognição, nos limites normais",
+    "resultados_candidatos": [
+      "Cognição, nos limites normais",
+      "Cognição, melhorada"
+    ],
+    "indicadores": [
+      "Nível de consciência",
+      "Pressão intracraniana",
+      "Convulsões",
+      "Escala de coma de Glasgow",
+      "Padrão respiratório",
+      "Reatividade pupilar"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar estado neurológico",
+          "Monitorar condição neurológica",
+          "Obter dados sobre condição neurológica",
+          "Avaliar capacidade mental da pessoa",
+          "Obter dados sobre cognição",
+          "Manter padrão de sono/vigília adequado",
+          "Observar estado mental da pessoa",
+          "Estimular a memória, repetindo o último pensamento que a pessoa expressou"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Confusão aguda",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_NEUROL_09",
+    "necessidade_humana": "Regulação neurológica",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "alta",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Desorientação no tempo e no espaço",
+      "Flutuação do nível de consciência",
+      "Pensamento incoerente"
+    ],
+    "resultado": "Confusão aguda, ausente",
+    "resultados_candidatos": [
+      "Confusão aguda, ausente",
+      "Confusão aguda, diminuída"
+    ],
+    "indicadores": [
+      "Nível de consciência",
+      "Pressão intracraniana",
+      "Convulsões",
+      "Escala de coma de Glasgow",
+      "Padrão respiratório",
+      "Reatividade pupilar"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar alterações do nível de consciência",
+          "Avaliar o nível de consciência",
+          "Monitorar mudanças no nível de consciência da pessoa",
+          "Obter dados sobre consciência (cognição)",
+          "Comunicar alteração do nível da consciência",
+          "Manter padrão de sono/vigília adequado",
+          "Informar a pessoa sobre número de pessoas, tempo e local, na unidade",
+          "Investigar os fatores contribuintes de confusão mental"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Coordenação motora, alterada",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_NEUROL_12",
+    "necessidade_humana": "Regulação neurológica",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Desequilíbrio na movimentação do corpo"
+    ],
+    "resultado": "Coordenação motora, adequada",
+    "resultados_candidatos": [
+      "Coordenação motora, adequada",
+      "Coordenação motora, melhorada"
+    ],
+    "indicadores": [
+      "Nível de consciência",
+      "Pressão intracraniana",
+      "Convulsões",
+      "Escala de coma de Glasgow",
+      "Padrão respiratório",
+      "Reatividade pupilar"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar estado neurológico",
+          "Monitorar condição neurológica",
+          "Obter dados sobre condição neurológica",
+          "Obter dados sobre função motora fina",
+          "Observar estado mental da pessoa",
+          "Explicar as tarefas de forma simples"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Déficit de memória",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_NEUROL_15",
+    "necessidade_humana": "Regulação neurológica",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Dificuldade para lembrar eventos recentes",
+      "Relato de lapsos de memória"
+    ],
+    "resultado": "Déficit de memória, ausente",
+    "resultados_candidatos": [
+      "Déficit de memória, ausente",
+      "Déficit de memória, melhorado"
+    ],
+    "indicadores": [
+      "Nível de consciência",
+      "Pressão intracraniana",
+      "Convulsões",
+      "Escala de coma de Glasgow",
+      "Padrão respiratório",
+      "Reatividade pupilar"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar capacidade mental da pessoa",
+          "Obter dados sobre cognição",
+          "Obter dados sobre memória",
+          "Observar estado mental da pessoa",
+          "Estimular a memória, repetindo o último pensamento que a pessoa expressou",
+          "Informar a pessoa sobre número de pessoas, tempo e local, na unidade"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Equilíbrio, prejudicado",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_NEUROL_16",
+    "necessidade_humana": "Regulação neurológica",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Desequilíbrio na movimentação do corpo",
+      "Equilíbrio instável"
+    ],
+    "resultado": "Equilíbrio, melhorado",
+    "resultados_candidatos": [
+      "Equilíbrio, melhorado",
+      "Equilíbrio, normal"
+    ],
+    "indicadores": [
+      "Nível de consciência",
+      "Pressão intracraniana",
+      "Convulsões",
+      "Escala de coma de Glasgow",
+      "Padrão respiratório",
+      "Reatividade pupilar"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar alterações do nível de consciência",
+          "Avaliar o nível de consciência",
+          "Monitorar mudanças no nível de consciência da pessoa",
+          "Avaliar estado neurológico",
+          "Monitorar condição neurológica",
+          "Obter dados sobre condição neurológica",
+          "Observar estado mental da pessoa"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Função do sistema nervoso, prejudicada",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_NEUROL_17",
+    "necessidade_humana": "Regulação neurológica",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "alta",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Diminuição do nível de consciência",
+      "Flutuação do nível de consciência",
+      "Pressão intracraniana elevada",
+      "Pupilas desiguais ou não reativas"
+    ],
+    "resultado": "Função do sistema nervoso, eficaz",
+    "resultados_candidatos": [
+      "Função do sistema nervoso, eficaz",
+      "Função do sistema nervoso, melhorada",
+      "Processo do sistema nervoso, eficaz"
+    ],
+    "indicadores": [
+      "Nível de consciência",
+      "Pressão intracraniana",
+      "Convulsões",
+      "Escala de coma de Glasgow",
+      "Padrão respiratório",
+      "Reatividade pupilar"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar alterações do nível de consciência",
+          "Avaliar o nível de consciência",
+          "Monitorar mudanças no nível de consciência da pessoa",
+          "Avaliar estado neurológico",
+          "Monitorar condição neurológica",
+          "Obter dados sobre condição neurológica"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Memória, prejudicada",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_NEUROL_19",
+    "necessidade_humana": "Regulação neurológica",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Dificuldade para lembrar eventos recentes",
+      "Esquecimento de instruções",
+      "Relato de lapsos de memória"
+    ],
+    "resultado": "Memória, eficaz",
+    "resultados_candidatos": [
+      "Memória, eficaz",
+      "Memória, melhorada"
+    ],
+    "indicadores": [
+      "Nível de consciência",
+      "Pressão intracraniana",
+      "Convulsões",
+      "Escala de coma de Glasgow",
+      "Padrão respiratório",
+      "Reatividade pupilar"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar capacidade mental da pessoa",
+          "Obter dados sobre cognição",
+          "Obter dados sobre memória",
+          "Observar estado mental da pessoa",
+          "Estimular a memória, repetindo o último pensamento que a pessoa expressou",
+          "Informar a pessoa sobre número de pessoas, tempo e local, na unidade"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risco de confusão aguda",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_NEUROL_22",
+    "necessidade_humana": "Regulação neurológica",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Distúrbio metabólico"
+    ],
+    "resultado": "Confusão aguda, ausente",
+    "resultados_candidatos": [
+      "Confusão aguda, ausente",
+      "Risco de confusão aguda, ausente",
+      "Risco de confusão aguda, diminuído"
+    ],
+    "indicadores": [
+      "Nível de consciência",
+      "Pressão intracraniana",
+      "Convulsões",
+      "Escala de coma de Glasgow",
+      "Padrão respiratório",
+      "Reatividade pupilar"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar alterações do nível de consciência",
+          "Avaliar o nível de consciência",
+          "Monitorar mudanças no nível de consciência da pessoa",
+          "Obter dados sobre consciência (cognição)",
+          "Comunicar alteração do nível da consciência",
+          "Evitar frustrar a pessoa com perguntas que ela não possa responder",
+          "Informar a pessoa sobre número de pessoas, tempo e local, na unidade"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risco de delírio",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_NEUROL_23",
+    "necessidade_humana": "Regulação neurológica",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "alta",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Flutuação do nível de consciência"
+    ],
+    "resultado": "Delírio, ausente",
+    "resultados_candidatos": [
+      "Delírio, ausente",
+      "Risco de delírio, ausente",
+      "Risco de delírio, diminuído"
+    ],
+    "indicadores": [
+      "Nível de consciência",
+      "Pressão intracraniana",
+      "Convulsões",
+      "Escala de coma de Glasgow",
+      "Padrão respiratório",
+      "Reatividade pupilar"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar alterações do nível de consciência",
+          "Avaliar o nível de consciência",
+          "Monitorar mudanças no nível de consciência da pessoa",
+          "Monitorar confusão",
+          "Obter dados sobre delírio",
+          "Obter dados sobre orientação",
+          "Comunicar alteração do nível da consciência",
+          "Manter padrão de sono/vigília adequado"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Sedação",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_NEUROL_27",
+    "necessidade_humana": "Regulação neurológica",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Uso de sedativos"
+    ],
+    "resultado": "Sedação, ausente",
+    "resultados_candidatos": [
+      "Sedação, ausente",
+      "Sedação, diminuída"
+    ],
+    "indicadores": [
+      "Nível de consciência",
+      "Pressão intracraniana",
+      "Convulsões",
+      "Escala de coma de Glasgow",
+      "Padrão respiratório",
+      "Reatividade pupilar"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar alterações do nível de consciência",
+          "Avaliar o nível de consciência",
+          "Monitorar mudanças no nível de consciência da pessoa",
+          "Avaliar estado neurológico",
+          "Monitorar condição neurológica",
+          "Observar estado mental da pessoa",
+          "Observar sinais de impregnação"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Febre",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_T_RMIC_01",
+    "necessidade_humana": "Regulação térmica",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Calafrios",
+      "Febre"
+    ],
+    "resultado": "Febre, diminuída",
+    "resultados_candidatos": [
+      "Febre, diminuída"
+    ],
+    "indicadores": [
+      "Pressão arterial",
+      "Desidratação",
+      "Dor de cabeça",
+      "Dor muscular",
+      "Frequência do pulso radial",
+      "Frequência respiratória"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar temperatura corporal",
+          "Gerenciar febre",
+          "Medicar criança com temperatura acima de 38°C, conforme protocolo",
+          "Medicar para febre",
+          "Medir (ou verificar) temperatura corporal",
+          "Realizar banho se a temperatura axilar for > 37,4°C"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Hipertermia",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_T_RMIC_02",
+    "necessidade_humana": "Regulação térmica",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Febre"
+    ],
+    "resultado": "Hipertermia, ausente",
+    "resultados_candidatos": [
+      "Hipertermia, ausente",
+      "Temperatura corporal, adequada"
+    ],
+    "indicadores": [
+      "Pressão arterial",
+      "Desidratação",
+      "Dor de cabeça",
+      "Dor muscular",
+      "Frequência do pulso radial",
+      "Frequência respiratória"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar sinais vitais",
+          "Monitorar temperatura corporal",
+          "Avaliar resposta de termorregulação",
+          "Obter dados sobre risco de hipertermia",
+          "Obter dados sobre termorregulação",
+          "Registrar temperatura",
+          "Verificar temperatura corporal",
+          "Anotar temperatura verificada"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Hipotermia",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_T_RMIC_03",
+    "necessidade_humana": "Regulação térmica",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Arrepios",
+      "Calafrios",
+      "Extremidades frias",
+      "Pele fria",
+      "Temperatura central < 35 °C"
+    ],
+    "resultado": "Temperatura corporal, adequada",
+    "resultados_candidatos": [
+      "Temperatura corporal, adequada",
+      "Hipotermia, ausente"
+    ],
+    "indicadores": [
+      "Pressão arterial",
+      "Desidratação",
+      "Dor de cabeça",
+      "Dor muscular",
+      "Frequência do pulso radial",
+      "Frequência respiratória"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar sinais vitais",
+          "Monitorar temperatura corporal",
+          "Avaliar resposta de termorregulação",
+          "Avaliar risco de hipotermia",
+          "Obter dados sobre termorregulação",
+          "Registrar temperatura",
+          "Verificar temperatura corporal",
+          "Manter pessoa aquecida"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risco de desequilíbrio na temperatura corporal",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_T_RMIC_04",
+    "necessidade_humana": "Regulação térmica",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Capacidade reduzida de suar ou tremer",
+      "Exposição ambiental extrema",
+      "Flutuações de temperatura corporal"
+    ],
+    "resultado": "Risco de desequilíbrio na temperatura corporal, ausente",
+    "resultados_candidatos": [
+      "Risco de desequilíbrio na temperatura corporal, ausente",
+      "Risco de desequilíbrio na temperatura corporal, diminuído"
+    ],
+    "indicadores": [
+      "Pressão arterial",
+      "Desidratação",
+      "Dor de cabeça",
+      "Dor muscular",
+      "Frequência do pulso radial",
+      "Frequência respiratória"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar sinais vitais",
+          "Monitorar temperatura corporal",
+          "Avaliar resposta de termorregulação",
+          "Obter dados sobre termorregulação",
+          "Registrar temperatura",
+          "Verificar temperatura corporal",
+          "Anotar temperatura verificada",
+          "Medir (ou verificar) temperatura corporal"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risco de hipertermia",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_T_RMIC_05",
+    "necessidade_humana": "Regulação térmica",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Exposição ambiental extrema"
+    ],
+    "resultado": "Hipertermia, ausente",
+    "resultados_candidatos": [
+      "Hipertermia, ausente",
+      "Risco de hipertermia, ausente",
+      "Risco de hipertermia, diminuído"
+    ],
+    "indicadores": [
+      "Pressão arterial",
+      "Desidratação",
+      "Dor de cabeça",
+      "Dor muscular",
+      "Frequência do pulso radial",
+      "Frequência respiratória"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar sinais vitais",
+          "Monitorar temperatura corporal",
+          "Obter dados sobre risco de hipertermia",
+          "Registrar temperatura",
+          "Verificar temperatura corporal",
+          "Orientar mãe/cuidador(a) a procurar o serviço de saúde em caso de criança com febre",
+          "Orientar mãe/cuidador(a) de criança com febre alta a procurar serviço de emergência",
+          "Anotar temperatura verificada"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risco de hipotermia",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_T_RMIC_06",
+    "necessidade_humana": "Regulação térmica",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Exposição ambiental extrema"
+    ],
+    "resultado": "Hipotermia, ausente",
+    "resultados_candidatos": [
+      "Hipotermia, ausente",
+      "Risco de hipotermia, ausente",
+      "Risco de hipotermia, diminuído"
+    ],
+    "indicadores": [
+      "Pressão arterial",
+      "Desidratação",
+      "Dor de cabeça",
+      "Dor muscular",
+      "Frequência do pulso radial",
+      "Frequência respiratória"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar sinais vitais",
+          "Monitorar temperatura corporal",
+          "Avaliar risco de hipotermia",
+          "Registrar temperatura",
+          "Verificar temperatura corporal",
+          "Verificar temperatura do berço aquecido",
+          "Manter em berço aquecido",
+          "Manter pessoa aquecida"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Temperatura corporal, diminuída",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_T_RMIC_08",
+    "necessidade_humana": "Regulação térmica",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Temperatura central < 35 °C"
+    ],
+    "resultado": "Temperatura corporal, nos limites normais",
+    "resultados_candidatos": [
+      "Temperatura corporal, nos limites normais",
+      "Temperatura corporal, melhorada"
+    ],
+    "indicadores": [
+      "Pressão arterial",
+      "Desidratação",
+      "Dor de cabeça",
+      "Dor muscular",
+      "Frequência do pulso radial",
+      "Frequência respiratória"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar sinais vitais",
+          "Monitorar temperatura corporal",
+          "Avaliar resposta de termorregulação",
+          "Obter dados sobre termorregulação",
+          "Registrar temperatura",
+          "Verificar temperatura corporal",
+          "Implementar medidas para hipertermia, conforme protocolo",
+          "Manter pessoa aquecida"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Termorregulação, ineficaz",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_T_RMIC_09",
+    "necessidade_humana": "Regulação térmica",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Arrepios",
+      "Calafrios",
+      "Capacidade reduzida de suar ou tremer"
+    ],
+    "resultado": "Termorregulação, eficaz",
+    "resultados_candidatos": [
+      "Termorregulação, eficaz"
+    ],
+    "indicadores": [
+      "Pressão arterial",
+      "Desidratação",
+      "Dor de cabeça",
+      "Dor muscular",
+      "Frequência do pulso radial",
+      "Frequência respiratória"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar sinais vitais",
+          "Monitorar temperatura corporal",
+          "Avaliar resposta de termorregulação",
+          "Obter dados sobre termorregulação",
+          "Registrar temperatura",
+          "Verificar temperatura corporal",
+          "Anotar temperatura verificada",
+          "Medir (ou verificar) temperatura corporal"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Termorregulação, prejudicada",
+    "codigo_cipe_local": "CIPE_PB_REGULA_O_T_RMIC_10",
+    "necessidade_humana": "Regulação térmica",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Flutuações de temperatura corporal"
+    ],
+    "resultado": "Termorregulação, eficaz",
+    "resultados_candidatos": [
+      "Termorregulação, eficaz",
+      "Termorregulação, melhorada"
+    ],
+    "indicadores": [
+      "Pressão arterial",
+      "Desidratação",
+      "Dor de cabeça",
+      "Dor muscular",
+      "Frequência do pulso radial",
+      "Frequência respiratória"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar sinais vitais",
+          "Monitorar temperatura corporal",
+          "Avaliar resposta de termorregulação",
+          "Obter dados sobre termorregulação",
+          "Registrar temperatura",
+          "Verificar temperatura corporal",
+          "Implementar medidas para hipertermia, conforme protocolo",
+          "Manter pessoa aquecida"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Choque hipovolêmico",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_05",
+    "necessidade_humana": "Regulação vascular",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "alta",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Hemorragia/trauma",
+      "Hipotensão persistente",
+      "Hipovolemia",
+      "Taquicardia",
+      "Tempo de enchimento capilar >3 s"
+    ],
+    "resultado": "Processo do sistema circulatório, eficaz",
+    "resultados_candidatos": [
+      "Processo do sistema circulatório, eficaz",
+      "Choque hipovolêmico, interrompido"
+    ],
+    "indicadores": [
+      "Pressão de pulso",
+      "Pressão arterial diastólica",
+      "Pressão arterial média",
+      "Pressão arterial sistólica",
+      "Pressão venosa central",
+      "Dor torácica"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar pressão arterial",
+          "Monitorar pressão arterial média (PAM)",
+          "Monitorar perfusão tecidual",
+          "Monitorar sinais vitais",
+          "Observar sinais de choque hipovolêmico",
+          "Obter dados sobre perfusão tecidual",
+          "Avaliar condições circulatórias",
+          "Manter acesso intravenoso (ou endovenoso)"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Débito cardíaco, diminuído",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_09",
+    "necessidade_humana": "Regulação vascular",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Arritmias cardíacas"
+    ],
+    "resultado": "Débito cardíaco, adequado",
+    "resultados_candidatos": [
+      "Débito cardíaco, adequado",
+      "Débito cardíaco, melhorado"
+    ],
+    "indicadores": [
+      "Pressão de pulso",
+      "Pressão arterial diastólica",
+      "Pressão arterial média",
+      "Pressão arterial sistólica",
+      "Pressão venosa central",
+      "Dor torácica"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar pressão arterial",
+          "Avaliar monitoramento cardíaco",
+          "Obter dados sobre condição cardíaca, usando dispositivo de monitoração",
+          "Monitorar condição cardíaca",
+          "Obter dados sobre condição cardíaca",
+          "Registrar sinais vitais",
+          "Verificar presença de arritmias",
+          "Comunicar alterações na frequência cardíaca"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Edema periférico",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_12",
+    "necessidade_humana": "Regulação vascular",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Edema periférico"
+    ],
+    "resultado": "Edema periférico, ausente",
+    "resultados_candidatos": [
+      "Edema periférico, ausente",
+      "Edema periférico, diminuído"
+    ],
+    "indicadores": [
+      "Pressão de pulso",
+      "Pressão arterial diastólica",
+      "Pressão arterial média",
+      "Pressão arterial sistólica",
+      "Pressão venosa central",
+      "Dor torácica"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar pressão arterial",
+          "Avaliar perfusão tecidual periférica",
+          "Avaliar presença de pulsos",
+          "Monitorar pulso pedioso",
+          "Monitorar sinais vitais",
+          "Avaliar presença de edema",
+          "Obter dados sobre edema"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Função cardíaca, prejudicada",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_16",
+    "necessidade_humana": "Regulação vascular",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Arritmias cardíacas",
+      "Doença arterial coronariana",
+      "Taquicardia"
+    ],
+    "resultado": "Função cardíaca, eficaz",
+    "resultados_candidatos": [
+      "Função cardíaca, eficaz",
+      "Função cardíaca, melhorada"
+    ],
+    "indicadores": [
+      "Pressão de pulso",
+      "Pressão arterial diastólica",
+      "Pressão arterial média",
+      "Pressão arterial sistólica",
+      "Pressão venosa central",
+      "Dor torácica"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar monitoramento cardíaco",
+          "Obter dados sobre condição cardíaca, usando dispositivo de monitoração",
+          "Monitorar condição cardíaca",
+          "Obter dados sobre condição cardíaca",
+          "Registrar sinais vitais",
+          "Verificar presença de arritmias",
+          "Comunicar alterações no ritmo cardíaco",
+          "Fazer eletrocardiograma"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Função neurovascular periférica, prejudicada",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_17",
+    "necessidade_humana": "Regulação vascular",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "alta",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Dor extrema em extremidade",
+      "Pulsos periféricos diminuídos"
+    ],
+    "resultado": "Função neurovascular periférica, eficaz",
+    "resultados_candidatos": [
+      "Função neurovascular periférica, eficaz",
+      "Processo neurovascular, eficaz"
+    ],
+    "indicadores": [
+      "Pressão de pulso",
+      "Pressão arterial diastólica",
+      "Pressão arterial média",
+      "Pressão arterial sistólica",
+      "Pressão venosa central",
+      "Dor torácica"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar estado neurológico",
+          "Avaliar perfusão tecidual periférica",
+          "Avaliar presença de pulsos",
+          "Monitorar condição neurológica",
+          "Monitorar os sinais vitais e o estado físico da pessoa",
+          "Monitorar perfusão tecidual",
+          "Monitorar pulso pedioso",
+          "Obter dados sobre condição neurológica"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Hipotensão",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_20",
+    "necessidade_humana": "Regulação vascular",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "alta",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Hipotensão ortostática",
+      "Hipotensão persistente"
+    ],
+    "resultado": "Hipotensão, controlada",
+    "resultados_candidatos": [
+      "Hipotensão, controlada",
+      "Pressão arterial, normal"
+    ],
+    "indicadores": [
+      "Pressão de pulso",
+      "Pressão arterial diastólica",
+      "Pressão arterial média",
+      "Pressão arterial sistólica",
+      "Pressão venosa central",
+      "Dor torácica"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar pressão arterial",
+          "Monitorar pressão arterial média (PAM)",
+          "Monitorar sinais vitais",
+          "Registrar a pressão arterial",
+          "Verificar pressão arterial durante visita domiciliar",
+          "Manter terapia intravenosa (ou endovenoso)",
+          "Registrar sinais vitais",
+          "Verificar alteração em sinais vitais"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Perda sanguínea, severa (especificar via)",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_23",
+    "necessidade_humana": "Regulação vascular",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "alta",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Hemorragia digestiva",
+      "Hemorragia/trauma"
+    ],
+    "resultado": "Perda sanguínea, ausente",
+    "resultados_candidatos": [
+      "Perda sanguínea, ausente",
+      "Perda sanguínea, leve",
+      "Perda sanguínea, moderada"
+    ],
+    "indicadores": [
+      "Pressão de pulso",
+      "Pressão arterial diastólica",
+      "Pressão arterial média",
+      "Pressão arterial sistólica",
+      "Pressão venosa central",
+      "Dor torácica"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar sangramentos",
+          "Monitorar sinais vitais",
+          "Identificar origem do sangramento",
+          "Identificar risco de hemorragia",
+          "Observar sinais de hemorragia",
+          "Registrar sinais vitais",
+          "Detectar alterações nos sinais vitais",
+          "Coletar sangue para exames"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Perfusão tecidual periférica, prejudicada",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_24",
+    "necessidade_humana": "Regulação vascular",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "alta",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Cianose",
+      "Dor extrema em extremidade",
+      "Extremidades cianóticas",
+      "Extremidades frias",
+      "Pele fria",
+      "Pele pálida",
+      "Pulsos periféricos diminuídos",
+      "Tempo de enchimento capilar >3 s",
+      "Uso prolongado de vasopressores"
+    ],
+    "resultado": "Perfusão tecidual periférica, melhorada",
+    "resultados_candidatos": [
+      "Perfusão tecidual periférica, melhorada",
+      "Perfusão tecidual periférica, eficaz",
+      "Perfusão tecidual periférica, normal"
+    ],
+    "indicadores": [
+      "Pressão de pulso",
+      "Pressão arterial diastólica",
+      "Pressão arterial média",
+      "Pressão arterial sistólica",
+      "Pressão venosa central",
+      "Dor torácica"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar pressão arterial",
+          "Avaliar perfusão tecidual periférica",
+          "Avaliar presença de pulsos",
+          "Monitorar perfusão tecidual",
+          "Monitorar pulso pedioso",
+          "Monitorar sinais vitais",
+          "Obter dados sobre perfusão tecidual periférica",
+          "Obter dados sobre fluxo sanguíneo arterial, usando ultrassom"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Perfusão tecidual: gastrintestinal, alterada",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_28",
+    "necessidade_humana": "Regulação vascular",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "alta",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Hemorragia digestiva"
+    ],
+    "resultado": "Perfusão tecidual: gastrintestinal, eficaz",
+    "resultados_candidatos": [
+      "Perfusão tecidual: gastrintestinal, eficaz",
+      "Perfusão tecidual: gastrintestinal, melhorada"
+    ],
+    "indicadores": [
+      "Pressão de pulso",
+      "Pressão arterial diastólica",
+      "Pressão arterial média",
+      "Pressão arterial sistólica",
+      "Pressão venosa central",
+      "Dor torácica"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar pressão arterial",
+          "Monitorar pressão arterial média (PAM)",
+          "Monitorar perfusão tecidual",
+          "Monitorar sinais vitais",
+          "Obter dados sobre perfusão tecidual",
+          "Avaliar condições circulatórias",
+          "Manter terapia intravenosa (ou endovenoso)",
+          "Detectar alterações nos sinais vitais"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Pressão arterial alta",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_32",
+    "necessidade_humana": "Regulação vascular",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Elevação da pressão arterial",
+      "Hipertensão severa"
+    ],
+    "resultado": "Pressão arterial, alta, controlada",
+    "resultados_candidatos": [
+      "Pressão arterial, alta, controlada"
+    ],
+    "indicadores": [
+      "Pressão de pulso",
+      "Pressão arterial diastólica",
+      "Pressão arterial média",
+      "Pressão arterial sistólica",
+      "Pressão venosa central",
+      "Dor torácica"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar pressão arterial",
+          "Registrar a pressão arterial",
+          "Acompanhar a evolução de dados da pessoa: pressão arterial",
+          "Comunicar alterações de pressão arterial",
+          "Investigar a pressão arterial usual da pessoa",
+          "Medir (ou verificar) pressão arterial",
+          "Orientar pessoa hipertensa quanto ao controle da pressão arterial",
+          "Administrar medicação anti-hipertensiva, conforme prescrição médica"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Pressão arterial, alterada",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_35",
+    "necessidade_humana": "Regulação vascular",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Elevação da pressão arterial",
+      "Hipertensão severa",
+      "Pressão arterial lábil"
+    ],
+    "resultado": "Pressão arterial, controlada",
+    "resultados_candidatos": [
+      "Pressão arterial, controlada",
+      "Pressão arterial, nos limites normais"
+    ],
+    "indicadores": [
+      "Pressão de pulso",
+      "Pressão arterial diastólica",
+      "Pressão arterial média",
+      "Pressão arterial sistólica",
+      "Pressão venosa central",
+      "Dor torácica"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar pressão arterial",
+          "Registrar a pressão arterial",
+          "Verificar pressão arterial",
+          "Anotar sinais vitais em caderneta de quem faz controle de pressão arterial",
+          "Registrar sinais vitais",
+          "Verificar alteração em sinais vitais",
+          "Acompanhar a evolução de dados da pessoa: pressão arterial",
+          "Comunicar alterações de pressão arterial"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Retenção de líquidos",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_37",
+    "necessidade_humana": "Regulação vascular",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Edema periférico"
+    ],
+    "resultado": "Retenção de líquidos, ausente",
+    "resultados_candidatos": [
+      "Retenção de líquidos, ausente",
+      "Retenção de líquidos, diminuída"
+    ],
+    "indicadores": [
+      "Pressão de pulso",
+      "Pressão arterial diastólica",
+      "Pressão arterial média",
+      "Pressão arterial sistólica",
+      "Pressão venosa central",
+      "Dor torácica"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar pressão arterial",
+          "Monitorar perfusão tecidual",
+          "Monitorar sinais vitais",
+          "Avaliar condições circulatórias",
+          "Avaliar presença de edema",
+          "Obter dados sobre edema",
+          "Detectar alterações nos sinais vitais",
+          "Gerenciar edema"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risco de disfunção neurovascular periférica",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_39",
+    "necessidade_humana": "Regulação vascular",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Imobilização por gesso/aparelho"
+    ],
+    "resultado": "Risco de disfunção neurovascular periférica, ausente",
+    "resultados_candidatos": [
+      "Risco de disfunção neurovascular periférica, ausente",
+      "Risco de disfunção neurovascular periférica, diminuído"
+    ],
+    "indicadores": [
+      "Pressão de pulso",
+      "Pressão arterial diastólica",
+      "Pressão arterial média",
+      "Pressão arterial sistólica",
+      "Pressão venosa central",
+      "Dor torácica"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar risco de perfusão capilar ineficaz",
+          "Avaliar perfusão tecidual periférica",
+          "Avaliar presença de pulsos",
+          "Monitorar perfusão tecidual",
+          "Monitorar pulso pedioso",
+          "Monitorar sinais vitais",
+          "Obter dados sobre perfusão tecidual periférica",
+          "Detectar alterações nos sinais vitais"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risco de função cardíaca, prejudicada",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_40",
+    "necessidade_humana": "Regulação vascular",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Hiperlipidemia"
+    ],
+    "resultado": "Processo cardíaco, adequado",
+    "resultados_candidatos": [
+      "Processo cardíaco, adequado",
+      "Risco de função cardíaca, ausente"
+    ],
+    "indicadores": [
+      "Pressão de pulso",
+      "Pressão arterial diastólica",
+      "Pressão arterial média",
+      "Pressão arterial sistólica",
+      "Pressão venosa central",
+      "Dor torácica"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar monitoramento cardíaco",
+          "Monitorar condição cardíaca",
+          "Obter dados sobre condição cardíaca",
+          "Registrar sinais vitais",
+          "Identificar estado cardíaco",
+          "Verificar presença de arritmias",
+          "Comunicar alterações na frequência cardíaca",
+          "Comunicar alterações no ritmo cardíaco"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risco de hemorragia",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_41",
+    "necessidade_humana": "Regulação vascular",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "alta",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Alterações na coagulação/plaquetopenia",
+      "Hemorragia digestiva",
+      "Hemorragia/trauma",
+      "Uso de anticoagulantes"
+    ],
+    "resultado": "Processo cardíaco, adequado",
+    "resultados_candidatos": [
+      "Processo cardíaco, adequado",
+      "Risco de hemorragia, ausente"
+    ],
+    "indicadores": [
+      "Pressão de pulso",
+      "Pressão arterial diastólica",
+      "Pressão arterial média",
+      "Pressão arterial sistólica",
+      "Pressão venosa central",
+      "Dor torácica"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar monitoramento cardíaco",
+          "Monitorar sangramentos",
+          "Monitorar sinais vitais",
+          "Identificar risco de hemorragia",
+          "Monitorar condição cardíaca",
+          "Observar sinais de hemorragia",
+          "Obter dados sobre condição cardíaca",
+          "Registrar sinais vitais"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risco de perfusão tecidual, ineficaz",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_42",
+    "necessidade_humana": "Regulação vascular",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Pressão arterial lábil",
+      "Uso prolongado de vasopressores"
+    ],
+    "resultado": "Perfusão tecidual ineficaz, ausente",
+    "resultados_candidatos": [
+      "Perfusão tecidual ineficaz, ausente",
+      "Risco de perfusão tecidual ineficaz, ausente"
+    ],
+    "indicadores": [
+      "Pressão de pulso",
+      "Pressão arterial diastólica",
+      "Pressão arterial média",
+      "Pressão arterial sistólica",
+      "Pressão venosa central",
+      "Dor torácica"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar risco de perfusão capilar ineficaz",
+          "Monitorar pressão arterial",
+          "Avaliar presença de pulsos",
+          "Monitorar perfusão tecidual",
+          "Monitorar sinais vitais",
+          "Obter dados sobre perfusão tecidual",
+          "Avaliar condições circulatórias",
+          "Detectar alterações nos sinais vitais"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risco de perfusão tecidual: cardiopulmonar, alterada",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_43",
+    "necessidade_humana": "Regulação vascular",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Doença arterial coronariana",
+      "Hiperlipidemia",
+      "Tromboembolismo"
+    ],
+    "resultado": "Risco de perfusão tecidual: cardiopulmonar alterada, ausente",
+    "resultados_candidatos": [
+      "Risco de perfusão tecidual: cardiopulmonar alterada, ausente",
+      "Risco de perfusão tecidual: cardiopulmonar alterada, diminuído"
+    ],
+    "indicadores": [
+      "Pressão de pulso",
+      "Pressão arterial diastólica",
+      "Pressão arterial média",
+      "Pressão arterial sistólica",
+      "Pressão venosa central",
+      "Dor torácica"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar pressão arterial média (PAM)",
+          "Avaliar monitoramento cardíaco",
+          "Monitorar perfusão tecidual",
+          "Monitorar sinais vitais",
+          "Monitorar condição cardíaca",
+          "Monitorar condição cardíca",
+          "Verificar eficácia do balão intra-aórtico e/ou marca-passo",
+          "Verificar parâmetros hemodinâmicos por meio do cateter de Swan Ganz"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risco de perfusão tecidual: cerebral, alterada",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_44",
+    "necessidade_humana": "Regulação vascular",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "alta",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "História de AVC",
+      "Pressão intracraniana elevada",
+      "Pupilas desiguais ou não reativas"
+    ],
+    "resultado": "Risco de perfusão tecidual: cerebral, ausente",
+    "resultados_candidatos": [
+      "Risco de perfusão tecidual: cerebral, ausente",
+      "Risco de perfusão tecidual: cerebral, diminuído"
+    ],
+    "indicadores": [
+      "Pressão de pulso",
+      "Pressão arterial diastólica",
+      "Pressão arterial média",
+      "Pressão arterial sistólica",
+      "Pressão venosa central",
+      "Dor torácica"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar pressão arterial",
+          "Monitorar pressão arterial média (PAM)",
+          "Monitorar perfusão tecidual",
+          "Monitorar sinais vitais",
+          "Obter dados sobre perfusão tecidual",
+          "Avaliar condições circulatórias",
+          "Manter terapia intravenosa (ou endovenoso)",
+          "Verificar alteração em sinais vitais"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risco de perfusão tecidual: renal, alterada",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_VASCU_47",
+    "necessidade_humana": "Regulação vascular",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Nefrotoxicidade medicamentosa"
+    ],
+    "resultado": "Risco de perfusão tecidual: renal alterada, ausente",
+    "resultados_candidatos": [
+      "Risco de perfusão tecidual: renal alterada, ausente",
+      "Risco de perfusão tecidual: renal alterada, diminuído"
+    ],
+    "indicadores": [
+      "Pressão de pulso",
+      "Pressão arterial diastólica",
+      "Pressão arterial média",
+      "Pressão arterial sistólica",
+      "Pressão venosa central",
+      "Dor torácica"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar risco de perfusão capilar ineficaz",
+          "Monitorar pressão arterial",
+          "Monitorar pressão arterial média (PAM)",
+          "Monitorar perfusão tecidual",
+          "Monitorar sinais vitais",
+          "Manter terapia intravenosa (ou endovenoso)",
+          "Detectar alterações nos sinais vitais",
+          "Coletar sangue para exames"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Exposição a contaminação",
+    "codigo_cipe_local": "CIPE_PB_SEGURAN_A_F_SIC_22",
+    "necessidade_humana": "Segurança física e do meio ambiente",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Exposição a agentes contaminantes"
+    ],
+    "resultado": "Exposição a contaminação, ausente",
+    "resultados_candidatos": [
+      "Exposição a contaminação, ausente"
+    ],
+    "indicadores": [
+      "Conhecimento de práticas de segurança",
+      "Conhecimento de recursos de segurança",
+      "Uso de dispositivos de segurança",
+      "Prevenção de quedas",
+      "Adaptação do ambiente para reduzir riscos",
+      "Evitação de riscos"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Implementar regime de segurança",
+          "Controlar infecção no ambiente",
+          "Manter precaução respiratória",
+          "Obter dados sobre exposição a contágio",
+          "Prevenir infecção cruzada",
+          "Manter precaução com sangue e fluidos",
+          "Manter precaução entérica",
+          "Orientar sobre prevenção de infecção cruzada"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Lesão",
+    "codigo_cipe_local": "CIPE_PB_SEGURAN_A_F_SIC_30",
+    "necessidade_humana": "Segurança física e do meio ambiente",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Dentes fraturados",
+      "Presença de incisão ou trauma recente"
+    ],
+    "resultado": "Lesão, ausente",
+    "resultados_candidatos": [
+      "Lesão, ausente"
+    ],
+    "indicadores": [
+      "Conhecimento de práticas de segurança",
+      "Conhecimento de recursos de segurança",
+      "Uso de dispositivos de segurança",
+      "Prevenção de quedas",
+      "Adaptação do ambiente para reduzir riscos",
+      "Evitação de riscos"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Manejar (controlar) segurança ambiental",
+          "Orientar sobre medidas de segurança",
+          "Prover (proporcionar, fornecer) dispositivos de segurança",
+          "Providenciar equipamento de segurança",
+          "Prevenir lesão mecânica",
+          "Prevenir trauma mecânico",
+          "Minimizar exposição da pessoa aos fatores de risco ambientais"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Proteção, ineficaz",
+    "codigo_cipe_local": "CIPE_PB_SEGURAN_A_F_SIC_43",
+    "necessidade_humana": "Segurança física e do meio ambiente",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Diminuição do reflexo de tosse/deglutição"
+    ],
+    "resultado": "Proteção, eficaz",
+    "resultados_candidatos": [
+      "Proteção, eficaz",
+      "Proteção, melhorada"
+    ],
+    "indicadores": [
+      "Conhecimento de práticas de segurança",
+      "Conhecimento de recursos de segurança",
+      "Uso de dispositivos de segurança",
+      "Prevenção de quedas",
+      "Adaptação do ambiente para reduzir riscos",
+      "Evitação de riscos"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Obter dados sobre barreiras para adesão a precauções de segurança",
+          "Implementar regime de segurança",
+          "Manejar (controlar) segurança ambiental",
+          "Orientar sobre segurança do domicílio",
+          "Prover (proporcionar, fornecer) dispositivos de segurança"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risco de infecção",
+    "codigo_cipe_local": "CIPE_PB_SEGURAN_A_F_SIC_55",
+    "necessidade_humana": "Segurança física e do meio ambiente",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Defesas imunológicas reduzidas",
+      "Dentes fraturados",
+      "Erro na execução de técnica",
+      "Exposição a agentes contaminantes",
+      "Febre",
+      "Ferida aberta",
+      "Presença de incisão ou trauma recente",
+      "Procedimento invasivo"
+    ],
+    "resultado": "Risco de infecção, ausente",
+    "resultados_candidatos": [
+      "Risco de infecção, ausente",
+      "Risco de infecção, diminuída"
+    ],
+    "indicadores": [
+      "Conhecimento de práticas de segurança",
+      "Conhecimento de recursos de segurança",
+      "Uso de dispositivos de segurança",
+      "Prevenção de quedas",
+      "Adaptação do ambiente para reduzir riscos",
+      "Evitação de riscos"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Controlar infecção no ambiente",
+          "Manter precaução respiratória",
+          "Obter dados sobre exposição a contágio",
+          "Prevenir infecção cruzada",
+          "Manter precaução com sangue e fluidos",
+          "Manter precaução cutânea",
+          "Manter precaução entérica",
+          "Orientar sobre prevenção de infecção cruzada"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risco de queda",
+    "codigo_cipe_local": "CIPE_PB_SEGURAN_A_F_SIC_66",
+    "necessidade_humana": "Segurança física e do meio ambiente",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Equilíbrio instável",
+      "Instabilidade na marcha"
+    ],
+    "resultado": "Risco de queda, ausente",
+    "resultados_candidatos": [
+      "Risco de queda, ausente",
+      "Risco de queda, diminuído"
+    ],
+    "indicadores": [
+      "Conhecimento de práticas de segurança",
+      "Conhecimento de recursos de segurança",
+      "Uso de dispositivos de segurança",
+      "Prevenção de quedas",
+      "Adaptação do ambiente para reduzir riscos",
+      "Evitação de riscos"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Manter alarme de segurança contra queda",
+          "Monitorar risco de queda",
+          "Obter dados sobre risco de quedas",
+          "Obter dados sobre risco de quedas, na admissão",
+          "Prevenir quedas",
+          "Manter campainha ao alcance da pessoa",
+          "Elevar grades de cama"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Ansiedade",
+    "codigo_cipe_local": "CIPE_PS_EMOC_02",
+    "necessidade_humana": "Necessidade de emocional",
+    "dominio_nhb": "Psicossociais",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Evasão/hipervigilância",
+      "Expressão facial de apreensão",
+      "Relato de sensação de ameaça",
+      "Sudorese"
+    ],
+    "resultado": "Ansiedade, ausente",
+    "resultados_candidatos": [
+      "Ansiedade, ausente",
+      "Ansiedade, diminuída"
+    ],
+    "indicadores": [
+      "Expressão apropriada de emoções",
+      "Expressão de afeto",
+      "Expressão de alegria",
+      "Expressão de ansiedade",
+      "Expressão de medo",
+      "Expressão de raiva"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar comportamento indicador de ansiedade",
+          "Monitorar estado emocional da pessoa",
+          "Obter dados sobre ansiedade",
+          "Identificar quando o nível de ansiedade se modifica",
+          "Aconselhar sobre medos",
+          "Ajudar pessoa a identificar situações de ansiedade",
+          "Aliviar a tensão da pessoa",
+          "Apoiar emocionalmente a pessoa em suas necessidades, para diminuir sua ansiedade"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Medo (especificar fonte)",
+    "codigo_cipe_local": "CIPE_PS_EMOC_22",
+    "necessidade_humana": "Necessidade de emocional",
+    "dominio_nhb": "Psicossociais",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Evasão/hipervigilância",
+      "Expressão facial de apreensão",
+      "Relato de sensação de ameaça"
+    ],
+    "resultado": "Medo (especificar fonte), ausente",
+    "resultados_candidatos": [
+      "Medo (especificar fonte), ausente",
+      "Medo (especificar fonte), diminuído"
+    ],
+    "indicadores": [
+      "Expressão apropriada de emoções",
+      "Expressão de afeto",
+      "Expressão de alegria",
+      "Expressão de ansiedade",
+      "Expressão de medo",
+      "Expressão de raiva"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar medo",
+          "Monitorar estado emocional da pessoa",
+          "Obter dados sobre medo",
+          "Aconselhar sobre medos",
+          "Aliviar a tensão da pessoa",
+          "Encorajar verbalização de sentimentos, percepções e medos",
+          "Estabelecer relação de confiança com a clientela",
+          "Gerenciar emoção negativa"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Sofrimento",
+    "codigo_cipe_local": "CIPE_PS_EMOC_43",
+    "necessidade_humana": "Necessidade de emocional",
+    "dominio_nhb": "Psicossociais",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Expressão facial de sofrimento"
+    ],
+    "resultado": "Sofrimento, diminuído",
+    "resultados_candidatos": [
+      "Sofrimento, diminuído"
+    ],
+    "indicadores": [
+      "Expressão apropriada de emoções",
+      "Expressão de afeto",
+      "Expressão de alegria",
+      "Expressão de ansiedade",
+      "Expressão de medo",
+      "Expressão de raiva"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar estado emocional da pessoa",
+          "Aconselhar pessoa",
+          "Aconselhar sobre esperança",
+          "Escutar preocupações da pessoa",
+          "Estabelecer um processo de empatia com a pessoa",
+          "Promover esperança",
+          "Proporcionar apoio psicológico",
+          "Prover (proporcionar, fornecer) apoio emocional"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Acuidade visual, diminuída",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_SENSO_02",
+    "necessidade_humana": "Regulação de sensopercepção",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Visão turva"
+    ],
+    "resultado": "Acuidade visual, adequada",
+    "resultados_candidatos": [
+      "Acuidade visual, adequada",
+      "Acuidade visual, melhorada"
+    ],
+    "indicadores": [
+      "Sensibilidade à dor",
+      "Acuidade auditiva",
+      "Acuidade visual",
+      "Adaptação ao escuro",
+      "Campo visual",
+      "Discriminação de cores"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar acuidade visual",
+          "Obter dados sobre os olhos",
+          "Obter dados sobre visão",
+          "Cuidados com os olhos",
+          "Fazer rastreamento (screening) de visão"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Capacidade sensorial-perceptiva: visual, alterada",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_SENSO_11",
+    "necessidade_humana": "Regulação de sensopercepção",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Alteração da percepção de profundidade",
+      "Visão turva"
+    ],
+    "resultado": "Capacidade sensorial-perceptiva: visual, adequada",
+    "resultados_candidatos": [
+      "Capacidade sensorial-perceptiva: visual, adequada",
+      "Capacidade sensorial-perceptiva: visual, melhorada"
+    ],
+    "indicadores": [
+      "Sensibilidade à dor",
+      "Acuidade auditiva",
+      "Acuidade visual",
+      "Adaptação ao escuro",
+      "Campo visual",
+      "Discriminação de cores"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar acuidade visual",
+          "Obter dados sobre os olhos",
+          "Obter dados sobre visão"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Desconforto (especificar)",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_SENSO_20",
+    "necessidade_humana": "Regulação de sensopercepção",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Expressão facial de desconforto"
+    ],
+    "resultado": "Conforto, preservado",
+    "resultados_candidatos": [
+      "Conforto, preservado",
+      "Desconforto, ausente",
+      "Desconforto, diminuído"
+    ],
+    "indicadores": [
+      "Sensibilidade à dor",
+      "Acuidade auditiva",
+      "Acuidade visual",
+      "Adaptação ao escuro",
+      "Campo visual",
+      "Discriminação de cores"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar a satisfação da pessoa com o controle da dor, a intervalos específicos",
+          "Observar indicadores não verbais de desconforto",
+          "Obter dados sobre desconforto",
+          "Obter dados sobre sinal de desconforto",
+          "Verificar nível de desconforto com a pessoa",
+          "Evitar colocar a pessoa em posição que aumente a dor"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Dor (especificar local e intensidade)",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_SENSO_25",
+    "necessidade_humana": "Regulação de sensopercepção",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Relato verbal de dor intensa"
+    ],
+    "resultado": "Dor, ausente",
+    "resultados_candidatos": [
+      "Dor, ausente",
+      "Dor, diminuída"
+    ],
+    "indicadores": [
+      "Sensibilidade à dor",
+      "Acuidade auditiva",
+      "Acuidade visual",
+      "Adaptação ao escuro",
+      "Campo visual",
+      "Discriminação de cores"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar dor após administração de medicamento",
+          "Avaliar a dor quanto a localização, frequência e duração",
+          "Avaliar controle da dor",
+          "Avaliar intensidade da dor",
+          "Avaliar resposta ao manejo (controle) da dor",
+          "Monitorar dor",
+          "Obter dados sobre dor",
+          "Avaliar eficácia da analgesia",
+          "Administrar medicamento para a dor, de acordo com prescrição médica"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Dor aguda",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_SENSO_26",
+    "necessidade_humana": "Regulação de sensopercepção",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Expressão facial de desconforto",
+      "Expressão facial de sofrimento",
+      "Relato verbal de dor intensa",
+      "Sudorese"
+    ],
+    "resultado": "Dor aguda, ausente",
+    "resultados_candidatos": [
+      "Dor aguda, ausente",
+      "Dor aguda, diminuída"
+    ],
+    "indicadores": [
+      "Sensibilidade à dor",
+      "Acuidade auditiva",
+      "Acuidade visual",
+      "Adaptação ao escuro",
+      "Campo visual",
+      "Discriminação de cores"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar dor após administração de medicamento",
+          "Avaliar a dor quanto a localização, frequência e duração",
+          "Avaliar controle da dor",
+          "Avaliar intensidade da dor",
+          "Avaliar resposta ao manejo (controle) da dor",
+          "Monitorar dor",
+          "Obter dados sobre dor",
+          "Avaliar eficácia da analgesia",
+          "Administrar medicamento para a dor, de acordo com prescrição médica"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Dor vascular",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_SENSO_41",
+    "necessidade_humana": "Regulação de sensopercepção",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "alta",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Dor extrema em extremidade"
+    ],
+    "resultado": "Dor vascular, ausente",
+    "resultados_candidatos": [
+      "Dor vascular, ausente",
+      "Dor vascular, diminuída"
+    ],
+    "indicadores": [
+      "Sensibilidade à dor",
+      "Acuidade auditiva",
+      "Acuidade visual",
+      "Adaptação ao escuro",
+      "Campo visual",
+      "Discriminação de cores"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Monitorar dor após administração de medicamento",
+          "Avaliar a dor quanto a localização, frequência e duração",
+          "Avaliar intensidade da dor",
+          "Avaliar resposta ao manejo (controle) da dor",
+          "Monitorar dor",
+          "Obter dados sobre dor",
+          "Avaliar eficácia da analgesia",
+          "Monitorar resposta aos analgésicos"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Náusea",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_SENSO_54",
+    "necessidade_humana": "Regulação de sensopercepção",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Náuseas frequentes",
+      "Vômitos"
+    ],
+    "resultado": "Náusea, ausente",
+    "resultados_candidatos": [
+      "Náusea, ausente",
+      "Náusea, diminuída"
+    ],
+    "indicadores": [
+      "Sensibilidade à dor",
+      "Acuidade auditiva",
+      "Acuidade visual",
+      "Adaptação ao escuro",
+      "Campo visual",
+      "Discriminação de cores"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Obter dados sobre desconforto",
+          "Obter dados sobre sinal de desconforto",
+          "Verificar nível de desconforto com a pessoa"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Nível de consciência, diminuído",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_SENSO_55",
+    "necessidade_humana": "Regulação de sensopercepção",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "alta",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Diminuição do nível de consciência",
+      "Pressão intracraniana elevada"
+    ],
+    "resultado": "Nível de consciência, adequado",
+    "resultados_candidatos": [
+      "Nível de consciência, adequado",
+      "Nível de consciência, melhorado"
+    ],
+    "indicadores": [
+      "Sensibilidade à dor",
+      "Acuidade auditiva",
+      "Acuidade visual",
+      "Adaptação ao escuro",
+      "Campo visual",
+      "Discriminação de cores"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Verificar nível de consciência de pessoa",
+          "Avaliar resposta à anestesia, após cirurgia",
+          "Monitorar confusão",
+          "Obter dados sobre orientação",
+          "Observar alteração na percepção",
+          "Gerenciar delírio",
+          "Gerenciar sedação"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Orientação no tempo e no espaço, alterada",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_SENSO_58",
+    "necessidade_humana": "Regulação de sensopercepção",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Desorientação no tempo e no espaço"
+    ],
+    "resultado": "Orientação no tempo e no espaço, adequada",
+    "resultados_candidatos": [
+      "Orientação no tempo e no espaço, adequada",
+      "Orientação no tempo e no espaço, melhorada"
+    ],
+    "indicadores": [
+      "Sensibilidade à dor",
+      "Acuidade auditiva",
+      "Acuidade visual",
+      "Adaptação ao escuro",
+      "Campo visual",
+      "Discriminação de cores"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Verificar nível de consciência de pessoa",
+          "Monitorar confusão",
+          "Obter dados sobre orientação",
+          "Promover autoconsciência (ou autocognição)",
+          "Identificar percepções alteradas",
+          "Observar alteração na percepção",
+          "Gerenciar delírio"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Paladar, prejudicado",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_SENSO_60",
+    "necessidade_humana": "Regulação de sensopercepção",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "baixa",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Relato de gosto metálico ou alteração do paladar"
+    ],
+    "resultado": "Capacidade para perceber sabores, preservada",
+    "resultados_candidatos": [
+      "Capacidade para perceber sabores, preservada",
+      "Paladar, eficaz",
+      "Paladar, melhorado"
+    ],
+    "indicadores": [
+      "Sensibilidade à dor",
+      "Acuidade auditiva",
+      "Acuidade visual",
+      "Adaptação ao escuro",
+      "Campo visual",
+      "Discriminação de cores"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Identificar percepções alteradas",
+          "Observar alteração na percepção",
+          "Observar percepção alterada"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Percepção, alterada",
+    "codigo_cipe_local": "CIPE_PB_REGULACAO_SENSO_62",
+    "necessidade_humana": "Regulação de sensopercepção",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Alteração da percepção de profundidade"
+    ],
+    "resultado": "Percepção, eficaz",
+    "resultados_candidatos": [
+      "Percepção, eficaz",
+      "Percepção, melhorada"
+    ],
+    "indicadores": [
+      "Sensibilidade à dor",
+      "Acuidade auditiva",
+      "Acuidade visual",
+      "Adaptação ao escuro",
+      "Campo visual",
+      "Discriminação de cores"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Verificar nível de consciência de pessoa",
+          "Monitorar confusão",
+          "Obter dados sobre orientação",
+          "Promover autoconsciência (ou autocognição)",
+          "Identificar percepções alteradas",
+          "Observar alteração na percepção",
+          "Observar percepção alterada"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Conhecimento, inadequado",
+    "codigo_cipe_local": "CIPE_PB_TERAPEUTICA_PREV_39",
+    "necessidade_humana": "Terapêutica e de prevenção",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Relato de compreensão inadequada"
+    ],
+    "resultado": "Conhecimento, adequado",
+    "resultados_candidatos": [
+      "Conhecimento, adequado",
+      "Conhecimento, melhorado"
+    ],
+    "indicadores": [
+      "Monitoramento de sinais vitais conforme indicado",
+      "Administração correta de medicamentos",
+      "Conhecimento sobre interações medicamentosas",
+      "Monitoramento de efeitos adversos da medicação",
+      "Monitoramento de efeitos terapêuticos da medicação",
+      "Adesão ao tratamento"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar adesão ao regime terapêutico",
+          "Avaliar regime terapêutico",
+          "Consultar prestador (ou provedor) de cuidados de saúde sobre efeitos colaterais da medicação",
+          "Explicar ações e possíveis efeitos adversos dos medicamentos"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risco de complicação associada à atenção à saúde",
+    "codigo_cipe_local": "CIPE_PB_TERAPEUTICA_PREV_71",
+    "necessidade_humana": "Terapêutica e de prevenção",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Erro na execução de técnica",
+      "Procedimento invasivo"
+    ],
+    "resultado": "Complicação associada à atenção à saúde, ausente",
+    "resultados_candidatos": [
+      "Complicação associada à atenção à saúde, ausente",
+      "Risco de complicação associada à atenção à saúde, ausente",
+      "Risco de complicação associada à atenção à saúde, diminuído"
+    ],
+    "indicadores": [
+      "Monitoramento de sinais vitais conforme indicado",
+      "Administração correta de medicamentos",
+      "Conhecimento sobre interações medicamentosas",
+      "Monitoramento de efeitos adversos da medicação",
+      "Monitoramento de efeitos terapêuticos da medicação",
+      "Adesão ao tratamento"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Avaliar plano de cuidados",
+          "Implementar cuidados com administração de medicamentos",
+          "Monitorar efeito colateral da medicação",
+          "Monitorar resposta ao tratamento",
+          "Obter dados sobre necessidades",
+          "Controlar resposta negativa ao tratamento",
+          "Promover reconciliação medicamentosa",
+          "Colaborar com equipe interprofissional"
+        ]
+      }
+    ]
+  },
+  {
+    "diagnostico_de_enfermagem": "Risco de medicação adversa",
+    "codigo_cipe_local": "CIPE_PB_TERAPEUTICA_PREV_75",
+    "necessidade_humana": "Terapêutica e de prevenção",
+    "dominio_nhb": "Psicobiológicas",
+    "prioridade_na_urgencia_emergencia": "média",
+    "contexto_recomendado": [
+      "urgência",
+      "emergência"
+    ],
+    "sinais_e_sintomas": [
+      "Nefrotoxicidade medicamentosa",
+      "Uso de anticoagulantes"
+    ],
+    "resultado": "Risco de medicação adversa, ausente",
+    "resultados_candidatos": [
+      "Risco de medicação adversa, ausente",
+      "Risco de medicação adversa, diminuído"
+    ],
+    "indicadores": [
+      "Monitoramento de sinais vitais conforme indicado",
+      "Administração correta de medicamentos",
+      "Conhecimento sobre interações medicamentosas",
+      "Monitoramento de efeitos adversos da medicação",
+      "Monitoramento de efeitos terapêuticos da medicação",
+      "Adesão ao tratamento"
+    ],
+    "intervencoes": [
+      {
+        "descricao": "Cuidados de enfermagem na urgência/emergência",
+        "acoes": [
+          "Obter dados sobre risco de interação medicamentosa adversa",
+          "Implementar cuidados com administração de medicamentos",
+          "Monitorar efeito colateral da medicação",
+          "Monitorar resposta da pessoa à medicação",
+          "Controlar efeitos colaterais de medicação"
+        ]
+      }
+    ]
+  }
+]
